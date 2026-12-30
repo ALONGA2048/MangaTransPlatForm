@@ -1,0 +1,2 @@
+﻿work_id,page,box_id,source_rights,split,speaker,listener,previous_context,ocr_ja,corrected_ja,model_zh_tw,approved_zh_tw,error_type,review_status
+demo,1,1,原創示例,example,店員,客人,咖啡店打烊前,お持ち帰りですか？,お持ち帰りですか？,,要外帶嗎？,台灣用詞,示例

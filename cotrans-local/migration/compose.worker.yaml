@@ -1,0 +1,62 @@
+name: cotrans-worker
+services:
+  hymt:
+    profiles: ["hymt"]
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:78a923e719db95803ffc5d1ab7f2c34e75eaebf12aad0d22e4eeb2ecc6d1c97c
+    networks: [inference]
+    restart: unless-stopped
+    cpus: 2
+    mem_limit: 2800m
+    read_only: true
+    tmpfs: ["/tmp:size=64m"]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - type: bind
+        source: ${HYMT_DIR:-/opt/cotrans/hymt}
+        target: /weights
+        read_only: true
+        bind:
+          create_host_path: false
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        echo "03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8  /weights/Hy-MT3-1.8B-Q8_0.gguf" | sha256sum -c -
+        exec /app/llama-server -m /weights/Hy-MT3-1.8B-Q8_0.gguf --alias hymt --host 0.0.0.0 --port 8080 -t 2 -np 1 -c 8192 --no-warmup
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      start_period: 180s
+      interval: 15s
+      timeout: 5s
+      retries: 4
+  worker:
+    networks: [default, inference]
+    image: __COTRANS_IMAGE__
+    restart: unless-stopped
+    init: true
+    cpus: 2
+    mem_limit: ${WORKER_RAM:-6g}
+    shm_size: 1g
+    ports:
+      - "${WORKER_PRIVATE_IP:?set WORKER_PRIVATE_IP}:5003:5003"
+    working_dir: /app
+    environment:
+      ENABLE_HYMT: "${ENABLE_HYMT:-0}"
+      HF_HUB_CACHE: /app/models/translators/nllb
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    entrypoint: ["python", "server/main.py"]
+    command: ["--start-instance", "--host=0.0.0.0", "--port=5003"]
+    volumes:
+      - "${CLAUDE_ENV_FILE:?set the existing Claude env path on the worker}:/run/secrets/cotrans.env:ro"
+      - "${WORKER_TOKEN_FILE:?set WORKER_TOKEN_FILE}:/run/secrets/cotrans-worker-token:ro"
+      - "${WORKER_MODELS_DIR:?set WORKER_MODELS_DIR}:/app/models/translators/nllb:ro"
+      - "${WORKER_MODELS_DIR}/detection:/app/models/detection:ro"
+      - "${WORKER_MODELS_DIR}/ocr:/app/models/ocr:ro"
+      - worker-results:/app/result
+volumes:
+  worker-results:
+networks:
+  inference:
+    internal: true

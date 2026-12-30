@@ -1,0 +1,62 @@
+name: cotrans-claude
+services:
+  hymt:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:78a923e719db95803ffc5d1ab7f2c34e75eaebf12aad0d22e4eeb2ecc6d1c97c
+    restart: unless-stopped
+    cpus: 4
+    mem_limit: 3500m
+    command: ["-m", "/models/Hy-MT3-1.8B-Q8_0.gguf", "--alias", "hymt", "--host", "0.0.0.0", "--port", "8080", "-c", "8192", "-np", "1", "-t", "4", "--no-warmup"]
+    volumes:
+      - ./models:/models:ro
+  cotrans:
+    image: zyddnys/manga-image-translator@sha256:7e7a3af88a9280e6e11f80384a100018567996de727e77ecb681bf8ab9263d8d
+    container_name: manga-cotrans-local
+    restart: unless-stopped
+    init: true
+    cpus: 4
+    mem_limit: 6g
+    shm_size: 1g
+    ports:
+      - "127.0.0.1:5003:5003"
+    working_dir: /app
+    environment:
+      HF_HUB_CACHE: /app/models/translators/nllb
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "3"
+      MKL_NUM_THREADS: "3"
+    entrypoint: ["python", "server/main.py"]
+    command: ["--start-instance", "--host=0.0.0.0", "--port=5003"]
+    volumes:
+      - ./local-app/server/desk:/app/server/desk:ro
+      - ./local-app/server/index.html:/app/server/index.html:ro
+      - ./local-app/server/main.py:/app/server/main.py:ro
+      - ./local-app/server/library.py:/app/server/library.py:ro
+      - ./local-app/server/sent_data_internal.py:/app/server/sent_data_internal.py:ro
+      - ./local-app/manga_translator/config.py:/app/manga_translator/config.py:ro
+      - ./local-app/manga_translator/ocr/model_manga_ocr.py:/app/manga_translator/ocr/model_manga_ocr.py:ro
+      - ./local-app/manga_translator/rendering/__init__.py:/app/manga_translator/rendering/__init__.py:ro
+      - ./local-app/manga_translator/rendering/comic_layout.py:/app/manga_translator/rendering/comic_layout.py:ro
+      - ./local-app/manga_translator/translators/__init__.py:/app/manga_translator/translators/__init__.py:ro
+      - ./local-app/manga_translator/translators/claude_local.py:/app/manga_translator/translators/claude_local.py:ro
+      - ./local-app/manga_translator/translators/hymt_local.py:/app/manga_translator/translators/hymt_local.py:ro
+      - ./local-app/fonts/NotoSansTC-VF.ttf:/app/fonts/NotoSansTC-VF.ttf:ro
+      - ./.env:/run/secrets/cotrans.env:ro
+      - cache:/app/models/translators/nllb
+      - type: volume
+        source: cache
+        target: /app/models/detection
+        volume:
+          subpath: detection
+      - type: volume
+        source: cache
+        target: /app/models/ocr
+        volume:
+          subpath: ocr
+      - results:/app/result
+      - library:/app/library-data
+volumes:
+  cache:
+    external: true
+    name: cotrans-model-cache
+  results:
+  library:

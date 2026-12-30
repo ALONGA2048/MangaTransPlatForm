@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>漫畫翻譯工作台</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <h1>漫畫翻譯工作台</h1>
+    <button id="logout" type="button" hidden>登出</button>
+  </header>
+  <main>
+    <p id="status" role="status" aria-live="polite"></p>
+    <form id="login" class="surface">
+      <h2>登入</h2>
+      <label>電子郵件<input name="email" type="email" required autocomplete="username"></label>
+      <label>密碼<input name="password" type="password" required autocomplete="current-password"></label>
+      <button>登入工作台</button>
+    </form>
+    <div id="workspace" hidden>
+      <aside class="surface">
+        <h2>我的漫畫</h2>
+        <label class="source-language">原文語言<select id="source"></select></label>
+        <label class="auto-frame-option"><input id="auto-frame-on-load" type="checkbox" checked> 開啟未框選頁面時套用 Mokuro</label>
+        <button id="mokuro-open" type="button">載入 .mokuro 檔</button>
+        <input id="mokuro-file" type="file" accept=".mokuro" hidden>
+        <p id="mokuro-volume" class="hint">尚未載入 Mokuro 檔</p>
+        <form id="upload">
+          <label>選擇 JPEG 或 PNG<input name="image" type="file" accept="image/jpeg,image/png" required></label>
+          <label id="cloud-translate-option" class="auto-frame-option" hidden>
+            <input id="cloud-auto-translate" type="checkbox" checked> 日文辨識完成後用 Chrome 翻譯
+          </label>
+          <button>上傳圖片</button>
+        </form>
+        <ul id="library"></ul>
+        <button id="more" type="button" hidden>載入更多</button>
+      </aside>
+      <section id="editor" class="surface" hidden>
+        <div class="toolbar">
+          <h2 id="title"></h2>
+          <button id="remove-comic" type="button" class="danger">刪除漫畫</button>
+        </div>
+        <button id="complete" type="button" hidden>確認上傳</button>
+        <div id="tools" hidden>
+          <div class="toolbar">
+            <button id="save" type="button">儲存框選與譯文</button>
+            <button id="apply-mokuro" type="button">用 Mokuro 框選</button>
+            <button id="auto-ocr" type="button">快速框選（Tesseract）</button>
+            <button id="recognize" type="button">辨識框內文字</button>
+            <button id="translate" type="button">用 Chrome 依序翻譯</button>
+          </div>
+          <div id="mokuro-picker" class="toolbar" hidden>
+            <label>對應的 Mokuro 頁面<select id="mokuro-page"></select></label>
+            <button id="mokuro-apply" type="button">匯入所選頁面</button>
+          </div>
+          <div class="toolbar languages">
+            <label>譯文語言<select id="target"></select></label>
+          </div>
+          <p class="hint" id="drawing-hint">可匯入 Mokuro、拖曳補框，或用 ↑ ↓ 調整閱讀順序。每頁最多 30 格。</p>
+          <p class="hint">可直接在每格輸入或修改譯文，編輯後請儲存。</p>
+          <div class="editing">
+            <div class="stage">
+              <img id="image" alt="目前的漫畫頁" draggable="false">
+              <div id="overlay" aria-hidden="true"></div>
+            </div>
+            <ol id="panels" aria-label="閱讀順序與原文"></ol>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
