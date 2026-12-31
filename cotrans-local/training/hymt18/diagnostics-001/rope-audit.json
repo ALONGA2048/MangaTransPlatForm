@@ -1,0 +1,11 @@
+{
+  "hf_raw_theta": 10000.0,
+  "hf_alpha": 1000.0,
+  "hf_effective_theta": 11158839.92507748,
+  "gguf_effective_theta": 11158840.0,
+  "rotary_constructor_max_freq_difference": 0.0,
+  "post_init_buffer_device": "cpu",
+  "post_init_max_freq_difference": 0.0,
+  "same_short_context_rope": true,
+  "conclusion": "alpha is applied by the Hunyuan-specific implementation despite the generic validator warning; differing raw config values do not prove a RoPE mismatch"
+}

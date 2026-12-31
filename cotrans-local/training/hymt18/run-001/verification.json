@@ -1,0 +1,9 @@
+{
+  "all_adapter_tensors_finite": true,
+  "lora_B_l1": 567.9852304458618,
+  "tensor_count": 128,
+  "reload_prediction": "我每晚都洗澡。",
+  "saved_prediction": "我每晚都洗澡。",
+  "matches": true,
+  "gpu": "NVIDIA GeForce GTX 1070"
+}

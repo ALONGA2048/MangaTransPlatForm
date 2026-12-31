@@ -1,0 +1,28 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'mscale', 'mscale_all_dim', 'beta_fast', 'alpha', 'beta_slow'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:05<34:19,  5.83s/it]
+Loading weights:  46%|████▋     | 164/354 [00:05<00:04, 39.02it/s]
+Loading weights:  71%|███████   | 250/354 [00:08<00:02, 38.56it/s]
+Loading weights:  84%|████████▍ | 299/354 [00:09<00:01, 39.62it/s]
+Loading weights:  93%|█████████▎| 330/354 [00:10<00:00, 38.84it/s]
+Loading weights:  99%|█████████▉| 351/354 [00:10<00:00, 38.73it/s]
+Loading weights: 100%|██████████| 354/354 [00:10<00:00, 32.88it/s]
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'mscale', 'mscale_all_dim', 'beta_fast', 'alpha', 'beta_slow'}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"phase": "reload_benchmark", "step": 0, "completed": 10, "total": 30}
+{"phase": "reload_benchmark", "step": 0, "completed": 20, "total": 30}
+{"phase": "reload_benchmark", "step": 0, "completed": 30, "total": 30}
+{"step": 0, "requests": 30, "all_reload_predictions_match": true, "generation_seconds": 34.132076367030095, "mean_request_seconds": 1.1377358789010033, "generated_tokens_including_eos": 330, "tokens_per_second_including_prefill": 9.668324787845716, "warmup_requests_excluded": 3}
+{"phase": "reload_benchmark", "step": 64, "completed": 10, "total": 30}
+{"phase": "reload_benchmark", "step": 64, "completed": 20, "total": 30}
+{"phase": "reload_benchmark", "step": 64, "completed": 30, "total": 30}
+{"step": 64, "requests": 30, "all_reload_predictions_match": true, "generation_seconds": 41.09080822600663, "mean_request_seconds": 1.3696936075335544, "generated_tokens_including_eos": 322, "tokens_per_second_including_prefill": 7.836302421430693, "warmup_requests_excluded": 3}
+{"phase": "reload_benchmark", "step": 32, "completed": 10, "total": 30}
+{"phase": "reload_benchmark", "step": 32, "completed": 20, "total": 30}
+{"phase": "reload_benchmark", "step": 32, "completed": 30, "total": 30}
+{"step": 32, "requests": 30, "all_reload_predictions_match": true, "generation_seconds": 42.2119022130064, "mean_request_seconds": 1.4070634071002133, "generated_tokens_including_eos": 331, "tokens_per_second_including_prefill": 7.841390286790055, "warmup_requests_excluded": 3}
+{"phase": "reload_benchmark", "step": 128, "completed": 10, "total": 30}
+{"phase": "reload_benchmark", "step": 128, "completed": 20, "total": 30}
+{"phase": "reload_benchmark", "step": 128, "completed": 30, "total": 30}
+{"step": 128, "requests": 30, "all_reload_predictions_match": true, "generation_seconds": 39.441039858989825, "mean_request_seconds": 1.3147013286329943, "generated_tokens_including_eos": 319, "tokens_per_second_including_prefill": 8.088022048619747, "warmup_requests_excluded": 3}

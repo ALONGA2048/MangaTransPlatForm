@@ -1,0 +1,43 @@
+{
+  "repository": "tencent/Hy-MT3-1.8B",
+  "revision": "3e6f986e50bc409f31168973183bf653b236174d",
+  "files": [
+    {
+      "rfilename": "LICENSE.txt",
+      "size": 9673
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "size": 654
+    },
+    {
+      "rfilename": "config.json",
+      "size": 1348
+    },
+    {
+      "rfilename": "generation_config.json",
+      "size": 221
+    },
+    {
+      "rfilename": "model.safetensors",
+      "size": 3582202056,
+      "lfs": {
+        "sha256": "60f9eeed302c887606f4fee9e96a3113b751123a5132651fdcfd39f2a82bf9f6",
+        "size": 3582202056,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "size": 488
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size": 9527287
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "size": 165815
+    }
+  ]
+}

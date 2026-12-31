@@ -1,0 +1,10 @@
+{
+  "rows": 16,
+  "answer_tokens": 285,
+  "supervised_tokens_with_eos": 301,
+  "removed_post_eos_tokens": 16,
+  "max_full_tokens": 189,
+  "post_eos_supervised": 0,
+  "prompt_mask_correct": true,
+  "truncation": false
+}

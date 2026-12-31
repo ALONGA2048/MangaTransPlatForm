@@ -1,0 +1,21 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'alpha', 'beta_fast', 'mscale'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'alpha', 'beta_fast', 'mscale'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:05<33:35,  5.71s/it]
+Loading weights:  46%|████▌     | 163/354 [00:05<00:04, 39.41it/s]
+Loading weights:  67%|██████▋   | 236/354 [00:07<00:03, 38.14it/s]
+Loading weights:  79%|███████▊  | 278/354 [00:08<00:01, 38.05it/s]
+Loading weights:  86%|████████▌ | 305/354 [00:09<00:01, 39.19it/s]
+Loading weights:  92%|█████████▏| 324/354 [00:10<00:00, 38.14it/s]
+Loading weights:  95%|█████████▌| 338/354 [00:10<00:00, 39.28it/s]
+Loading weights:  99%|█████████▊| 349/354 [00:10<00:00, 39.19it/s]
+Loading weights: 100%|██████████| 354/354 [00:10<00:00, 33.06it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"phase": "fp16_probe", "i": 0, "source": "もう食べた？", "base": "已吃過了嗎？", "adapter": "已吃過了嗎？", "base_seconds": 2.171137714998622, "adapter_seconds": 1.2382943770026031}
+{"phase": "fp16_probe", "i": 1, "source": "今さら逃げろって？", "base": "現在才叫我跑？", "adapter": "現在才叫我跑？", "base_seconds": 0.7191099929987104, "adapter_seconds": 1.0375322439977026}
+{"phase": "fp16_probe", "i": 2, "source": "ナツに借りた本、返した？", "base": "向夏借的書，還了嗎？", "adapter": "向夏借的書，還了嗎？", "base_seconds": 1.2782308030000422, "adapter_seconds": 1.5743298179986596}
+{"phase": "fp16_probe", "i": 3, "source": "別に怒ってないけど。", "base": "其實沒在生氣啦。", "adapter": "其實沒在生氣啦。", "base_seconds": 0.9052682130022731, "adapter_seconds": 1.026367021000624}
+{"phase": "fp16_probe", "i": 4, "source": "マジで？それはさすがに無理だって。", "base": "真的嗎？那實在是太勉強了啦。", "adapter": "真的嗎？那實在是太勉強了啦。", "base_seconds": 1.6333336669995333, "adapter_seconds": 2.00793779200103}
+{"phase": "fp16_probe", "i": 5, "source": "ちょっと待って、話が違うじゃん。", "base": "等一下，講的可是不一樣啊。", "adapter": "等一下，講的可是不一樣啊。", "base_seconds": 0.9716875720005191, "adapter_seconds": 1.6864932870012126}
+{"phase": "fp16_complete", "backward_probe": {"tokens": 277, "source_id": "daisy:58", "loss": 0.9531792998313904, "loss_finite": true, "gradient_tensors": 128, "finite_gradient_tensors": 128, "nonzero_gradient_tensors": 128, "seconds": 1.1222336790015106, "peak_gpu_allocated_mib": 3854.50048828125, "optimizer_steps_performed": 0, "post_eos_labels_masked": true}}

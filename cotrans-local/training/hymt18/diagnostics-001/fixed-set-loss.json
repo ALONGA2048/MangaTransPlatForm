@@ -1,0 +1,2634 @@
+{
+  "summary": {
+    "train": {
+      "rows": 256,
+      "tokens": 4302,
+      "base_loss": 2.0942846376748485,
+      "adapter_loss": 1.7820675170792917
+    },
+    "train/contextual": {
+      "rows": 127,
+      "tokens": 2454,
+      "base_loss": 1.9688055930141521,
+      "adapter_loss": 1.7098627729248788
+    },
+    "train/reviewed-v2-replay": {
+      "rows": 85,
+      "tokens": 938,
+      "base_loss": 2.6501264695419686,
+      "adapter_loss": 2.125309544077306
+    },
+    "train/standalone-explicit-name": {
+      "rows": 44,
+      "tokens": 910,
+      "base_loss": 1.859719733615498,
+      "adapter_loss": 1.6229789685417007
+    },
+    "validation": {
+      "rows": 32,
+      "tokens": 338,
+      "base_loss": 3.654502084269326,
+      "adapter_loss": 3.084973646691565
+    },
+    "validation/old-validation": {
+      "rows": 32,
+      "tokens": 338,
+      "base_loss": 3.654502084269326,
+      "adapter_loss": 3.084973646691565
+    }
+  },
+  "rows": [
+    {
+      "group": "train",
+      "index": 0,
+      "id": "alice:74",
+      "variant": "contextual",
+      "tokens": 43,
+      "base_loss": 1.4068655967712402,
+      "adapter_loss": 1.2924572229385376
+    },
+    {
+      "group": "train",
+      "index": 1,
+      "id": "daisy:79",
+      "variant": "contextual",
+      "tokens": 13,
+      "base_loss": 2.088022470474243,
+      "adapter_loss": 1.6477293968200684
+    },
+    {
+      "group": "train",
+      "index": 2,
+      "id": 185,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.7008678913116455,
+      "adapter_loss": 2.1334478855133057
+    },
+    {
+      "group": "train",
+      "index": 3,
+      "id": "betty:221",
+      "variant": "contextual",
+      "tokens": 10,
+      "base_loss": 2.3587818145751953,
+      "adapter_loss": 1.7956950664520264
+    },
+    {
+      "group": "train",
+      "index": 4,
+      "id": 245,
+      "variant": "reviewed-v2-replay",
+      "tokens": 14,
+      "base_loss": 2.1292386054992676,
+      "adapter_loss": 1.8045625686645508
+    },
+    {
+      "group": "train",
+      "index": 5,
+      "id": 204,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 2.6184332370758057,
+      "adapter_loss": 2.0745623111724854
+    },
+    {
+      "group": "train",
+      "index": 6,
+      "id": "daisy:15",
+      "variant": "contextual",
+      "tokens": 36,
+      "base_loss": 1.083252191543579,
+      "adapter_loss": 0.9845898747444153
+    },
+    {
+      "group": "train",
+      "index": 7,
+      "id": 246,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 1.6654666662216187,
+      "adapter_loss": 1.25043523311615
+    },
+    {
+      "group": "train",
+      "index": 8,
+      "id": "catherine:129",
+      "variant": "standalone-explicit-name",
+      "tokens": 16,
+      "base_loss": 1.595681071281433,
+      "adapter_loss": 1.2469558715820312
+    },
+    {
+      "group": "train",
+      "index": 9,
+      "id": "betty:224",
+      "variant": "standalone-explicit-name",
+      "tokens": 35,
+      "base_loss": 1.782400131225586,
+      "adapter_loss": 1.633639931678772
+    },
+    {
+      "group": "train",
+      "index": 10,
+      "id": 114,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.8177378177642822,
+      "adapter_loss": 2.4546256065368652
+    },
+    {
+      "group": "train",
+      "index": 11,
+      "id": "alice:45",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.8353970050811768,
+      "adapter_loss": 2.2878177165985107
+    },
+    {
+      "group": "train",
+      "index": 12,
+      "id": 193,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 2.376457929611206,
+      "adapter_loss": 1.7843538522720337
+    },
+    {
+      "group": "train",
+      "index": 13,
+      "id": "synthetic-roles:002",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.0991578102111816,
+      "adapter_loss": 1.8796182870864868
+    },
+    {
+      "group": "train",
+      "index": 14,
+      "id": "catherine:18",
+      "variant": "standalone-explicit-name",
+      "tokens": 23,
+      "base_loss": 2.0084424018859863,
+      "adapter_loss": 1.794262409210205
+    },
+    {
+      "group": "train",
+      "index": 15,
+      "id": "synthetic-roles:006",
+      "variant": "standalone-explicit-name",
+      "tokens": 15,
+      "base_loss": 2.485891580581665,
+      "adapter_loss": 2.0256588459014893
+    },
+    {
+      "group": "train",
+      "index": 16,
+      "id": 25,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.0979907512664795,
+      "adapter_loss": 1.586112380027771
+    },
+    {
+      "group": "train",
+      "index": 17,
+      "id": 257,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 1.9955540895462036,
+      "adapter_loss": 1.69344961643219
+    },
+    {
+      "group": "train",
+      "index": 18,
+      "id": 254,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 2.149953842163086,
+      "adapter_loss": 1.6174548864364624
+    },
+    {
+      "group": "train",
+      "index": 19,
+      "id": "synthetic-roles:009",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 1.6118675470352173,
+      "adapter_loss": 1.4718395471572876
+    },
+    {
+      "group": "train",
+      "index": 20,
+      "id": "catherine:133",
+      "variant": "contextual",
+      "tokens": 10,
+      "base_loss": 3.365947723388672,
+      "adapter_loss": 3.0068931579589844
+    },
+    {
+      "group": "train",
+      "index": 21,
+      "id": "synthetic-roles:004",
+      "variant": "standalone-explicit-name",
+      "tokens": 28,
+      "base_loss": 1.7448092699050903,
+      "adapter_loss": 1.6003761291503906
+    },
+    {
+      "group": "train",
+      "index": 22,
+      "id": "betty:36",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.6032440662384033,
+      "adapter_loss": 2.1069743633270264
+    },
+    {
+      "group": "train",
+      "index": 23,
+      "id": 43,
+      "variant": "reviewed-v2-replay",
+      "tokens": 18,
+      "base_loss": 2.2023136615753174,
+      "adapter_loss": 1.8352216482162476
+    },
+    {
+      "group": "train",
+      "index": 24,
+      "id": 10,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.5086541175842285,
+      "adapter_loss": 1.820055365562439
+    },
+    {
+      "group": "train",
+      "index": 25,
+      "id": "betty:89",
+      "variant": "contextual",
+      "tokens": 31,
+      "base_loss": 1.7462091445922852,
+      "adapter_loss": 1.6063050031661987
+    },
+    {
+      "group": "train",
+      "index": 26,
+      "id": "betty:36",
+      "variant": "standalone-explicit-name",
+      "tokens": 12,
+      "base_loss": 2.3179495334625244,
+      "adapter_loss": 1.7140191793441772
+    },
+    {
+      "group": "train",
+      "index": 27,
+      "id": 174,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.456874370574951,
+      "adapter_loss": 1.689750075340271
+    },
+    {
+      "group": "train",
+      "index": 28,
+      "id": "daisy:116",
+      "variant": "contextual",
+      "tokens": 31,
+      "base_loss": 1.6648589372634888,
+      "adapter_loss": 1.5131988525390625
+    },
+    {
+      "group": "train",
+      "index": 29,
+      "id": "catherine:98",
+      "variant": "contextual",
+      "tokens": 7,
+      "base_loss": 2.982897996902466,
+      "adapter_loss": 2.4515154361724854
+    },
+    {
+      "group": "train",
+      "index": 30,
+      "id": "betty:226",
+      "variant": "contextual",
+      "tokens": 32,
+      "base_loss": 1.842219352722168,
+      "adapter_loss": 1.656603217124939
+    },
+    {
+      "group": "train",
+      "index": 31,
+      "id": "synthetic-roles:017",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.4826884269714355,
+      "adapter_loss": 2.2508442401885986
+    },
+    {
+      "group": "train",
+      "index": 32,
+      "id": "daisy:42",
+      "variant": "contextual",
+      "tokens": 9,
+      "base_loss": 3.919710874557495,
+      "adapter_loss": 3.406447410583496
+    },
+    {
+      "group": "train",
+      "index": 33,
+      "id": "catherine:18",
+      "variant": "contextual",
+      "tokens": 23,
+      "base_loss": 1.6394554376602173,
+      "adapter_loss": 1.4321895837783813
+    },
+    {
+      "group": "train",
+      "index": 34,
+      "id": "daisy:63",
+      "variant": "contextual",
+      "tokens": 10,
+      "base_loss": 3.2302498817443848,
+      "adapter_loss": 2.7249374389648438
+    },
+    {
+      "group": "train",
+      "index": 35,
+      "id": "alice:87",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 2.53963041305542,
+      "adapter_loss": 2.303710699081421
+    },
+    {
+      "group": "train",
+      "index": 36,
+      "id": "catherine:115",
+      "variant": "standalone-explicit-name",
+      "tokens": 15,
+      "base_loss": 1.493609070777893,
+      "adapter_loss": 1.0698412656784058
+    },
+    {
+      "group": "train",
+      "index": 37,
+      "id": 48,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 3.2412197589874268,
+      "adapter_loss": 2.539212703704834
+    },
+    {
+      "group": "train",
+      "index": 38,
+      "id": "catherine:14",
+      "variant": "contextual",
+      "tokens": 29,
+      "base_loss": 1.3623265027999878,
+      "adapter_loss": 1.2016663551330566
+    },
+    {
+      "group": "train",
+      "index": 39,
+      "id": "synthetic-roles:003",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.7937705516815186,
+      "adapter_loss": 1.415245771408081
+    },
+    {
+      "group": "train",
+      "index": 40,
+      "id": "daisy:119",
+      "variant": "standalone-explicit-name",
+      "tokens": 12,
+      "base_loss": 2.887726068496704,
+      "adapter_loss": 2.5112969875335693
+    },
+    {
+      "group": "train",
+      "index": 41,
+      "id": 237,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.5551676750183105,
+      "adapter_loss": 1.9223932027816772
+    },
+    {
+      "group": "train",
+      "index": 42,
+      "id": "daisy:46",
+      "variant": "contextual",
+      "tokens": 13,
+      "base_loss": 3.0831246376037598,
+      "adapter_loss": 2.6575779914855957
+    },
+    {
+      "group": "train",
+      "index": 43,
+      "id": "daisy:58",
+      "variant": "standalone-explicit-name",
+      "tokens": 40,
+      "base_loss": 1.8060508966445923,
+      "adapter_loss": 1.695878267288208
+    },
+    {
+      "group": "train",
+      "index": 44,
+      "id": "synthetic-roles:018",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.9376518726348877,
+      "adapter_loss": 1.667846441268921
+    },
+    {
+      "group": "train",
+      "index": 45,
+      "id": "betty:130",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 2.5777785778045654,
+      "adapter_loss": 2.298156976699829
+    },
+    {
+      "group": "train",
+      "index": 46,
+      "id": 28,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 1.9369761943817139,
+      "adapter_loss": 1.6330578327178955
+    },
+    {
+      "group": "train",
+      "index": 47,
+      "id": "synthetic-roles:020",
+      "variant": "standalone-explicit-name",
+      "tokens": 22,
+      "base_loss": 2.0529980659484863,
+      "adapter_loss": 1.8539867401123047
+    },
+    {
+      "group": "train",
+      "index": 48,
+      "id": 61,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 1.9310566186904907,
+      "adapter_loss": 1.6020885705947876
+    },
+    {
+      "group": "train",
+      "index": 49,
+      "id": "catherine:154",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 3.4919726848602295,
+      "adapter_loss": 2.7339346408843994
+    },
+    {
+      "group": "train",
+      "index": 50,
+      "id": 120,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 3.3950893878936768,
+      "adapter_loss": 2.0964949131011963
+    },
+    {
+      "group": "train",
+      "index": 51,
+      "id": 30,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.9069178104400635,
+      "adapter_loss": 2.674867868423462
+    },
+    {
+      "group": "train",
+      "index": 52,
+      "id": "betty:225",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.5829013586044312,
+      "adapter_loss": 1.3472963571548462
+    },
+    {
+      "group": "train",
+      "index": 53,
+      "id": "synthetic-roles:015",
+      "variant": "standalone-explicit-name",
+      "tokens": 18,
+      "base_loss": 2.5542290210723877,
+      "adapter_loss": 2.3544087409973145
+    },
+    {
+      "group": "train",
+      "index": 54,
+      "id": 131,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 3.990837574005127,
+      "adapter_loss": 3.254075765609741
+    },
+    {
+      "group": "train",
+      "index": 55,
+      "id": "synthetic-roles:015",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 1.9867948293685913,
+      "adapter_loss": 1.7024480104446411
+    },
+    {
+      "group": "train",
+      "index": 56,
+      "id": "synthetic-roles:024",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.5713536739349365,
+      "adapter_loss": 1.2344251871109009
+    },
+    {
+      "group": "train",
+      "index": 57,
+      "id": 195,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.2377350330352783,
+      "adapter_loss": 1.5205132961273193
+    },
+    {
+      "group": "train",
+      "index": 58,
+      "id": "synthetic-roles:016",
+      "variant": "standalone-explicit-name",
+      "tokens": 19,
+      "base_loss": 1.725616693496704,
+      "adapter_loss": 1.524577021598816
+    },
+    {
+      "group": "train",
+      "index": 59,
+      "id": 127,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.570566177368164,
+      "adapter_loss": 1.8500758409500122
+    },
+    {
+      "group": "train",
+      "index": 60,
+      "id": "synthetic-roles:018",
+      "variant": "standalone-explicit-name",
+      "tokens": 21,
+      "base_loss": 1.874827265739441,
+      "adapter_loss": 1.71484375
+    },
+    {
+      "group": "train",
+      "index": 61,
+      "id": "synthetic-roles:017",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.4300272464752197,
+      "adapter_loss": 1.1732536554336548
+    },
+    {
+      "group": "train",
+      "index": 62,
+      "id": "alice:174",
+      "variant": "contextual",
+      "tokens": 9,
+      "base_loss": 3.387971878051758,
+      "adapter_loss": 2.943467140197754
+    },
+    {
+      "group": "train",
+      "index": 63,
+      "id": "betty:139",
+      "variant": "contextual",
+      "tokens": 27,
+      "base_loss": 2.037440776824951,
+      "adapter_loss": 1.8986772298812866
+    },
+    {
+      "group": "train",
+      "index": 64,
+      "id": "catherine:121",
+      "variant": "contextual",
+      "tokens": 14,
+      "base_loss": 2.522919178009033,
+      "adapter_loss": 2.216165542602539
+    },
+    {
+      "group": "train",
+      "index": 65,
+      "id": 219,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.954364538192749,
+      "adapter_loss": 2.4500927925109863
+    },
+    {
+      "group": "train",
+      "index": 66,
+      "id": "daisy:15",
+      "variant": "standalone-explicit-name",
+      "tokens": 36,
+      "base_loss": 1.6922580003738403,
+      "adapter_loss": 1.4952056407928467
+    },
+    {
+      "group": "train",
+      "index": 67,
+      "id": "betty:75",
+      "variant": "contextual",
+      "tokens": 30,
+      "base_loss": 1.4147509336471558,
+      "adapter_loss": 1.2759007215499878
+    },
+    {
+      "group": "train",
+      "index": 68,
+      "id": "synthetic-roles:009",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.4212490320205688,
+      "adapter_loss": 1.277416467666626
+    },
+    {
+      "group": "train",
+      "index": 69,
+      "id": "synthetic-roles:007",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.310944080352783,
+      "adapter_loss": 2.090172290802002
+    },
+    {
+      "group": "train",
+      "index": 70,
+      "id": "synthetic-roles:023",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.637864112854004,
+      "adapter_loss": 1.4097641706466675
+    },
+    {
+      "group": "train",
+      "index": 71,
+      "id": "catherine:110",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.5288829803466797,
+      "adapter_loss": 2.3591854572296143
+    },
+    {
+      "group": "train",
+      "index": 72,
+      "id": 191,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 3.201625347137451,
+      "adapter_loss": 2.9325220584869385
+    },
+    {
+      "group": "train",
+      "index": 73,
+      "id": "catherine:115",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 1.7070438861846924,
+      "adapter_loss": 1.3718912601470947
+    },
+    {
+      "group": "train",
+      "index": 74,
+      "id": "catherine:108",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.6596031188964844,
+      "adapter_loss": 1.4182809591293335
+    },
+    {
+      "group": "train",
+      "index": 75,
+      "id": "daisy:57",
+      "variant": "contextual",
+      "tokens": 45,
+      "base_loss": 1.3377546072006226,
+      "adapter_loss": 1.2519429922103882
+    },
+    {
+      "group": "train",
+      "index": 76,
+      "id": "alice:141",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.0353994369506836,
+      "adapter_loss": 1.5707296133041382
+    },
+    {
+      "group": "train",
+      "index": 77,
+      "id": "alice:38",
+      "variant": "standalone-explicit-name",
+      "tokens": 17,
+      "base_loss": 2.082731008529663,
+      "adapter_loss": 1.8275682926177979
+    },
+    {
+      "group": "train",
+      "index": 78,
+      "id": "betty:224",
+      "variant": "contextual",
+      "tokens": 35,
+      "base_loss": 1.5998222827911377,
+      "adapter_loss": 1.5088939666748047
+    },
+    {
+      "group": "train",
+      "index": 79,
+      "id": "alice:53",
+      "variant": "contextual",
+      "tokens": 23,
+      "base_loss": 2.058136463165283,
+      "adapter_loss": 1.8014518022537231
+    },
+    {
+      "group": "train",
+      "index": 80,
+      "id": "alice:5",
+      "variant": "standalone-explicit-name",
+      "tokens": 13,
+      "base_loss": 2.0425806045532227,
+      "adapter_loss": 1.7467161417007446
+    },
+    {
+      "group": "train",
+      "index": 81,
+      "id": "synthetic-roles:010",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.050372838973999,
+      "adapter_loss": 0.8671951293945312
+    },
+    {
+      "group": "train",
+      "index": 82,
+      "id": "betty:230",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 2.599297523498535,
+      "adapter_loss": 2.1178534030914307
+    },
+    {
+      "group": "train",
+      "index": 83,
+      "id": "betty:249",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 2.468562126159668,
+      "adapter_loss": 2.2515618801116943
+    },
+    {
+      "group": "train",
+      "index": 84,
+      "id": "catherine:99",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 2.541304111480713,
+      "adapter_loss": 2.2287843227386475
+    },
+    {
+      "group": "train",
+      "index": 85,
+      "id": "betty:155",
+      "variant": "standalone-explicit-name",
+      "tokens": 12,
+      "base_loss": 1.8234678506851196,
+      "adapter_loss": 1.3915996551513672
+    },
+    {
+      "group": "train",
+      "index": 86,
+      "id": "daisy:118",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 3.533416986465454,
+      "adapter_loss": 3.133599042892456
+    },
+    {
+      "group": "train",
+      "index": 87,
+      "id": "betty:31",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 3.3913064002990723,
+      "adapter_loss": 2.7903237342834473
+    },
+    {
+      "group": "train",
+      "index": 88,
+      "id": "synthetic-roles:022",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.58942449092865,
+      "adapter_loss": 1.3574188947677612
+    },
+    {
+      "group": "train",
+      "index": 89,
+      "id": "alice:54",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 1.9004532098770142,
+      "adapter_loss": 1.7189600467681885
+    },
+    {
+      "group": "train",
+      "index": 90,
+      "id": 252,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 3.030491590499878,
+      "adapter_loss": 2.3518965244293213
+    },
+    {
+      "group": "train",
+      "index": 91,
+      "id": "synthetic-roles:012",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 1.6346545219421387,
+      "adapter_loss": 1.3585997819900513
+    },
+    {
+      "group": "train",
+      "index": 92,
+      "id": "alice:124",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 2.1770360469818115,
+      "adapter_loss": 1.8699800968170166
+    },
+    {
+      "group": "train",
+      "index": 93,
+      "id": "catherine:104",
+      "variant": "contextual",
+      "tokens": 28,
+      "base_loss": 1.9892747402191162,
+      "adapter_loss": 1.85408616065979
+    },
+    {
+      "group": "train",
+      "index": 94,
+      "id": "daisy:56",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.0926709175109863,
+      "adapter_loss": 1.7806591987609863
+    },
+    {
+      "group": "train",
+      "index": 95,
+      "id": "catherine:120",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.9941139221191406,
+      "adapter_loss": 2.6880369186401367
+    },
+    {
+      "group": "train",
+      "index": 96,
+      "id": 145,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 3.3416013717651367,
+      "adapter_loss": 2.624152898788452
+    },
+    {
+      "group": "train",
+      "index": 97,
+      "id": 106,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 3.5543856620788574,
+      "adapter_loss": 3.002199172973633
+    },
+    {
+      "group": "train",
+      "index": 98,
+      "id": 104,
+      "variant": "reviewed-v2-replay",
+      "tokens": 20,
+      "base_loss": 2.428759813308716,
+      "adapter_loss": 2.214512586593628
+    },
+    {
+      "group": "train",
+      "index": 99,
+      "id": "daisy:87",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.9307785034179688,
+      "adapter_loss": 2.426276922225952
+    },
+    {
+      "group": "train",
+      "index": 100,
+      "id": "betty:16",
+      "variant": "contextual",
+      "tokens": 13,
+      "base_loss": 2.5861189365386963,
+      "adapter_loss": 2.1873972415924072
+    },
+    {
+      "group": "train",
+      "index": 101,
+      "id": "synthetic-roles:022",
+      "variant": "standalone-explicit-name",
+      "tokens": 21,
+      "base_loss": 1.393233299255371,
+      "adapter_loss": 1.2051640748977661
+    },
+    {
+      "group": "train",
+      "index": 102,
+      "id": 119,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.6016430854797363,
+      "adapter_loss": 2.148937225341797
+    },
+    {
+      "group": "train",
+      "index": 103,
+      "id": "catherine:145",
+      "variant": "contextual",
+      "tokens": 9,
+      "base_loss": 2.9322919845581055,
+      "adapter_loss": 2.3451313972473145
+    },
+    {
+      "group": "train",
+      "index": 104,
+      "id": "catherine:129",
+      "variant": "contextual",
+      "tokens": 16,
+      "base_loss": 1.7424556016921997,
+      "adapter_loss": 1.440374732017517
+    },
+    {
+      "group": "train",
+      "index": 105,
+      "id": "alice:28",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 2.074615716934204,
+      "adapter_loss": 1.7680000066757202
+    },
+    {
+      "group": "train",
+      "index": 106,
+      "id": 242,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 2.8686716556549072,
+      "adapter_loss": 2.2983434200286865
+    },
+    {
+      "group": "train",
+      "index": 107,
+      "id": 33,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 1.8107866048812866,
+      "adapter_loss": 1.4314002990722656
+    },
+    {
+      "group": "train",
+      "index": 108,
+      "id": "daisy:47",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 2.8249447345733643,
+      "adapter_loss": 2.5307505130767822
+    },
+    {
+      "group": "train",
+      "index": 109,
+      "id": 203,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.1335678100585938,
+      "adapter_loss": 1.809711217880249
+    },
+    {
+      "group": "train",
+      "index": 110,
+      "id": 201,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.150606632232666,
+      "adapter_loss": 1.53026282787323
+    },
+    {
+      "group": "train",
+      "index": 111,
+      "id": "catherine:13",
+      "variant": "contextual",
+      "tokens": 37,
+      "base_loss": 1.5350079536437988,
+      "adapter_loss": 1.3959057331085205
+    },
+    {
+      "group": "train",
+      "index": 112,
+      "id": "synthetic-roles:001",
+      "variant": "standalone-explicit-name",
+      "tokens": 21,
+      "base_loss": 1.5102993249893188,
+      "adapter_loss": 1.2362080812454224
+    },
+    {
+      "group": "train",
+      "index": 113,
+      "id": "synthetic-roles:008",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 1.6778839826583862,
+      "adapter_loss": 1.387829303741455
+    },
+    {
+      "group": "train",
+      "index": 114,
+      "id": "betty:73",
+      "variant": "contextual",
+      "tokens": 28,
+      "base_loss": 1.4002392292022705,
+      "adapter_loss": 1.2792514562606812
+    },
+    {
+      "group": "train",
+      "index": 115,
+      "id": "daisy:56",
+      "variant": "standalone-explicit-name",
+      "tokens": 18,
+      "base_loss": 1.7742576599121094,
+      "adapter_loss": 1.5390474796295166
+    },
+    {
+      "group": "train",
+      "index": 116,
+      "id": "catherine:148",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 2.0138137340545654,
+      "adapter_loss": 1.7803690433502197
+    },
+    {
+      "group": "train",
+      "index": 117,
+      "id": "alice:33",
+      "variant": "contextual",
+      "tokens": 7,
+      "base_loss": 3.286752223968506,
+      "adapter_loss": 2.5326809883117676
+    },
+    {
+      "group": "train",
+      "index": 118,
+      "id": "synthetic-roles:021",
+      "variant": "standalone-explicit-name",
+      "tokens": 18,
+      "base_loss": 2.081906795501709,
+      "adapter_loss": 1.81605863571167
+    },
+    {
+      "group": "train",
+      "index": 119,
+      "id": "daisy:89",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.8344316482543945,
+      "adapter_loss": 1.5796058177947998
+    },
+    {
+      "group": "train",
+      "index": 120,
+      "id": 100,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 3.491921901702881,
+      "adapter_loss": 2.503021240234375
+    },
+    {
+      "group": "train",
+      "index": 121,
+      "id": "catherine:12",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.497581124305725,
+      "adapter_loss": 1.325210452079773
+    },
+    {
+      "group": "train",
+      "index": 122,
+      "id": "betty:76",
+      "variant": "contextual",
+      "tokens": 31,
+      "base_loss": 1.7687194347381592,
+      "adapter_loss": 1.5864909887313843
+    },
+    {
+      "group": "train",
+      "index": 123,
+      "id": "catherine:37",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.0819082260131836,
+      "adapter_loss": 1.6223357915878296
+    },
+    {
+      "group": "train",
+      "index": 124,
+      "id": "daisy:119",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.7028331756591797,
+      "adapter_loss": 2.3805325031280518
+    },
+    {
+      "group": "train",
+      "index": 125,
+      "id": "synthetic-roles:016",
+      "variant": "contextual",
+      "tokens": 19,
+      "base_loss": 1.9936271905899048,
+      "adapter_loss": 1.7102091312408447
+    },
+    {
+      "group": "train",
+      "index": 126,
+      "id": 141,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.1805288791656494,
+      "adapter_loss": 1.689989447593689
+    },
+    {
+      "group": "train",
+      "index": 127,
+      "id": 172,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 3.208995819091797,
+      "adapter_loss": 2.3761391639709473
+    },
+    {
+      "group": "train",
+      "index": 128,
+      "id": "betty:7",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 3.542790412902832,
+      "adapter_loss": 3.0836989879608154
+    },
+    {
+      "group": "train",
+      "index": 129,
+      "id": "synthetic-roles:023",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.503371000289917,
+      "adapter_loss": 2.2200677394866943
+    },
+    {
+      "group": "train",
+      "index": 130,
+      "id": 93,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 1.9992502927780151,
+      "adapter_loss": 1.442931056022644
+    },
+    {
+      "group": "train",
+      "index": 131,
+      "id": 236,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.849238157272339,
+      "adapter_loss": 2.2659146785736084
+    },
+    {
+      "group": "train",
+      "index": 132,
+      "id": "betty:8",
+      "variant": "contextual",
+      "tokens": 9,
+      "base_loss": 3.1412220001220703,
+      "adapter_loss": 2.549778461456299
+    },
+    {
+      "group": "train",
+      "index": 133,
+      "id": 248,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.493931770324707,
+      "adapter_loss": 1.9447742700576782
+    },
+    {
+      "group": "train",
+      "index": 134,
+      "id": "alice:86",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 4.144733428955078,
+      "adapter_loss": 3.5700225830078125
+    },
+    {
+      "group": "train",
+      "index": 135,
+      "id": 130,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 3.8028645515441895,
+      "adapter_loss": 3.3241355419158936
+    },
+    {
+      "group": "train",
+      "index": 136,
+      "id": "synthetic-roles:021",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.0092828273773193,
+      "adapter_loss": 1.698911190032959
+    },
+    {
+      "group": "train",
+      "index": 137,
+      "id": "catherine:143",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 2.605750799179077,
+      "adapter_loss": 2.4204587936401367
+    },
+    {
+      "group": "train",
+      "index": 138,
+      "id": "catherine:89",
+      "variant": "contextual",
+      "tokens": 25,
+      "base_loss": 2.116529941558838,
+      "adapter_loss": 1.8980830907821655
+    },
+    {
+      "group": "train",
+      "index": 139,
+      "id": "catherine:38",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.0699560642242432,
+      "adapter_loss": 0.8858011364936829
+    },
+    {
+      "group": "train",
+      "index": 140,
+      "id": 71,
+      "variant": "reviewed-v2-replay",
+      "tokens": 6,
+      "base_loss": 4.474380970001221,
+      "adapter_loss": 3.180025339126587
+    },
+    {
+      "group": "train",
+      "index": 141,
+      "id": "synthetic-roles:019",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.057031512260437,
+      "adapter_loss": 0.8313867449760437
+    },
+    {
+      "group": "train",
+      "index": 142,
+      "id": 212,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 2.6615207195281982,
+      "adapter_loss": 2.1145761013031006
+    },
+    {
+      "group": "train",
+      "index": 143,
+      "id": "alice:140",
+      "variant": "contextual",
+      "tokens": 16,
+      "base_loss": 1.7070633172988892,
+      "adapter_loss": 1.4596301317214966
+    },
+    {
+      "group": "train",
+      "index": 144,
+      "id": "catherine:124",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 2.1777257919311523,
+      "adapter_loss": 1.9206504821777344
+    },
+    {
+      "group": "train",
+      "index": 145,
+      "id": "betty:170",
+      "variant": "contextual",
+      "tokens": 16,
+      "base_loss": 2.2436695098876953,
+      "adapter_loss": 1.8838231563568115
+    },
+    {
+      "group": "train",
+      "index": 146,
+      "id": "catherine:100",
+      "variant": "contextual",
+      "tokens": 19,
+      "base_loss": 2.6142795085906982,
+      "adapter_loss": 2.3117058277130127
+    },
+    {
+      "group": "train",
+      "index": 147,
+      "id": "synthetic-roles:008",
+      "variant": "standalone-explicit-name",
+      "tokens": 17,
+      "base_loss": 2.611132860183716,
+      "adapter_loss": 2.315091371536255
+    },
+    {
+      "group": "train",
+      "index": 148,
+      "id": 111,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.863584518432617,
+      "adapter_loss": 2.2108917236328125
+    },
+    {
+      "group": "train",
+      "index": 149,
+      "id": "catherine:20",
+      "variant": "contextual",
+      "tokens": 32,
+      "base_loss": 1.6895310878753662,
+      "adapter_loss": 1.4825236797332764
+    },
+    {
+      "group": "train",
+      "index": 150,
+      "id": "catherine:12",
+      "variant": "standalone-explicit-name",
+      "tokens": 22,
+      "base_loss": 1.6030770540237427,
+      "adapter_loss": 1.4046566486358643
+    },
+    {
+      "group": "train",
+      "index": 151,
+      "id": 157,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 2.9542548656463623,
+      "adapter_loss": 2.1325457096099854
+    },
+    {
+      "group": "train",
+      "index": 152,
+      "id": 29,
+      "variant": "reviewed-v2-replay",
+      "tokens": 6,
+      "base_loss": 4.279012203216553,
+      "adapter_loss": 3.214940071105957
+    },
+    {
+      "group": "train",
+      "index": 153,
+      "id": "daisy:58",
+      "variant": "contextual",
+      "tokens": 40,
+      "base_loss": 1.7545009851455688,
+      "adapter_loss": 1.6398632526397705
+    },
+    {
+      "group": "train",
+      "index": 154,
+      "id": "daisy:111",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 1.420830488204956,
+      "adapter_loss": 1.1369338035583496
+    },
+    {
+      "group": "train",
+      "index": 155,
+      "id": 251,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.586946725845337,
+      "adapter_loss": 2.2097585201263428
+    },
+    {
+      "group": "train",
+      "index": 156,
+      "id": "synthetic-roles:014",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.5671067237854004,
+      "adapter_loss": 2.373400926589966
+    },
+    {
+      "group": "train",
+      "index": 157,
+      "id": "synthetic-roles:001",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 1.3084040880203247,
+      "adapter_loss": 1.0970643758773804
+    },
+    {
+      "group": "train",
+      "index": 158,
+      "id": 49,
+      "variant": "reviewed-v2-replay",
+      "tokens": 17,
+      "base_loss": 2.6422202587127686,
+      "adapter_loss": 2.3694233894348145
+    },
+    {
+      "group": "train",
+      "index": 159,
+      "id": "betty:245",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 3.593254566192627,
+      "adapter_loss": 2.6075174808502197
+    },
+    {
+      "group": "train",
+      "index": 160,
+      "id": 180,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.8988356590270996,
+      "adapter_loss": 2.2125492095947266
+    },
+    {
+      "group": "train",
+      "index": 161,
+      "id": "alice:5",
+      "variant": "contextual",
+      "tokens": 13,
+      "base_loss": 1.9881861209869385,
+      "adapter_loss": 1.5591524839401245
+    },
+    {
+      "group": "train",
+      "index": 162,
+      "id": 134,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.6114542484283447,
+      "adapter_loss": 1.9103825092315674
+    },
+    {
+      "group": "train",
+      "index": 163,
+      "id": 163,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 4.488247871398926,
+      "adapter_loss": 3.638955593109131
+    },
+    {
+      "group": "train",
+      "index": 164,
+      "id": 115,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 1.9342117309570312,
+      "adapter_loss": 1.3983482122421265
+    },
+    {
+      "group": "train",
+      "index": 165,
+      "id": "daisy:13",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 2.238959312438965,
+      "adapter_loss": 1.8925509452819824
+    },
+    {
+      "group": "train",
+      "index": 166,
+      "id": "synthetic-roles:011",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 1.7722892761230469,
+      "adapter_loss": 1.2913528680801392
+    },
+    {
+      "group": "train",
+      "index": 167,
+      "id": "catherine:128",
+      "variant": "contextual",
+      "tokens": 18,
+      "base_loss": 2.2408008575439453,
+      "adapter_loss": 1.9428588151931763
+    },
+    {
+      "group": "train",
+      "index": 168,
+      "id": "synthetic-roles:020",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.6329350471496582,
+      "adapter_loss": 1.3736037015914917
+    },
+    {
+      "group": "train",
+      "index": 169,
+      "id": "daisy:80",
+      "variant": "contextual",
+      "tokens": 23,
+      "base_loss": 1.6361117362976074,
+      "adapter_loss": 1.4738562107086182
+    },
+    {
+      "group": "train",
+      "index": 170,
+      "id": 81,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.6586523056030273,
+      "adapter_loss": 2.024728775024414
+    },
+    {
+      "group": "train",
+      "index": 171,
+      "id": 12,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 5.382894992828369,
+      "adapter_loss": 4.8993144035339355
+    },
+    {
+      "group": "train",
+      "index": 172,
+      "id": "betty:35",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 3.0679802894592285,
+      "adapter_loss": 2.3572185039520264
+    },
+    {
+      "group": "train",
+      "index": 173,
+      "id": 179,
+      "variant": "reviewed-v2-replay",
+      "tokens": 18,
+      "base_loss": 2.4113988876342773,
+      "adapter_loss": 2.157048225402832
+    },
+    {
+      "group": "train",
+      "index": 174,
+      "id": 198,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 1.7344790697097778,
+      "adapter_loss": 1.3380869626998901
+    },
+    {
+      "group": "train",
+      "index": 175,
+      "id": 9,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 2.1188063621520996,
+      "adapter_loss": 1.5785566568374634
+    },
+    {
+      "group": "train",
+      "index": 176,
+      "id": "alice:74",
+      "variant": "standalone-explicit-name",
+      "tokens": 43,
+      "base_loss": 1.4380555152893066,
+      "adapter_loss": 1.2999271154403687
+    },
+    {
+      "group": "train",
+      "index": 177,
+      "id": 32,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.5976758003234863,
+      "adapter_loss": 1.7557473182678223
+    },
+    {
+      "group": "train",
+      "index": 178,
+      "id": "catherine:38",
+      "variant": "standalone-explicit-name",
+      "tokens": 22,
+      "base_loss": 1.3204078674316406,
+      "adapter_loss": 0.9003046154975891
+    },
+    {
+      "group": "train",
+      "index": 179,
+      "id": 142,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.9718494415283203,
+      "adapter_loss": 1.8770339488983154
+    },
+    {
+      "group": "train",
+      "index": 180,
+      "id": "betty:243",
+      "variant": "contextual",
+      "tokens": 28,
+      "base_loss": 1.4113409519195557,
+      "adapter_loss": 1.2006691694259644
+    },
+    {
+      "group": "train",
+      "index": 181,
+      "id": "catherine:87",
+      "variant": "contextual",
+      "tokens": 28,
+      "base_loss": 2.4838550090789795,
+      "adapter_loss": 2.3411929607391357
+    },
+    {
+      "group": "train",
+      "index": 182,
+      "id": "betty:160",
+      "variant": "contextual",
+      "tokens": 25,
+      "base_loss": 2.2040064334869385,
+      "adapter_loss": 2.065567970275879
+    },
+    {
+      "group": "train",
+      "index": 183,
+      "id": 108,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 3.0700933933258057,
+      "adapter_loss": 2.334099292755127
+    },
+    {
+      "group": "train",
+      "index": 184,
+      "id": 122,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 3.984236001968384,
+      "adapter_loss": 3.200474262237549
+    },
+    {
+      "group": "train",
+      "index": 185,
+      "id": "alice:38",
+      "variant": "contextual",
+      "tokens": 17,
+      "base_loss": 1.8607784509658813,
+      "adapter_loss": 1.6379058361053467
+    },
+    {
+      "group": "train",
+      "index": 186,
+      "id": "betty:2",
+      "variant": "contextual",
+      "tokens": 19,
+      "base_loss": 1.8983101844787598,
+      "adapter_loss": 1.6626360416412354
+    },
+    {
+      "group": "train",
+      "index": 187,
+      "id": "catherine:19",
+      "variant": "contextual",
+      "tokens": 13,
+      "base_loss": 1.8968751430511475,
+      "adapter_loss": 1.5202406644821167
+    },
+    {
+      "group": "train",
+      "index": 188,
+      "id": 159,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 3.3252508640289307,
+      "adapter_loss": 2.8741800785064697
+    },
+    {
+      "group": "train",
+      "index": 189,
+      "id": "catherine:113",
+      "variant": "standalone-explicit-name",
+      "tokens": 32,
+      "base_loss": 0.9541438817977905,
+      "adapter_loss": 0.8535600304603577
+    },
+    {
+      "group": "train",
+      "index": 190,
+      "id": "synthetic-roles:011",
+      "variant": "standalone-explicit-name",
+      "tokens": 15,
+      "base_loss": 1.8187881708145142,
+      "adapter_loss": 1.4259628057479858
+    },
+    {
+      "group": "train",
+      "index": 191,
+      "id": 176,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.241417646408081,
+      "adapter_loss": 1.9700413942337036
+    },
+    {
+      "group": "train",
+      "index": 192,
+      "id": 223,
+      "variant": "reviewed-v2-replay",
+      "tokens": 30,
+      "base_loss": 2.220167875289917,
+      "adapter_loss": 2.034072160720825
+    },
+    {
+      "group": "train",
+      "index": 193,
+      "id": 155,
+      "variant": "reviewed-v2-replay",
+      "tokens": 5,
+      "base_loss": 4.337604522705078,
+      "adapter_loss": 2.7811167240142822
+    },
+    {
+      "group": "train",
+      "index": 194,
+      "id": 162,
+      "variant": "reviewed-v2-replay",
+      "tokens": 7,
+      "base_loss": 4.1040425300598145,
+      "adapter_loss": 2.9397714138031006
+    },
+    {
+      "group": "train",
+      "index": 195,
+      "id": "alice:97",
+      "variant": "contextual",
+      "tokens": 10,
+      "base_loss": 5.510226249694824,
+      "adapter_loss": 5.023179531097412
+    },
+    {
+      "group": "train",
+      "index": 196,
+      "id": "daisy:62",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.6743593215942383,
+      "adapter_loss": 1.906142234802246
+    },
+    {
+      "group": "train",
+      "index": 197,
+      "id": "catherine:111",
+      "variant": "contextual",
+      "tokens": 38,
+      "base_loss": 1.1765508651733398,
+      "adapter_loss": 1.0651723146438599
+    },
+    {
+      "group": "train",
+      "index": 198,
+      "id": "synthetic-roles:019",
+      "variant": "standalone-explicit-name",
+      "tokens": 22,
+      "base_loss": 1.2458910942077637,
+      "adapter_loss": 1.0441739559173584
+    },
+    {
+      "group": "train",
+      "index": 199,
+      "id": 164,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.5837833881378174,
+      "adapter_loss": 1.9901989698410034
+    },
+    {
+      "group": "train",
+      "index": 200,
+      "id": "catherine:113",
+      "variant": "contextual",
+      "tokens": 32,
+      "base_loss": 1.144421100616455,
+      "adapter_loss": 0.9918432235717773
+    },
+    {
+      "group": "train",
+      "index": 201,
+      "id": "daisy:44",
+      "variant": "contextual",
+      "tokens": 24,
+      "base_loss": 2.0003421306610107,
+      "adapter_loss": 1.8339179754257202
+    },
+    {
+      "group": "train",
+      "index": 202,
+      "id": 78,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.4512858390808105,
+      "adapter_loss": 1.937064528465271
+    },
+    {
+      "group": "train",
+      "index": 203,
+      "id": "catherine:127",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 1.9881402254104614,
+      "adapter_loss": 1.7357730865478516
+    },
+    {
+      "group": "train",
+      "index": 204,
+      "id": "synthetic-roles:010",
+      "variant": "standalone-explicit-name",
+      "tokens": 22,
+      "base_loss": 1.1219769716262817,
+      "adapter_loss": 0.9312741756439209
+    },
+    {
+      "group": "train",
+      "index": 205,
+      "id": "betty:2",
+      "variant": "standalone-explicit-name",
+      "tokens": 19,
+      "base_loss": 2.220454454421997,
+      "adapter_loss": 1.9733240604400635
+    },
+    {
+      "group": "train",
+      "index": 206,
+      "id": "catherine:153",
+      "variant": "contextual",
+      "tokens": 21,
+      "base_loss": 2.01727294921875,
+      "adapter_loss": 1.7531287670135498
+    },
+    {
+      "group": "train",
+      "index": 207,
+      "id": 177,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.270368814468384,
+      "adapter_loss": 1.6908375024795532
+    },
+    {
+      "group": "train",
+      "index": 208,
+      "id": "daisy:59",
+      "variant": "contextual",
+      "tokens": 29,
+      "base_loss": 1.7219759225845337,
+      "adapter_loss": 1.441590428352356
+    },
+    {
+      "group": "train",
+      "index": 209,
+      "id": "daisy:55",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 2.7973687648773193,
+      "adapter_loss": 2.296795129776001
+    },
+    {
+      "group": "train",
+      "index": 210,
+      "id": "alice:69",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 1.5967837572097778,
+      "adapter_loss": 1.3992871046066284
+    },
+    {
+      "group": "train",
+      "index": 211,
+      "id": "catherine:123",
+      "variant": "contextual",
+      "tokens": 8,
+      "base_loss": 3.9437766075134277,
+      "adapter_loss": 3.2144410610198975
+    },
+    {
+      "group": "train",
+      "index": 212,
+      "id": 27,
+      "variant": "reviewed-v2-replay",
+      "tokens": 16,
+      "base_loss": 2.351983070373535,
+      "adapter_loss": 1.8237245082855225
+    },
+    {
+      "group": "train",
+      "index": 213,
+      "id": 126,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.183133125305176,
+      "adapter_loss": 1.617785930633545
+    },
+    {
+      "group": "train",
+      "index": 214,
+      "id": 1,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 2.337376594543457,
+      "adapter_loss": 1.85712730884552
+    },
+    {
+      "group": "train",
+      "index": 215,
+      "id": "alice:54",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.8346145153045654,
+      "adapter_loss": 1.6477861404418945
+    },
+    {
+      "group": "train",
+      "index": 216,
+      "id": 200,
+      "variant": "reviewed-v2-replay",
+      "tokens": 6,
+      "base_loss": 3.818969488143921,
+      "adapter_loss": 2.456871271133423
+    },
+    {
+      "group": "train",
+      "index": 217,
+      "id": "alice:29",
+      "variant": "contextual",
+      "tokens": 35,
+      "base_loss": 1.4944261312484741,
+      "adapter_loss": 1.4009555578231812
+    },
+    {
+      "group": "train",
+      "index": 218,
+      "id": 55,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 1.7631388902664185,
+      "adapter_loss": 1.370158314704895
+    },
+    {
+      "group": "train",
+      "index": 219,
+      "id": "alice:139",
+      "variant": "contextual",
+      "tokens": 10,
+      "base_loss": 2.43955659866333,
+      "adapter_loss": 1.970821738243103
+    },
+    {
+      "group": "train",
+      "index": 220,
+      "id": 151,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 3.0260374546051025,
+      "adapter_loss": 2.613684892654419
+    },
+    {
+      "group": "train",
+      "index": 221,
+      "id": 178,
+      "variant": "reviewed-v2-replay",
+      "tokens": 18,
+      "base_loss": 1.9494071006774902,
+      "adapter_loss": 1.6733746528625488
+    },
+    {
+      "group": "train",
+      "index": 222,
+      "id": "betty:155",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 1.705872893333435,
+      "adapter_loss": 1.3184748888015747
+    },
+    {
+      "group": "train",
+      "index": 223,
+      "id": "synthetic-roles:006",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 1.794061303138733,
+      "adapter_loss": 1.5075095891952515
+    },
+    {
+      "group": "train",
+      "index": 224,
+      "id": "catherine:144",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 1.9865504503250122,
+      "adapter_loss": 1.5872410535812378
+    },
+    {
+      "group": "train",
+      "index": 225,
+      "id": "synthetic-roles:004",
+      "variant": "contextual",
+      "tokens": 28,
+      "base_loss": 1.7183847427368164,
+      "adapter_loss": 1.529166340827942
+    },
+    {
+      "group": "train",
+      "index": 226,
+      "id": "daisy:40",
+      "variant": "contextual",
+      "tokens": 24,
+      "base_loss": 1.6396993398666382,
+      "adapter_loss": 1.4461201429367065
+    },
+    {
+      "group": "train",
+      "index": 227,
+      "id": 228,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.853341817855835,
+      "adapter_loss": 2.197805404663086
+    },
+    {
+      "group": "train",
+      "index": 228,
+      "id": "betty:93",
+      "variant": "contextual",
+      "tokens": 22,
+      "base_loss": 2.521832227706909,
+      "adapter_loss": 2.2342543601989746
+    },
+    {
+      "group": "train",
+      "index": 229,
+      "id": "synthetic-roles:014",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.492272138595581,
+      "adapter_loss": 1.2614719867706299
+    },
+    {
+      "group": "train",
+      "index": 230,
+      "id": "synthetic-roles:002",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 1.5179334878921509,
+      "adapter_loss": 1.2859046459197998
+    },
+    {
+      "group": "train",
+      "index": 231,
+      "id": "synthetic-roles:003",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 2.072497844696045,
+      "adapter_loss": 1.7989921569824219
+    },
+    {
+      "group": "train",
+      "index": 232,
+      "id": "alice:138",
+      "variant": "contextual",
+      "tokens": 14,
+      "base_loss": 2.0761451721191406,
+      "adapter_loss": 1.8113136291503906
+    },
+    {
+      "group": "train",
+      "index": 233,
+      "id": 37,
+      "variant": "reviewed-v2-replay",
+      "tokens": 10,
+      "base_loss": 2.1993823051452637,
+      "adapter_loss": 1.6323286294937134
+    },
+    {
+      "group": "train",
+      "index": 234,
+      "id": "betty:44",
+      "variant": "standalone-explicit-name",
+      "tokens": 25,
+      "base_loss": 2.0214877128601074,
+      "adapter_loss": 1.8178834915161133
+    },
+    {
+      "group": "train",
+      "index": 235,
+      "id": "catherine:144",
+      "variant": "standalone-explicit-name",
+      "tokens": 11,
+      "base_loss": 2.097383737564087,
+      "adapter_loss": 1.5699783563613892
+    },
+    {
+      "group": "train",
+      "index": 236,
+      "id": "catherine:108",
+      "variant": "standalone-explicit-name",
+      "tokens": 20,
+      "base_loss": 1.5206162929534912,
+      "adapter_loss": 1.3300315141677856
+    },
+    {
+      "group": "train",
+      "index": 237,
+      "id": 235,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 2.7930612564086914,
+      "adapter_loss": 1.896809697151184
+    },
+    {
+      "group": "train",
+      "index": 238,
+      "id": 220,
+      "variant": "reviewed-v2-replay",
+      "tokens": 8,
+      "base_loss": 4.638978004455566,
+      "adapter_loss": 3.9253346920013428
+    },
+    {
+      "group": "train",
+      "index": 239,
+      "id": "betty:239",
+      "variant": "contextual",
+      "tokens": 15,
+      "base_loss": 2.8466379642486572,
+      "adapter_loss": 2.567110300064087
+    },
+    {
+      "group": "train",
+      "index": 240,
+      "id": "alice:175",
+      "variant": "contextual",
+      "tokens": 12,
+      "base_loss": 2.590243101119995,
+      "adapter_loss": 2.1024696826934814
+    },
+    {
+      "group": "train",
+      "index": 241,
+      "id": "synthetic-roles:012",
+      "variant": "standalone-explicit-name",
+      "tokens": 17,
+      "base_loss": 2.0121092796325684,
+      "adapter_loss": 1.7492177486419678
+    },
+    {
+      "group": "train",
+      "index": 242,
+      "id": "alice:139",
+      "variant": "standalone-explicit-name",
+      "tokens": 10,
+      "base_loss": 3.144855260848999,
+      "adapter_loss": 2.5112245082855225
+    },
+    {
+      "group": "train",
+      "index": 243,
+      "id": 265,
+      "variant": "reviewed-v2-replay",
+      "tokens": 9,
+      "base_loss": 2.111361503601074,
+      "adapter_loss": 1.792258620262146
+    },
+    {
+      "group": "train",
+      "index": 244,
+      "id": 132,
+      "variant": "reviewed-v2-replay",
+      "tokens": 12,
+      "base_loss": 2.997882127761841,
+      "adapter_loss": 2.6116065979003906
+    },
+    {
+      "group": "train",
+      "index": 245,
+      "id": "daisy:103",
+      "variant": "contextual",
+      "tokens": 14,
+      "base_loss": 2.244440793991089,
+      "adapter_loss": 1.7840222120285034
+    },
+    {
+      "group": "train",
+      "index": 246,
+      "id": 11,
+      "variant": "reviewed-v2-replay",
+      "tokens": 11,
+      "base_loss": 2.6193933486938477,
+      "adapter_loss": 2.0834884643554688
+    },
+    {
+      "group": "train",
+      "index": 247,
+      "id": "catherine:126",
+      "variant": "contextual",
+      "tokens": 11,
+      "base_loss": 2.8735668659210205,
+      "adapter_loss": 2.3672215938568115
+    },
+    {
+      "group": "train",
+      "index": 248,
+      "id": "betty:44",
+      "variant": "contextual",
+      "tokens": 25,
+      "base_loss": 1.7577557563781738,
+      "adapter_loss": 1.5302892923355103
+    },
+    {
+      "group": "train",
+      "index": 249,
+      "id": "synthetic-roles:024",
+      "variant": "standalone-explicit-name",
+      "tokens": 21,
+      "base_loss": 1.5835723876953125,
+      "adapter_loss": 1.3695169687271118
+    },
+    {
+      "group": "train",
+      "index": 250,
+      "id": 125,
+      "variant": "reviewed-v2-replay",
+      "tokens": 6,
+      "base_loss": 3.3404061794281006,
+      "adapter_loss": 2.3763794898986816
+    },
+    {
+      "group": "train",
+      "index": 251,
+      "id": 52,
+      "variant": "reviewed-v2-replay",
+      "tokens": 13,
+      "base_loss": 2.6497819423675537,
+      "adapter_loss": 2.1380257606506348
+    },
+    {
+      "group": "train",
+      "index": 252,
+      "id": 113,
+      "variant": "reviewed-v2-replay",
+      "tokens": 15,
+      "base_loss": 2.5186288356781006,
+      "adapter_loss": 2.211319923400879
+    },
+    {
+      "group": "train",
+      "index": 253,
+      "id": 150,
+      "variant": "reviewed-v2-replay",
+      "tokens": 14,
+      "base_loss": 1.6389201879501343,
+      "adapter_loss": 1.4030780792236328
+    },
+    {
+      "group": "train",
+      "index": 254,
+      "id": "catherine:122",
+      "variant": "contextual",
+      "tokens": 43,
+      "base_loss": 1.753754734992981,
+      "adapter_loss": 1.6334294080734253
+    },
+    {
+      "group": "train",
+      "index": 255,
+      "id": "synthetic-roles:007",
+      "variant": "contextual",
+      "tokens": 20,
+      "base_loss": 2.284233808517456,
+      "adapter_loss": 2.0443685054779053
+    },
+    {
+      "group": "validation",
+      "index": 0,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 10,
+      "base_loss": 4.840359687805176,
+      "adapter_loss": 4.340112209320068
+    },
+    {
+      "group": "validation",
+      "index": 1,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 10,
+      "base_loss": 3.2369847297668457,
+      "adapter_loss": 2.737928628921509
+    },
+    {
+      "group": "validation",
+      "index": 2,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 12,
+      "base_loss": 3.6691226959228516,
+      "adapter_loss": 3.045024871826172
+    },
+    {
+      "group": "validation",
+      "index": 3,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 10,
+      "base_loss": 3.22113037109375,
+      "adapter_loss": 2.5832228660583496
+    },
+    {
+      "group": "validation",
+      "index": 4,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 6,
+      "base_loss": 4.255173683166504,
+      "adapter_loss": 3.4384548664093018
+    },
+    {
+      "group": "validation",
+      "index": 5,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 16,
+      "base_loss": 5.153882026672363,
+      "adapter_loss": 4.862339019775391
+    },
+    {
+      "group": "validation",
+      "index": 6,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 9,
+      "base_loss": 3.7345380783081055,
+      "adapter_loss": 2.726628303527832
+    },
+    {
+      "group": "validation",
+      "index": 7,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 2.9347658157348633,
+      "adapter_loss": 2.086972713470459
+    },
+    {
+      "group": "validation",
+      "index": 8,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 17,
+      "base_loss": 2.1711812019348145,
+      "adapter_loss": 1.8528928756713867
+    },
+    {
+      "group": "validation",
+      "index": 9,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 15,
+      "base_loss": 4.779623508453369,
+      "adapter_loss": 4.389885425567627
+    },
+    {
+      "group": "validation",
+      "index": 10,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 12,
+      "base_loss": 3.330940008163452,
+      "adapter_loss": 2.7948131561279297
+    },
+    {
+      "group": "validation",
+      "index": 11,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 15,
+      "base_loss": 5.473631381988525,
+      "adapter_loss": 5.131171226501465
+    },
+    {
+      "group": "validation",
+      "index": 12,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 4.012992858886719,
+      "adapter_loss": 3.3085925579071045
+    },
+    {
+      "group": "validation",
+      "index": 13,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 10,
+      "base_loss": 2.8493919372558594,
+      "adapter_loss": 2.2541565895080566
+    },
+    {
+      "group": "validation",
+      "index": 14,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 5,
+      "base_loss": 4.817918300628662,
+      "adapter_loss": 3.9121253490448
+    },
+    {
+      "group": "validation",
+      "index": 15,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 3.4066851139068604,
+      "adapter_loss": 2.6644020080566406
+    },
+    {
+      "group": "validation",
+      "index": 16,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 13,
+      "base_loss": 2.4635653495788574,
+      "adapter_loss": 2.0099737644195557
+    },
+    {
+      "group": "validation",
+      "index": 17,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 10,
+      "base_loss": 2.9419949054718018,
+      "adapter_loss": 2.322162628173828
+    },
+    {
+      "group": "validation",
+      "index": 18,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 7,
+      "base_loss": 5.793135166168213,
+      "adapter_loss": 5.031180381774902
+    },
+    {
+      "group": "validation",
+      "index": 19,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 3.2513740062713623,
+      "adapter_loss": 2.4085185527801514
+    },
+    {
+      "group": "validation",
+      "index": 20,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 24,
+      "base_loss": 1.710487961769104,
+      "adapter_loss": 1.5008102655410767
+    },
+    {
+      "group": "validation",
+      "index": 21,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 5,
+      "base_loss": 4.2902421951293945,
+      "adapter_loss": 2.839341163635254
+    },
+    {
+      "group": "validation",
+      "index": 22,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 8.504754066467285,
+      "adapter_loss": 7.840753555297852
+    },
+    {
+      "group": "validation",
+      "index": 23,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 7,
+      "base_loss": 2.945749044418335,
+      "adapter_loss": 2.0716631412506104
+    },
+    {
+      "group": "validation",
+      "index": 24,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 9,
+      "base_loss": 2.729565382003784,
+      "adapter_loss": 1.984397053718567
+    },
+    {
+      "group": "validation",
+      "index": 25,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 7,
+      "base_loss": 3.609177350997925,
+      "adapter_loss": 2.634617567062378
+    },
+    {
+      "group": "validation",
+      "index": 26,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 16,
+      "base_loss": 2.973264217376709,
+      "adapter_loss": 2.659822940826416
+    },
+    {
+      "group": "validation",
+      "index": 27,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 14,
+      "base_loss": 4.842867851257324,
+      "adapter_loss": 4.6488356590271
+    },
+    {
+      "group": "validation",
+      "index": 28,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 9,
+      "base_loss": 3.2358548641204834,
+      "adapter_loss": 2.527216672897339
+    },
+    {
+      "group": "validation",
+      "index": 29,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 8,
+      "base_loss": 3.940133810043335,
+      "adapter_loss": 3.0844428539276123
+    },
+    {
+      "group": "validation",
+      "index": 30,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 13,
+      "base_loss": 2.6920647621154785,
+      "adapter_loss": 2.099216938018799
+    },
+    {
+      "group": "validation",
+      "index": 31,
+      "id": null,
+      "variant": "old-validation",
+      "tokens": 9,
+      "base_loss": 3.3878326416015625,
+      "adapter_loss": 2.4701151847839355
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "main",
+  "actual_optimizer_steps": 128,
+  "training_seconds": 645.3992495329949,
+  "skipped_updates_this_process": 0,
+  "base_dtype": "FP16",
+  "adapter_dtype": "FP32",
+  "quantization": null,
+  "learning_rate": 2e-05,
+  "rank": 8,
+  "alpha": 16,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "gradient_accumulation": 8,
+  "peak_gpu_allocated_mib": 3881.87890625
+}

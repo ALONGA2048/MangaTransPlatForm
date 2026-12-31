@@ -1,0 +1,18 @@
+{
+  "fixed_data_hashes_verified": true,
+  "original_train_and_holdout_hashes_unchanged": true,
+  "old_run003_adapter_unchanged": true,
+  "launch_source_hashes_unchanged": true,
+  "sanity_gate_passed_at_step": 64,
+  "main_actual_optimizer_steps": [
+    32,
+    64,
+    128
+  ],
+  "main_skipped_updates": 0,
+  "correct_supervised_tokens": 4046,
+  "post_eos_supervised": 0,
+  "main_all_160_eval_generations_reached_eos": true,
+  "all_checkpoints_reloaded_and_matched_30_predictions": true,
+  "new_adapter_deployed": false
+}

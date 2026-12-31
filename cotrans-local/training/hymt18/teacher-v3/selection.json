@@ -1,0 +1,17 @@
+{
+  "eligible_train": 214,
+  "candidate_count": 128,
+  "explicit_name_candidates": 26,
+  "supplemental_context_probes": 12,
+  "split": "common.jsonl reserved; other four routes train; exact original holdout/probe sources excluded anywhere in context",
+  "context": "real adjacent dialogue in same contiguous non-narration segment; no splicing",
+  "source_sha256": {
+    "alice.jsonl": "13db15c4a22ee456e5d6b8b9c9ca5868cde5f10aecfd923dc80405d42ccb92f4",
+    "betty.jsonl": "03600d71df73cd7b17fe336ddf2e02448b47fda5855b293243214800eff7f0bb",
+    "catherine.jsonl": "21e5d746a3eab40f26340f9c5d32241f26a9fa66d683e343c76ac624fc8ffbe1",
+    "common.jsonl": "70523d53cc5f093fd668786aea126cc36ef1e8e7a710c3387522e4c4f552c3e5",
+    "daisy.jsonl": "017d6e7344b71c93d3ef3089f3a1ea93c06b283cbfbf0fa055f61bad76fc127e",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "11e5af63e42ed95763b9e7452f4eb1089acf65217f83267a524f4dc260e06365"
+  }
+}

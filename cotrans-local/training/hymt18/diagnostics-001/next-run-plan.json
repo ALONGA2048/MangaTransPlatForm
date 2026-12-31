@@ -1,0 +1,16 @@
+{
+  "status": "diagnosis complete; next training not executed",
+  "primary_change": "unquantized FP16 base with FP32 LoRA; no NF4",
+  "model_revision_file": "base-model-source.json",
+  "label_fix": "assistant answer plus first EOS only; mask or truncate later template terminator",
+  "lora": {"rank":8,"alpha":16,"dropout":0.05,"target_modules":["q_proj","v_proj"]},
+  "initial_learning_rate":0.00002,
+  "micro_batch":1,
+  "gradient_accumulation":8,
+  "sanity_fit_unique_examples":16,
+  "sanity_checkpoints_steps":[0,16,32,64],
+  "formal_budget_checkpoints_steps":[32,64,128],
+  "gates":["FP16 baseline parity with Q8 on key meanings", "correct label boundaries", "finite optimizer-step stability test", "training examples learn required semantic roles", "independent validation improves without reference leakage"],
+  "do_not_change_simultaneously":["dataset", "learning rate", "rank", "target modules", "prompt format"],
+  "optimizer_updates_in_this_diagnosis":0
+}

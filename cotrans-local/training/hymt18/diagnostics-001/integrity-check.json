@@ -1,0 +1,10 @@
+{
+  "adapter_checkpoint_hash_unchanged": true,
+  "training_and_holdout_hashes_unchanged": true,
+  "optimizer_updates_performed": 0,
+  "nf4_gradient_tensors_finite": 128,
+  "fp16_gradient_tensors_finite": 128,
+  "rope_mismatch_ruled_out": true,
+  "new_training_started": false,
+  "new_adapter_deployed": false
+}

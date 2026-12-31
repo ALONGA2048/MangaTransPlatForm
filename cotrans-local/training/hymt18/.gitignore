@@ -1,0 +1,9 @@
+base-model/
+run-*/adapter/
+run-*/tokenizer/
+__pycache__/
+*.part
+run-*/checkpoints/*/adapter/
+run-*/checkpoints/*/training-state.pt
+sanity-*/checkpoints/*/adapter/
+sanity-*/checkpoints/*/training-state.pt

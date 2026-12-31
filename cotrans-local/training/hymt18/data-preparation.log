@@ -1,0 +1,24 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'mscale', 'alpha', 'beta_fast'}
+{
+  "raw_pairs": 5913,
+  "filtered_pairs": 5823,
+  "filters": {
+    "script": 24,
+    "length": 47,
+    "duplicate": 19
+  },
+  "split_counts": {
+    "test": 128,
+    "validation": 128,
+    "train": 1024
+  },
+  "seed": 20261231,
+  "tokenizer_max_full_sequence": 192,
+  "train_tokens_median": 64.0,
+  "archive_sha256": "ebeb1c8f8e59f89e4503d90a0a12502d068ac43ed75798f040ebb0f5b926a5ad",
+  "files_sha256": {
+    "test.jsonl": "78a4989f536900fdbbb472f1a25d135cabcd07c3da2a40f0b5fe754b6df27c7a",
+    "train.jsonl": "b17d1d5901a2c189c05972b3580ec88baad51ac717fab6aaacee8cbf0eab4397",
+    "validation.jsonl": "1093a5a5262096f4e1ebdb578f7be9fccd79ce0c09587ce19e6a9e1c7b00264e"
+  }
+}

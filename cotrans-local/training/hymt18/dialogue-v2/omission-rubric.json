@@ -1,0 +1,13 @@
+{
+  "purpose": "Qualitative regression checks fixed before run-002 output inspection; not a blind human evaluation or an automatic accuracy score",
+  "checks": [
+    {"id":"probe_timing", "source":"今さら逃げろって？", "required_meaning":["now/at this late stage", "being told to flee/run", "question/incredulity"], "failure_example":"快跑啊？ omits the late timing and changes the intent"},
+    {"id":"probe_name_and_direction", "source":"ナツに借りた本、返した？", "required_meaning":["the name ナツ, transliterated without inventing identity", "book borrowed from that person", "question about whether it was returned"], "failure_example":"借來的書還給你啦？ omits the name and invents the addressee as recipient"},
+    {"id":"probe_negation", "source":"別に怒ってないけど。", "required_meaning":["not angry", "qualified or softening tone rather than a new affirmative claim"]},
+    {"id":"test_roles", "source":"私って太ってると思う？", "required_meaning":["listener being asked", "whether the speaker is fat", "question"]},
+    {"id":"test_quantity", "source":"電車は後五分で発車します。", "required_meaning":["train", "departs", "in five minutes"]},
+    {"id":"test_names", "source":"トニー君は私よりも上手に英語を話す。", "required_meaning":["Tony", "English", "better than the speaker"]},
+    {"id":"test_dialogue", "source":"「あなたは仕事が気に入っていると思います」「いやそれどころか、嫌いです」", "required_meaning":["speaker one believes listener likes the job", "speaker two rejects that and says they hate it", "two utterances"]},
+    {"id":"test_idiom", "source":"タカシは普段カッコつけてるけど、彼女の前ではめろめろになるんだぜ。", "required_meaning":["Takashi", "usually acts cool", "but becomes lovestruck in front of his girlfriend"]}
+  ]
+}

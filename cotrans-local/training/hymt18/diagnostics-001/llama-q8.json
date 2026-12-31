@@ -1,0 +1,120 @@
+{
+  "model": "Hy-MT3-1.8B-Q8_0.gguf",
+  "adapter_applied": false,
+  "items": [
+    {
+      "source": "もう食べた？",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\nもう食べた？",
+      "q8_prediction": "已吃過了嗎？",
+      "nf4_saved_base": "已吃嗎？",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 2,
+        "prompt_n": 46,
+        "prompt_ms": 228.631,
+        "prompt_per_token_ms": 4.970239130434782,
+        "prompt_per_second": 201.19756288517306,
+        "predicted_n": 8,
+        "predicted_ms": 127.717,
+        "predicted_per_token_ms": 18.245285714285714,
+        "predicted_per_second": 54.80867856275985
+      },
+      "seconds": 0.75
+    },
+    {
+      "source": "今さら逃げろって？",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\n今さら逃げろって？",
+      "q8_prediction": "現在才叫我跑？",
+      "nf4_saved_base": "現在才叫你跑？",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 41,
+        "prompt_n": 8,
+        "prompt_ms": 28.823,
+        "prompt_per_token_ms": 3.602875,
+        "prompt_per_second": 277.55611837768447,
+        "predicted_n": 6,
+        "predicted_ms": 85.263,
+        "predicted_per_token_ms": 17.0526,
+        "predicted_per_second": 58.64208390509365
+      },
+      "seconds": 0.125
+    },
+    {
+      "source": "ナツに借りた本、返した？",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\nナツに借りた本、返した？",
+      "q8_prediction": "向夏借的書，還了嗎？",
+      "nf4_saved_base": "借來的書還了嗎？",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 41,
+        "prompt_n": 12,
+        "prompt_ms": 86.947,
+        "prompt_per_token_ms": 7.245583333333333,
+        "prompt_per_second": 138.0151126548357,
+        "predicted_n": 12,
+        "predicted_ms": 336.401,
+        "predicted_per_token_ms": 30.581909090909093,
+        "predicted_per_second": 32.69907045460626
+      },
+      "seconds": 0.42200000025331974
+    },
+    {
+      "source": "別に怒ってないけど。",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\n別に怒ってないけど。",
+      "q8_prediction": "其實沒在生氣啦。",
+      "nf4_saved_base": "我其實沒生氣啦。",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 41,
+        "prompt_n": 9,
+        "prompt_ms": 25.724,
+        "prompt_per_token_ms": 2.8582222222222224,
+        "prompt_per_second": 349.867827709532,
+        "predicted_n": 9,
+        "predicted_ms": 141.582,
+        "predicted_per_token_ms": 17.69775,
+        "predicted_per_second": 56.50435789860293
+      },
+      "seconds": 0.17200000025331974
+    },
+    {
+      "source": "マジで？それはさすがに無理だって。",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\nマジで？それはさすがに無理だって。",
+      "q8_prediction": "真的嗎？那實在是太勉強了吧。",
+      "nf4_saved_base": "真的嗎？那實在是太勉強了啦。",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 41,
+        "prompt_n": 16,
+        "prompt_ms": 26.294,
+        "prompt_per_token_ms": 1.643375,
+        "prompt_per_second": 608.5038411804975,
+        "predicted_n": 14,
+        "predicted_ms": 234.015,
+        "predicted_per_token_ms": 18.001153846153844,
+        "predicted_per_second": 55.55199453026515
+      },
+      "seconds": 0.2809999994933605
+    },
+    {
+      "source": "ちょっと待って、話が違うじゃん。",
+      "prompt": "将以下文本翻译为台灣繁體中文，注意只需要输出翻译后的结果，不要额外解释。使用自然简短的漫画对白。不猜测残缺文字，不添加剧情。\nちょっと待って、話が違うじゃん。",
+      "q8_prediction": "等一下，講的可是不一樣啊。",
+      "nf4_saved_base": "等一下，事情不一樣吧。",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 41,
+        "prompt_n": 15,
+        "prompt_ms": 26.226,
+        "prompt_per_token_ms": 1.7484,
+        "prompt_per_second": 571.9514985129262,
+        "predicted_n": 11,
+        "predicted_ms": 179.077,
+        "predicted_per_token_ms": 17.9077,
+        "predicted_per_second": 55.8419004115548
+      },
+      "seconds": 0.20299999974668026
+    }
+  ]
+}

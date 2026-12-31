@@ -1,0 +1,6 @@
+{
+  "eligible_candidates": 1838,
+  "review_candidates": 280,
+  "exclusion": "all original validation/test sources and targets; six fixed probes; exact normalized duplicates; no lyric markers",
+  "seed": 20261231
+}

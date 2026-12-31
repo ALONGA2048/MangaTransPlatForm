@@ -1,0 +1,50 @@
+{
+  "sanity_unique_sources": 16,
+  "sanity_data": "fp16-v4/sanity16.jsonl",
+  "main_data": "fp16-v4/fixed-train256.jsonl",
+  "sanity_checks_at_steps": [
+    0,
+    16,
+    32,
+    64
+  ],
+  "gate_requirements": {
+    "all_16_core_semantic_fact_sets_pass_AI_review": true,
+    "all_explicit_names_preserved": true,
+    "zero_borrow_lend_or_sender_recipient_inversions": true,
+    "fixed_set_loss_reduction_at_least": 0.2,
+    "all_gradients_and_updates_finite": true
+  },
+  "gate_note": "Preregistered small-set fit check, not independent translation accuracy. Do not relax the gate after viewing results. If unmet by step64, stop without main training.",
+  "initialization": "sanity and main each start from fresh original FP16 base + fresh r8 LoRA; no warm-start across stages",
+  "fixed_hyperparameters": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "learning_rate": 2e-05,
+    "micro_batch": 1,
+    "gradient_accumulation": 8,
+    "clip_norm": 1,
+    "constant_lr": true,
+    "max_full_tokens": 512,
+    "loss_scaling": "GradScaler init256; count actual optimizer updates"
+  },
+  "main_checkpoints": [
+    0,
+    32,
+    64,
+    128
+  ],
+  "primary_eval": "unchanged original 24 test +6 probes; corrected-mask NLL on unchanged 32 validation; supplemental original10 context cases",
+  "files_sha256": {
+    "fp16-v4/sanity16.jsonl": "7f36624259d6268fbcb1e5de9a3437767c3fe985bf036d929e2cc4e44b0d62cf",
+    "fp16-v4/fixed-train256.jsonl": "0fd67ae572e533f02dd748710b244af0d8d557bec2b79c7fcd66f6ee821fe46f",
+    "data/test.jsonl": "78a4989f536900fdbbb472f1a25d135cabcd07c3da2a40f0b5fe754b6df27c7a",
+    "data/validation.jsonl": "1093a5a5262096f4e1ebdb578f7be9fccd79ce0c09587ce19e6a9e1c7b00264e",
+    "teacher-v3/context-eval.jsonl": "ab6b5c1559382b1d1a9c87f7e25d8d9f5c9172edaa420ee5ce5d94628bf04f17"
+  }
+}

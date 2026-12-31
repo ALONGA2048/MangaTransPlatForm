@@ -1,0 +1,9 @@
+{
+  "bytes": 5145531232,
+  "seed": 20261231,
+  "sha256": "e08a5098918c6615e1a84fbe714637237bfdc832e17761bdde4bb65878eb17c9",
+  "temperature": 0,
+  "file": "Hy-MT3-7B-Q4_K_M.gguf",
+  "context_size": 2048,
+  "alias": "hymt7"
+}

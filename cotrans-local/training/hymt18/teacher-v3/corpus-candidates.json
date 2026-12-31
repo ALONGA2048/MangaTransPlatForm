@@ -1,0 +1,3618 @@
+[
+  {
+    "id": "daisy:58",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 58,
+    "source": "Daisyって中学の頃はそこまで「歌、命！」って感じじゃなかったと思うけど。どうしてまたそんなに？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 57,
+          "speaker": "Daisy",
+          "source": "そうです。私は教科書が配られたらさっさと1年分を勉強してしまうタイプなので。でないと、歌う時間を作れませんから。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 59,
+          "speaker": "Daisy",
+          "source": "地球にはあまり長くいられないかもしれないって、思ったから。 好きなことを一生懸命やろうと思ったんです。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": [
+      "Daisy"
+    ]
+  },
+  {
+    "id": "betty:44",
+    "file": "betty.jsonl",
+    "segment": 9,
+    "line": 44,
+    "source": "そういえばBetty先輩はカリキュラムとか違ってたのかな。",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 43,
+          "speaker": "モブ太",
+          "source": "さすがに３年生の授業はどれも難しいなぁ。"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 45,
+          "speaker": "モブ太",
+          "source": "どうだろ？　聞いてみたら？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "betty:2",
+    "file": "betty.jsonl",
+    "segment": 0,
+    "line": 2,
+    "source": "Betty先輩、外国ってどんな国に行ってたんですか？",
+    "speaker": "モブ太",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 1,
+          "speaker": "player",
+          "source": "（Bettyさんの周りに人だかりが出来てるな…）"
+        }
+      ],
+      "current_speaker": "モブ太",
+      "next_dialogue": [
+        {
+          "line": 3,
+          "speaker": "モブ衛門",
+          "source": "先輩は英語ペラペラっすか！？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "catherine:38",
+    "file": "catherine.jsonl",
+    "segment": 4,
+    "line": 38,
+    "source": "あ、Catherine。やっぱりここには公園の猫はいない？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 37,
+          "speaker": "Catherine",
+          "source": "あ、早速来てくれたんだ"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 39,
+          "speaker": "Catherine",
+          "source": "そうだね。奥の療養スペースのほうにいる。ちょっと待って、代表に聞いてくる"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "betty:224",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 224,
+    "source": "Bettyさんだよね。君、よくアストロアーツの天体写真コーナーに投稿している「Makino」じゃない、ひょっとして。",
+    "speaker": "地学教師",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 223,
+          "speaker": "Betty",
+          "source": "ありがとうございます。"
+        }
+      ],
+      "current_speaker": "地学教師",
+      "next_dialogue": [
+        {
+          "line": 225,
+          "speaker": "Betty",
+          "source": "えっ！？　あ、はい、多分…そのMakinoです…。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "catherine:61",
+    "file": "catherine.jsonl",
+    "segment": 9,
+    "line": 61,
+    "source": "ためになるなぁ。しっかし、学校にいるCatherineとはイメージ付かなかったよ",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 60,
+          "speaker": "Catherine",
+          "source": "地域猫活動は地域の人の理解が大切だから、そこんとこよろしくね"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 62,
+          "speaker": "Catherine",
+          "source": "ニャンで？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "betty:33",
+    "file": "betty.jsonl",
+    "segment": 7,
+    "line": 33,
+    "source": "そうじゃない。先輩はやめて。Bettyでいい。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 32,
+          "speaker": "player",
+          "source": "センパイ？　知らないメーカーっすね。レアものっすか？"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 34,
+          "speaker": "player",
+          "source": "え、あ、はい。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "catherine:115",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 115,
+    "source": "Catherine、弟子入りさせてくれ！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 114,
+          "speaker": "player",
+          "source": "よし！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 116,
+          "speaker": "Catherine",
+          "source": "は？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "catherine:113",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 113,
+    "source": "（Catherine…かっこいいな。俺もCatherineに負けないように真剣に生きたい）",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 112,
+          "speaker": "player",
+          "source": "そりゃもちろん！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 114,
+          "speaker": "player",
+          "source": "よし！"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "alice:139",
+    "file": "alice.jsonl",
+    "segment": 31,
+    "line": 139,
+    "source": "俺と、Aliceが？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 138,
+          "speaker": "Alice",
+          "source": "近くに新しいカフェができたからさ、行ってみない？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 140,
+          "speaker": "Alice",
+          "source": "うん、2人で。…嫌かな？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "catherine:12",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 12,
+    "source": "保護？　え、どういうこと？　Catherineのバイト先って ？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 11,
+          "speaker": "Catherine",
+          "source": "あー、そのニャン様か…。今ね、吾輩のバイト先で保護してるよ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 13,
+          "speaker": "Catherine",
+          "source": "猫を保護するシェルター。ここにいたニャン様は怪我をしていたので、シェルター付属の動物病院で手当してもらってる。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "daisy:56",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 56,
+    "source": "受験生だしね。Daisyも勉強？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 55,
+          "speaker": "Daisy",
+          "source": "先輩。お勉強ですか。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 57,
+          "speaker": "Daisy",
+          "source": "そうです。私は教科書が配られたらさっさと1年分を勉強してしまうタイプなので。でないと、歌う時間を作れませんから。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": [
+      "Daisy"
+    ]
+  },
+  {
+    "id": "catherine:129",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 129,
+    "source": "Catherine！　外の道路の所にいるあれ…",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 128,
+          "speaker": "Catherine",
+          "source": "それは大変！　あの子まだ小さいから…"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 130,
+          "speaker": "Catherine",
+          "source": "危ない！ 急がないと！"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "alice:38",
+    "file": "alice.jsonl",
+    "segment": 7,
+    "line": 38,
+    "source": "Alice、今日はたこ焼き焼いてるんだ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 37,
+          "speaker": "モブ衛門",
+          "source": "ちーっす。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 39,
+          "speaker": "Alice",
+          "source": "そうだよ～。だいぶ上手くなったでしょ～。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "daisy:15",
+    "file": "daisy.jsonl",
+    "segment": 2,
+    "line": 15,
+    "source": "別にそれでいいよ。Daisyの歌って、聞いたこと無かったから聞いてみたいってだけだから。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 14,
+          "speaker": "Daisy",
+          "source": "えー…。まあ、先輩なら別に構いませんけど。私、好きな歌を勝手に練習するだけですよ。合いの手とかしませんし。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 16,
+          "speaker": "Daisy",
+          "source": "なんかそう言われると緊張しますが…。 私が歌の練習をするで、そこにいるだけなら構いませんよ。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": [
+      "Daisy"
+    ]
+  },
+  {
+    "id": "alice:74",
+    "file": "alice.jsonl",
+    "segment": 15,
+    "line": 74,
+    "source": "あるよ～。Aliceお勧めはなんと言ってもこの、ハッシュドポテトです！ お時間いただければ揚げたてを出せるよ～。",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 73,
+          "speaker": "player",
+          "source": "そういえばこの店、クレープやたこ焼き以外のメニューもあるの？"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 75,
+          "speaker": "モブ太",
+          "source": "へー、いいじゃん！"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "betty:36",
+    "file": "betty.jsonl",
+    "segment": 7,
+    "line": 36,
+    "source": "お、おう。そうだな、Betty。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 35,
+          "speaker": "Betty",
+          "source": "同級生だから、ね。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 37,
+          "speaker": "Betty",
+          "source": "うん、それでいい。えへへ～。これからよろしくね。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "catherine:117",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 117,
+    "source": "Catherine、まじすげーよ。だから弟子入り。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 116,
+          "speaker": "Catherine",
+          "source": "は？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 118,
+          "speaker": "Catherine",
+          "source": "だから、は？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "alice:27",
+    "file": "alice.jsonl",
+    "segment": 5,
+    "line": 27,
+    "source": "Alice、鳩苦手なんだっけ",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 26,
+          "speaker": "モブ太",
+          "source": "がーん。ごめん…"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 28,
+          "speaker": "Alice",
+          "source": "うん…。なんか、怖くない？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "catherine:144",
+    "file": "catherine.jsonl",
+    "segment": 19,
+    "line": 144,
+    "source": "Catherine！　どう？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 143,
+          "speaker": "軽トラックの運転手",
+          "source": "なーんだしょうがねぇ。迂回するよ"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 145,
+          "speaker": "Catherine",
+          "source": "無事に捕まえられたよ！"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "catherine:108",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 108,
+    "source": "Catherineはとにかく、誰にでも優しくありたいんだな。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 107,
+          "speaker": "Catherine",
+          "source": "私にとって幸せでいて欲しいっていうのは、笑っていて欲しいってことなのかもしれないね。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 109,
+          "speaker": "Catherine",
+          "source": "そういう言い方をされたのは初めてだね。ちょっと照れる。 …はい、肘、まがりまーす。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "daisy:119",
+    "file": "daisy.jsonl",
+    "segment": 21,
+    "line": 119,
+    "source": "そう、それでこそDaisyだ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 118,
+          "speaker": "Daisy",
+          "source": "かわいくないです、ぺっぺ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 120,
+          "speaker": "Daisy",
+          "source": "あーあ、行っちゃった。 お家に帰り損ねちゃったじゃないですか。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": [
+      "Daisy"
+    ]
+  },
+  {
+    "id": "betty:155",
+    "file": "betty.jsonl",
+    "segment": 35,
+    "line": 155,
+    "source": "ありがとう、Betty。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 154,
+          "speaker": "player",
+          "source": "ようやく念願叶ったよ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 156,
+          "speaker": "Betty",
+          "source": "そ、そんなこと言われても。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "alice:54",
+    "file": "alice.jsonl",
+    "segment": 11,
+    "line": 54,
+    "source": "Aliceならぜんぜんモデルやれそうなのに。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 53,
+          "speaker": "Alice",
+          "source": "でしょ～！　実は私、モデルに憧れてたからすっごく嬉しいんだ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 55,
+          "speaker": "Alice",
+          "source": "背がちっちゃいからね～"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "catherine:18",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 18,
+    "source": "（普段は面白キャラのCatherineがこんなに真面目になるなんて）",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 17,
+          "speaker": "Catherine",
+          "source": "色んな事情で引き取られてくるニャン様がいるからね。ショッキングな状態の子もいるから、かわいいばっかりじゃないけど。でも、だからこそ、吾輩たちに出来ることがあるって信じてる。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 19,
+          "speaker": "player",
+          "source": "そのシェルターって、見学いけるの？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": [
+      "Catherine"
+    ]
+  },
+  {
+    "id": "alice:5",
+    "file": "alice.jsonl",
+    "segment": 0,
+    "line": 5,
+    "source": "Alice、今日はシフト入ってたんだ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 4,
+          "speaker": "Alice",
+          "source": "いらっしゃいだよ～。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 6,
+          "speaker": "モブ太",
+          "source": "ちーっす。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": [
+      "Alice"
+    ]
+  },
+  {
+    "id": "catherine:128",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 128,
+    "source": "それは大変！　あの子まだ小さいから…",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 127,
+          "speaker": "スタッフ",
+          "source": "昨日保護した三毛の子が外に逃げちゃって…！"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 129,
+          "speaker": "player",
+          "source": "Catherine！　外の道路の所にいるあれ…"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:196",
+    "file": "betty.jsonl",
+    "segment": 43,
+    "line": 196,
+    "source": "その、あの。わわわわ、私、その。面倒くさいよ。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 195,
+          "speaker": "player",
+          "source": "というわけでこれからもよろしくな、Betty！"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 197,
+          "speaker": "player",
+          "source": "そうなの？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:76",
+    "file": "betty.jsonl",
+    "segment": 18,
+    "line": 76,
+    "source": "お、おう！ 俺でよければ喜んで！ なんといっても、同級生だからな！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 75,
+          "speaker": "Betty",
+          "source": "その…良かったら連れて行ってくれない？　私もまだ、この辺の道はよくわからないから。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 77,
+          "speaker": "Betty",
+          "source": "そうそう。同級生だもんね！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:226",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 226,
+    "source": "ふふっ。君達になら、安心して機材を出せるよ。良い写真が撮れたら、アタシにも見せてね。",
+    "speaker": "地学教師",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 225,
+          "speaker": "Betty",
+          "source": "えっ！？　あ、はい、多分…そのMakinoです…。"
+        }
+      ],
+      "current_speaker": "地学教師",
+      "next_dialogue": [
+        {
+          "line": 227,
+          "speaker": "Betty",
+          "source": "ありがとうございます"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:69",
+    "file": "alice.jsonl",
+    "segment": 15,
+    "line": 69,
+    "source": "新作クレープ始まってないから、それまだ秘密だよ～",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 68,
+          "speaker": "player",
+          "source": "今日も看板娘してるんだ"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 70,
+          "speaker": "モブ太",
+          "source": "なに看板娘って？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:239",
+    "file": "betty.jsonl",
+    "segment": 50,
+    "line": 239,
+    "source": "ねえ、そんなんじゃないって、どういうこと？",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 238,
+          "speaker": "player",
+          "source": "（目、目が据わっているんだが～！？）"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 240,
+          "speaker": "player",
+          "source": "あ、いや、その、それは。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:37",
+    "file": "catherine.jsonl",
+    "segment": 4,
+    "line": 37,
+    "source": "あ、早速来てくれたんだ",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 36,
+          "speaker": "player",
+          "source": "（公演の猫は…ここにはいないか）"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 38,
+          "speaker": "player",
+          "source": "あ、Catherine。やっぱりここには公園の猫はいない？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:44",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 44,
+    "source": "私はむしろ、かっこいいって言われたいんです。 かっこいいが、一番の褒め言葉です。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 43,
+          "speaker": "player",
+          "source": "あはははは。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 45,
+          "speaker": "player",
+          "source": "うろ覚え～～～なんて歌われても格好良くないぞ。 かわいいけど。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:86",
+    "file": "alice.jsonl",
+    "segment": 18,
+    "line": 86,
+    "source": "ぜんぜんツーンとしないな",
+    "speaker": "モブ太",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 85,
+          "speaker": "player",
+          "source": "うま！"
+        }
+      ],
+      "current_speaker": "モブ太",
+      "next_dialogue": [
+        {
+          "line": 87,
+          "speaker": "player",
+          "source": "そういえば、油分はわさびの辛みを抑えるって聞いたことある"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:89",
+    "file": "betty.jsonl",
+    "segment": 20,
+    "line": 89,
+    "source": "いや、俺も流星群ってやつ見てみたかったし。楽しみだよ。 ていうかそのバイク、いいな！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 88,
+          "speaker": "player",
+          "source": "（こんもな？ 流行ってるのかな。まいっか）"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 90,
+          "speaker": "Betty",
+          "source": "えへ～。かわいいでしょう。ゴリラっていうの。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:124",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 124,
+    "source": "だから吾輩は人類に媚びないんだって！",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 123,
+          "speaker": "player",
+          "source": "わかったよ師匠！"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 125,
+          "speaker": "スタッフ",
+          "source": "す、すいません！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:55",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 55,
+    "source": "先輩。お勉強ですか。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 54,
+          "speaker": "player",
+          "source": "Daisyー。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 56,
+          "speaker": "player",
+          "source": "受験生だしね。Daisyも勉強？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:107",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 107,
+    "source": "私にとって幸せでいて欲しいっていうのは、笑っていて欲しいってことなのかもしれないね。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 106,
+          "speaker": "Catherine",
+          "source": "人類には媚びないけど、人類には幸せでいて欲しいんだ。 ニャン様も幸せでいて欲しい。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 108,
+          "speaker": "player",
+          "source": "Catherineはとにかく、誰にでも優しくありたいんだな。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:104",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 104,
+    "source": "前にも言ったけどさ、私はお笑いだって好きなんだよ。 私を見て笑ってくれることが一番じゃない。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 103,
+          "speaker": "player",
+          "source": "Catherineはなんで、学校ではどっちかって言うと笑われる側のポジにいるの？ 真面目なところもっと見せていけばいいのに。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 105,
+          "speaker": "player",
+          "source": "まあ、そうなのかも。いや、そうなのか…？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:16",
+    "file": "betty.jsonl",
+    "segment": 3,
+    "line": 16,
+    "source": "はい。えと…私そろそろ帰りますね。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 15,
+          "speaker": "player",
+          "source": "人に囲まれていたのがなんか、あんまり居心地良くなさそうだったから、結果としてはいなくなって良かったのかもしれないですね。あは、あはははは。席隣だし、これからよろしくお願いします。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 17,
+          "speaker": "player",
+          "source": "はい、お疲れっしたー。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:160",
+    "file": "betty.jsonl",
+    "segment": 35,
+    "line": 160,
+    "source": "こんな話をして…。引かない人って、君が初めて…。 みんな私を変人扱いするから。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 159,
+          "speaker": "player",
+          "source": "ん？"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 161,
+          "speaker": "player",
+          "source": "変でも何でもないじゃん。他の奴等よりも、好きなものが多いだけでしょ？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:89",
+    "file": "catherine.jsonl",
+    "segment": 13,
+    "line": 89,
+    "source": "代表ー。ボランティア志望者来てるので、面接してあげて下さーい。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 88,
+          "speaker": "Catherine",
+          "source": "おお、言い切ったね。ならば大丈夫かもね。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 90,
+          "speaker": "player",
+          "source": "いきなり！？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:154",
+    "file": "alice.jsonl",
+    "segment": 34,
+    "line": 154,
+    "source": "いや、ぜんぜん違うから。聞いてる？ 俺の話聞いてる？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 153,
+          "speaker": "Alice",
+          "source": "あれ以来、モブ太君とはちょっとギクシャクもしてるみたいだけど、同時に互いのボディタッチも増えてるよね。 やっぱり、あの日、気持ちが通じ合ったのかな。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 155,
+          "speaker": "Alice",
+          "source": "私、BLの本とかすっごい好きなんだけど。やっぱり、マンガにはないリアリティがあるなって。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "モブ太": "莫布太"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:243",
+    "file": "betty.jsonl",
+    "segment": 51,
+    "line": 243,
+    "source": "（痛い痛い。ああ、いつの間にか壁際に追い込まれてる。逃げられない！）",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 242,
+          "speaker": "Betty",
+          "source": "ねえ、どういうこと？　ねえ？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 244,
+          "speaker": "Betty",
+          "source": "それにさ。さっきから。地学の先生が美人だからってヘラヘラしててさ。どうして他の女の人にデレデレするの？ ねえ？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:130",
+    "file": "betty.jsonl",
+    "segment": 30,
+    "line": 130,
+    "source": "こと座はまだ見えないんだ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 129,
+          "speaker": "Betty",
+          "source": "北斗七星の持ち手の部分の端っこ。 そこから東の地平線のほうに目線を下げると、こと座が出てくるよ。もうちょっとかな。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 131,
+          "speaker": "Betty",
+          "source": "夏の星座だからね～。今の時期は夜遅くならないと見えないよ。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:148",
+    "file": "catherine.jsonl",
+    "segment": 19,
+    "line": 148,
+    "source": "ははは。これで弟子として認めてもらえるかな",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 147,
+          "speaker": "Catherine",
+          "source": "さすがの機転だったね～。まさかあんな手で車を止めるなんて"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 149,
+          "speaker": "Catherine",
+          "source": "にゃはは。考えておく！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:161",
+    "file": "betty.jsonl",
+    "segment": 35,
+    "line": 161,
+    "source": "変でも何でもないじゃん。他の奴等よりも、好きなものが多いだけでしょ？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 160,
+          "speaker": "Betty",
+          "source": "こんな話をして…。引かない人って、君が初めて…。 みんな私を変人扱いするから。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 162,
+          "speaker": "Betty",
+          "source": "…！！！　うん。そうなの。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:229",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 229,
+    "source": "うるさいことはいないけどさ…若いからって羽目を外しちゃ駄目よ♥",
+    "speaker": "地学教師",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 228,
+          "speaker": "地学教師",
+          "source": "それと。"
+        }
+      ],
+      "current_speaker": "地学教師",
+      "next_dialogue": [
+        {
+          "line": 230,
+          "speaker": "player",
+          "source": "な、なにいってんすか先生！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:93",
+    "file": "betty.jsonl",
+    "segment": 21,
+    "line": 93,
+    "source": "ボアアップしてるから大丈夫だよ。 スピードは出ないけどね～。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 92,
+          "speaker": "player",
+          "source": "そのサイズだと50cc？ 30キロ制限かな。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 94,
+          "speaker": "player",
+          "source": "じゃあ俺も軽い方のバイクで。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:8",
+    "file": "betty.jsonl",
+    "segment": 1,
+    "line": 8,
+    "source": "いや、そんなんじゃないけど…",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 7,
+          "speaker": "モブ衛門",
+          "source": "やるねー！！！　俺は応援してるぞ！！！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 9,
+          "speaker": "モブ太",
+          "source": "ささ、ここは若い二人に任せて"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:14",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 14,
+    "source": "怪我！？　そ、そうだったのか…。手当てしてくれる人がいて良かった…。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 13,
+          "speaker": "Catherine",
+          "source": "猫を保護するシェルター。ここにいたニャン様は怪我をしていたので、シェルター付属の動物病院で手当してもらってる。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 15,
+          "speaker": "Catherine",
+          "source": "外はやっぱり、ニャン様にとっては危険がいっぱいなんだよね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:13",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 13,
+    "source": "猫を保護するシェルター。ここにいたニャン様は怪我をしていたので、シェルター付属の動物病院で手当してもらってる。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 12,
+          "speaker": "player",
+          "source": "保護？　え、どういうこと？　Catherineのバイト先って ？"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 14,
+          "speaker": "player",
+          "source": "怪我！？　そ、そうだったのか…。手当てしてくれる人がいて良かった…。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:103",
+    "file": "daisy.jsonl",
+    "segment": 19,
+    "line": 103,
+    "source": "せ、先輩！？　いったいどうして？",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 102,
+          "speaker": "player",
+          "source": "Daisy！"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 104,
+          "speaker": "player",
+          "source": "この市内で、うちの学校の地獄坂より高い場所はない。 その屋上ならばと思ったら大正解だったな。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:63",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 63,
+    "source": "設定じゃないんですけどね。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 62,
+          "speaker": "player",
+          "source": "あー…その設定、まだあったんだ。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 64,
+          "speaker": "周囲の利用者",
+          "source": "おい、やべぇぞ。ちょっとだれかテレビ付けて！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:61",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 61,
+    "source": "言ってませんでしたっけ。私、宇宙人なんですよ。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 60,
+          "speaker": "player",
+          "source": "は？　地球？　どういうこと？？"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 62,
+          "speaker": "player",
+          "source": "あー…その設定、まだあったんだ。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:245",
+    "file": "betty.jsonl",
+    "segment": 51,
+    "line": 245,
+    "source": "そんなんじゃないってば！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 244,
+          "speaker": "Betty",
+          "source": "それにさ。さっきから。地学の先生が美人だからってヘラヘラしててさ。どうして他の女の人にデレデレするの？ ねえ？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 246,
+          "speaker": "Betty",
+          "source": "だから、そのそんなんじゃって何？　ねえ？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:122",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 122,
+    "source": "褒めてもらえるのは嬉しいんだけど。妙なこと言い出す前に、まずはうちの団体で使える人間になってよ。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 121,
+          "speaker": "player",
+          "source": "別に媚びなくて良いから。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 123,
+          "speaker": "player",
+          "source": "わかったよ師匠！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:13",
+    "file": "daisy.jsonl",
+    "segment": 2,
+    "line": 13,
+    "source": "え、カラオケ行くの。だった俺も行きたい。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 12,
+          "speaker": "Daisy",
+          "source": "いえ、私はバイトとかは特に。1人でカラオケに行って歌いたい欲を発散します。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 14,
+          "speaker": "Daisy",
+          "source": "えー…。まあ、先輩なら別に構いませんけど。私、好きな歌を勝手に練習するだけですよ。合いの手とかしませんし。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:62",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 62,
+    "source": "あー…その設定、まだあったんだ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 61,
+          "speaker": "Daisy",
+          "source": "言ってませんでしたっけ。私、宇宙人なんですよ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 63,
+          "speaker": "Daisy",
+          "source": "設定じゃないんですけどね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:97",
+    "file": "alice.jsonl",
+    "segment": 21,
+    "line": 97,
+    "source": "ほら、いわんこっちゃない",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 96,
+          "speaker": "モブ太",
+          "source": "ツーンときたー！！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 98,
+          "speaker": "モブ太",
+          "source": "ゲホッ"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:28",
+    "file": "alice.jsonl",
+    "segment": 5,
+    "line": 28,
+    "source": "うん…。なんか、怖くない？",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 27,
+          "speaker": "player",
+          "source": "Alice、鳩苦手なんだっけ"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 29,
+          "speaker": "player",
+          "source": "まあ確かに、冷静に見るとヤバい目つきだよなあいつら…。群れるし。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:14",
+    "file": "daisy.jsonl",
+    "segment": 2,
+    "line": 14,
+    "source": "えー…。まあ、先輩なら別に構いませんけど。私、好きな歌を勝手に練習するだけですよ。合いの手とかしませんし。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 13,
+          "speaker": "player",
+          "source": "え、カラオケ行くの。だった俺も行きたい。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 15,
+          "speaker": "player",
+          "source": "別にそれでいいよ。Daisyの歌って、聞いたこと無かったから聞いてみたいってだけだから。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:127",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 127,
+    "source": "昨日保護した三毛の子が外に逃げちゃって…！",
+    "speaker": "スタッフ",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 126,
+          "speaker": "player",
+          "source": "どうしました慌てて"
+        }
+      ],
+      "current_speaker": "スタッフ",
+      "next_dialogue": [
+        {
+          "line": 128,
+          "speaker": "Catherine",
+          "source": "それは大変！　あの子まだ小さいから…"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:120",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 120,
+    "source": "だめ。吾輩は人類には媚びないから。ニャン様第一。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 119,
+          "speaker": "player",
+          "source": "駄目？"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 121,
+          "speaker": "player",
+          "source": "別に媚びなくて良いから。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:118",
+    "file": "daisy.jsonl",
+    "segment": 21,
+    "line": 118,
+    "source": "かわいくないです、ぺっぺ。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 117,
+          "speaker": "player",
+          "source": "かわいいけど。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 119,
+          "speaker": "player",
+          "source": "そう、それでこそDaisyだ。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:79",
+    "file": "daisy.jsonl",
+    "segment": 14,
+    "line": 79,
+    "source": "ご心配は無用です。これは、私の問題ですから。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 78,
+          "speaker": "player",
+          "source": "Daisy！ 元気ないけど…大丈夫か。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 80,
+          "speaker": "player",
+          "source": "かわいい後輩が元気なかったら心配になるよそりゃ！"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "alice:175",
+    "file": "alice.jsonl",
+    "segment": 37,
+    "line": 175,
+    "source": "あ、今日一緒にカフェ行かない？",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 174,
+          "speaker": "player",
+          "source": "そんなわけあるかーー！！！！！！！"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 176,
+          "speaker": "モブ衛門",
+          "source": "ほら、めっちゃ仲良しじゃん！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:7",
+    "file": "betty.jsonl",
+    "segment": 1,
+    "line": 7,
+    "source": "やるねー！！！　俺は応援してるぞ！！！",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 6,
+          "speaker": "モブ太",
+          "source": "おお～。朝の熱視線から早速のアタックか！？"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 8,
+          "speaker": "player",
+          "source": "いや、そんなんじゃないけど…"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:153",
+    "file": "catherine.jsonl",
+    "segment": 20,
+    "line": 153,
+    "source": "まったくもう…。いつの時代も、身勝手な人類はいるものだね。",
+    "speaker": "？？？",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 152,
+          "speaker": "スタッフ",
+          "source": "支部長～。こんな夜遅くなのに、突然オフィスの前に行き場のない猫ちゃんたちが置き去りにされてます～。"
+        }
+      ],
+      "current_speaker": "？？？",
+      "next_dialogue": [
+        {
+          "line": 154,
+          "speaker": "スタッフ",
+          "source": "どうしましょう"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:40",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 40,
+    "source": "かわいくないです！ ぺっぺ。どうして人類はすぐにかわいいって言うんですか",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 39,
+          "speaker": "player",
+          "source": "かわいい"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 41,
+          "speaker": "player",
+          "source": "だってかわいいんだもん"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:47",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 47,
+    "source": "歌を堪能させてもらったから俺が出すよ",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 46,
+          "speaker": "Daisy",
+          "source": "ぺぺぺぺぺっ"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 48,
+          "speaker": "Daisy",
+          "source": "わーい先輩ふとっぱら～"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:120",
+    "file": "alice.jsonl",
+    "segment": 26,
+    "line": 120,
+    "source": "お前こそ！ ああ、俺のファーストキスが男だなんて…",
+    "speaker": "モブ太",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 119,
+          "speaker": "player",
+          "source": "ちょ、お前、なにやってんだよ！"
+        }
+      ],
+      "current_speaker": "モブ太",
+      "next_dialogue": [
+        {
+          "line": 121,
+          "speaker": "player",
+          "source": "これはさすがにノーカンだろ！ 気持ち悪いこと言うな！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:75",
+    "file": "betty.jsonl",
+    "segment": 18,
+    "line": 75,
+    "source": "その…良かったら連れて行ってくれない？　私もまだ、この辺の道はよくわからないから。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 74,
+          "speaker": "player",
+          "source": "（意外なところに食いついてきた）"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 76,
+          "speaker": "player",
+          "source": "お、おう！ 俺でよければ喜んで！ なんといっても、同級生だからな！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:20",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 20,
+    "source": "入場時にちょっとだけ寄付をしてくれれば、猫カフェ感覚でニャン様たちと遊んでOKのスペースがあるよ",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 19,
+          "speaker": "player",
+          "source": "そのシェルターって、見学いけるの？"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 21,
+          "speaker": "player",
+          "source": "へー！ 教えてよ！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:73",
+    "file": "betty.jsonl",
+    "segment": 18,
+    "line": 73,
+    "source": "星空の思い出…あるんだ。うん。私にもあるよ。話せる人、確かに少ないよね。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 72,
+          "speaker": "player",
+          "source": "あ、べ、別に変な意味じゃないし！　俺も昔見たすっごい綺麗な星空の思い出があってさ。今まで話せる相手がいなかったからつい嬉しくなっちゃって。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 74,
+          "speaker": "player",
+          "source": "（意外なところに食いついてきた）"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:12",
+    "file": "daisy.jsonl",
+    "segment": 2,
+    "line": 12,
+    "source": "いえ、私はバイトとかは特に。1人でカラオケに行って歌いたい欲を発散します。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 11,
+          "speaker": "player",
+          "source": "Daisyはこの後どうするの。バイトとかしてるんだっけ？"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 13,
+          "speaker": "player",
+          "source": "え、カラオケ行くの。だった俺も行きたい。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:45",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 45,
+    "source": "うろ覚え～～～なんて歌われても格好良くないぞ。 かわいいけど。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 44,
+          "speaker": "Daisy",
+          "source": "私はむしろ、かっこいいって言われたいんです。 かっこいいが、一番の褒め言葉です。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 46,
+          "speaker": "Daisy",
+          "source": "ぺぺぺぺぺっ"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:87",
+    "file": "daisy.jsonl",
+    "segment": 16,
+    "line": 87,
+    "source": "もう思い残すことはないので、帰っちゃおうかなーと。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 86,
+          "speaker": "Daisy",
+          "source": "地球の文化は十分に堪能しましたし…。 先輩始め良き交友関係に恵まれて幸せでした。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 88,
+          "speaker": "player",
+          "source": "その…家庭のことに口を出すのはどうかとは思うけど。 あーいや、宇宙人にも家庭って概念あるのかな。まあいいや。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:57",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 57,
+    "source": "そうです。私は教科書が配られたらさっさと1年分を勉強してしまうタイプなので。でないと、歌う時間を作れませんから。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 56,
+          "speaker": "player",
+          "source": "受験生だしね。Daisyも勉強？"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 58,
+          "speaker": "player",
+          "source": "Daisyって中学の頃はそこまで「歌、命！」って感じじゃなかったと思うけど。どうしてまたそんなに？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:80",
+    "file": "daisy.jsonl",
+    "segment": 14,
+    "line": 80,
+    "source": "かわいい後輩が元気なかったら心配になるよそりゃ！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 79,
+          "speaker": "Daisy",
+          "source": "ご心配は無用です。これは、私の問題ですから。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 81,
+          "speaker": "Daisy",
+          "source": "もう…またかわいいって。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:129",
+    "file": "betty.jsonl",
+    "segment": 30,
+    "line": 129,
+    "source": "北斗七星の持ち手の部分の端っこ。 そこから東の地平線のほうに目線を下げると、こと座が出てくるよ。もうちょっとかな。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 128,
+          "speaker": "player",
+          "source": "おお！ あの柄杓の形は北斗七星！ 俺もあれは知ってる。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 130,
+          "speaker": "player",
+          "source": "こと座はまだ見えないんだ。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:45",
+    "file": "alice.jsonl",
+    "segment": 9,
+    "line": 45,
+    "source": "俺はむしろマヨ多めで！",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 44,
+          "speaker": "player",
+          "source": "いや、今日はたこ焼きにするよ。マヨネーズ抜きでお願い"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 46,
+          "speaker": "Alice",
+          "source": "は～い。400円ずつね～"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:5",
+    "file": "daisy.jsonl",
+    "segment": 0,
+    "line": 5,
+    "source": "あ、先輩。そうです。セブのチョコレートタルトは天才ですから。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 4,
+          "speaker": "player",
+          "source": "Daisyもおやつ買いに来たのか？"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 6,
+          "speaker": "player",
+          "source": "なるほど天才"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:106",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 106,
+    "source": "人類には媚びないけど、人類には幸せでいて欲しいんだ。 ニャン様も幸せでいて欲しい。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 105,
+          "speaker": "player",
+          "source": "まあ、そうなのかも。いや、そうなのか…？"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 107,
+          "speaker": "Catherine",
+          "source": "私にとって幸せでいて欲しいっていうのは、笑っていて欲しいってことなのかもしれないね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:31",
+    "file": "betty.jsonl",
+    "segment": 7,
+    "line": 31,
+    "source": "先輩って…。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 30,
+          "speaker": "player",
+          "source": "あ…ヤマハの原付っすね。親父と共用の年代物です。 先輩はどんなバイクに？"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 32,
+          "speaker": "player",
+          "source": "センパイ？　知らないメーカーっすね。レアものっすか？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:53",
+    "file": "alice.jsonl",
+    "segment": 11,
+    "line": 53,
+    "source": "でしょ～！　実は私、モデルに憧れてたからすっごく嬉しいんだ。",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 52,
+          "speaker": "player",
+          "source": "まるでモデルさんみたいだな。"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 54,
+          "speaker": "player",
+          "source": "Aliceならぜんぜんモデルやれそうなのに。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "alice:155",
+    "file": "alice.jsonl",
+    "segment": 34,
+    "line": 155,
+    "source": "私、BLの本とかすっごい好きなんだけど。やっぱり、マンガにはないリアリティがあるなって。",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 154,
+          "speaker": "player",
+          "source": "いや、ぜんぜん違うから。聞いてる？ 俺の話聞いてる？"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 156,
+          "speaker": "Alice",
+          "source": "2人の愛の物語、たくさん聞かせてほしいの！！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:138",
+    "file": "alice.jsonl",
+    "segment": 31,
+    "line": 138,
+    "source": "近くに新しいカフェができたからさ、行ってみない？",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 137,
+          "speaker": "player",
+          "source": "え、うんまあ、暇だけど。"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 139,
+          "speaker": "player",
+          "source": "俺と、Aliceが？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:111",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 111,
+    "source": "ま、とりあえず働け青年。ニャン様のお世話ができて幸せでしょ！ 明日も…来てくれるんだよね。",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 110,
+          "speaker": "player",
+          "source": "急にボケられるとツッコミできないよ。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 112,
+          "speaker": "player",
+          "source": "そりゃもちろん！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:104",
+    "file": "daisy.jsonl",
+    "segment": 19,
+    "line": 104,
+    "source": "この市内で、うちの学校の地獄坂より高い場所はない。 その屋上ならばと思ったら大正解だったな。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 103,
+          "speaker": "Daisy",
+          "source": "せ、先輩！？　いったいどうして？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 105,
+          "speaker": "Daisy",
+          "source": "えっと…お別れを言いに来て下さったんですか。ありがとうございます。 おかげさまで、楽しい地球生活でした。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:141",
+    "file": "alice.jsonl",
+    "segment": 31,
+    "line": 141,
+    "source": "いやいやいや、そんなことないって。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 140,
+          "speaker": "Alice",
+          "source": "うん、2人で。…嫌かな？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 142,
+          "speaker": "Alice",
+          "source": "よかった～。じゃあ、放課後ね！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:59",
+    "file": "daisy.jsonl",
+    "segment": 12,
+    "line": 59,
+    "source": "地球にはあまり長くいられないかもしれないって、思ったから。 好きなことを一生懸命やろうと思ったんです。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 58,
+          "speaker": "player",
+          "source": "Daisyって中学の頃はそこまで「歌、命！」って感じじゃなかったと思うけど。どうしてまたそんなに？"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 60,
+          "speaker": "player",
+          "source": "は？　地球？　どういうこと？？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:32",
+    "file": "betty.jsonl",
+    "segment": 7,
+    "line": 32,
+    "source": "センパイ？　知らないメーカーっすね。レアものっすか？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 31,
+          "speaker": "Betty",
+          "source": "先輩って…。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 33,
+          "speaker": "Betty",
+          "source": "そうじゃない。先輩はやめて。Bettyでいい。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:110",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 110,
+    "source": "急にボケられるとツッコミできないよ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 109,
+          "speaker": "Catherine",
+          "source": "そういう言い方をされたのは初めてだね。ちょっと照れる。 …はい、肘、まがりまーす。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 111,
+          "speaker": "Catherine",
+          "source": "ま、とりあえず働け青年。ニャン様のお世話ができて幸せでしょ！ 明日も…来てくれるんだよね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:116",
+    "file": "daisy.jsonl",
+    "segment": 21,
+    "line": 116,
+    "source": "ああ、そうやって、何でもなさそうな言葉を、震えながら話してるのは全然かっこよくないな。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 115,
+          "speaker": "Daisy",
+          "source": "今の一言は聞き逃せませんね。 私が…かっこよくないとでも…言うんですか。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 117,
+          "speaker": "player",
+          "source": "かわいいけど。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:42",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 42,
+    "source": "かわいくないです、ぺーっ！",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 41,
+          "speaker": "player",
+          "source": "だってかわいいんだもん"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 43,
+          "speaker": "player",
+          "source": "あはははは。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:89",
+    "file": "daisy.jsonl",
+    "segment": 16,
+    "line": 89,
+    "source": "本当に幸せで満足したやつは、そんな顔しないって。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 88,
+          "speaker": "player",
+          "source": "その…家庭のことに口を出すのはどうかとは思うけど。 あーいや、宇宙人にも家庭って概念あるのかな。まあいいや。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 90,
+          "speaker": "Daisy",
+          "source": "なんで…先輩にそんなこと分かるんですか！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:87",
+    "file": "alice.jsonl",
+    "segment": 18,
+    "line": 87,
+    "source": "そういえば、油分はわさびの辛みを抑えるって聞いたことある",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 86,
+          "speaker": "モブ太",
+          "source": "ぜんぜんツーンとしないな"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 88,
+          "speaker": "モブ太",
+          "source": "これならもっとたくさんかけても美味そうじゃん！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:46",
+    "file": "daisy.jsonl",
+    "segment": 10,
+    "line": 46,
+    "source": "ぺぺぺぺぺっ",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 45,
+          "speaker": "player",
+          "source": "うろ覚え～～～なんて歌われても格好良くないぞ。 かわいいけど。"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 47,
+          "speaker": "player",
+          "source": "歌を堪能させてもらったから俺が出すよ"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:145",
+    "file": "catherine.jsonl",
+    "segment": 19,
+    "line": 145,
+    "source": "無事に捕まえられたよ！",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 144,
+          "speaker": "player",
+          "source": "Catherine！　どう？"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 146,
+          "speaker": "player",
+          "source": "あー、よかった"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:225",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 225,
+    "source": "えっ！？　あ、はい、多分…そのMakinoです…。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 224,
+          "speaker": "地学教師",
+          "source": "Bettyさんだよね。君、よくアストロアーツの天体写真コーナーに投稿している「Makino」じゃない、ひょっとして。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 226,
+          "speaker": "地学教師",
+          "source": "ふふっ。君達になら、安心して機材を出せるよ。良い写真が撮れたら、アタシにも見せてね。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "alice:140",
+    "file": "alice.jsonl",
+    "segment": 31,
+    "line": 140,
+    "source": "うん、2人で。…嫌かな？",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 139,
+          "speaker": "player",
+          "source": "俺と、Aliceが？"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 141,
+          "speaker": "player",
+          "source": "いやいやいや、そんなことないって。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:123",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 123,
+    "source": "わかったよ師匠！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 122,
+          "speaker": "Catherine",
+          "source": "褒めてもらえるのは嬉しいんだけど。妙なこと言い出す前に、まずはうちの団体で使える人間になってよ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 124,
+          "speaker": "Catherine",
+          "source": "だから吾輩は人類に媚びないんだって！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:154",
+    "file": "catherine.jsonl",
+    "segment": 20,
+    "line": 154,
+    "source": "どうしましょう",
+    "speaker": "スタッフ",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 153,
+          "speaker": "？？？",
+          "source": "まったくもう…。いつの時代も、身勝手な人類はいるものだね。"
+        }
+      ],
+      "current_speaker": "スタッフ",
+      "next_dialogue": [
+        {
+          "line": 155,
+          "speaker": "？？？",
+          "source": "この時間でもなんとかしてくれるアテが吾輩にあるから、とりあえず事務所に入れておいて。私が出るまでは面倒を見てあげてて欲しい。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:99",
+    "file": "catherine.jsonl",
+    "segment": 14,
+    "line": 99,
+    "source": "さってと、吾輩は経理の仕事を終わらせてくるよー",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 98,
+          "speaker": "player",
+          "source": "よかったよかった。"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 100,
+          "speaker": "player",
+          "source": "この仕事のために簿記の資格とるとか凄すぎるよな"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:174",
+    "file": "alice.jsonl",
+    "segment": 37,
+    "line": 174,
+    "source": "そんなわけあるかーー！！！！！！！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 173,
+          "speaker": "モブ衛門",
+          "source": "おいおい、大丈夫か。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 175,
+          "speaker": "Alice",
+          "source": "あ、今日一緒にカフェ行かない？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:124",
+    "file": "alice.jsonl",
+    "segment": 27,
+    "line": 124,
+    "source": "う、うん。あ、その、格好良かったよ～",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 123,
+          "speaker": "player",
+          "source": "Alice、大丈夫？"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 125,
+          "speaker": "player",
+          "source": "そっか、ならよかった"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Alice": "艾莉絲"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "alice:156",
+    "file": "alice.jsonl",
+    "segment": 34,
+    "line": 156,
+    "source": "2人の愛の物語、たくさん聞かせてほしいの！！",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 155,
+          "speaker": "Alice",
+          "source": "私、BLの本とかすっごい好きなんだけど。やっぱり、マンガにはないリアリティがあるなって。"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 157,
+          "speaker": "player",
+          "source": "だ～か～ら～！　ちが～う！！！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:143",
+    "file": "catherine.jsonl",
+    "segment": 19,
+    "line": 143,
+    "source": "なーんだしょうがねぇ。迂回するよ",
+    "speaker": "軽トラックの運転手",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 142,
+          "speaker": "player",
+          "source": "急遽の工事が入ったみたいで～。すぐ終わるとは言ってましたが"
+        }
+      ],
+      "current_speaker": "軽トラックの運転手",
+      "next_dialogue": [
+        {
+          "line": 144,
+          "speaker": "player",
+          "source": "Catherine！　どう？"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:88",
+    "file": "betty.jsonl",
+    "segment": 20,
+    "line": 88,
+    "source": "（こんもな？ 流行ってるのかな。まいっか）",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 87,
+          "speaker": "Betty",
+          "source": "こんもな～。遅くに付き合ってくれてありがとう。 天気良くて良かったね～。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 89,
+          "speaker": "player",
+          "source": "いや、俺も流星群ってやつ見てみたかったし。楽しみだよ。 ていうかそのバイク、いいな！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:139",
+    "file": "betty.jsonl",
+    "segment": 32,
+    "line": 139,
+    "source": "そうなんだ。流星群って、凄い勢いで降ってくるのかと思ってたよ。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 138,
+          "speaker": "Betty",
+          "source": "こと座流星群はそこまで流星が多いわけじゃないの。 ピークになる22時頃に、1時間に10～15くらいかな。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 140,
+          "speaker": "Betty",
+          "source": "ペルセウス座流星群とか、ふたご座流星群とかは、1時間に100以上見えることもあるよ。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:221",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 221,
+    "source": "好きに使っても良いんですか？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 220,
+          "speaker": "Betty",
+          "source": "反射式の大口径！ これなら星雲の写真だって撮れるよ！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 222,
+          "speaker": "地学教師",
+          "source": "部員ゼロでもね、うちの学校は部活がなくならないの。つまり天文部はまだ存在している。 天文部の部員になれば、そこのノートに書いてくれれば、機材持ち出していいからね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:230",
+    "file": "betty.jsonl",
+    "segment": 47,
+    "line": 230,
+    "source": "な、なにいってんすか先生！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 229,
+          "speaker": "地学教師",
+          "source": "うるさいことはいないけどさ…若いからって羽目を外しちゃ駄目よ♥"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 231,
+          "speaker": "地学教師",
+          "source": "ふふふ！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:126",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 126,
+    "source": "どうしました慌てて",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 125,
+          "speaker": "スタッフ",
+          "source": "す、すいません！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 127,
+          "speaker": "スタッフ",
+          "source": "昨日保護した三毛の子が外に逃げちゃって…！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:60",
+    "file": "catherine.jsonl",
+    "segment": 9,
+    "line": 60,
+    "source": "地域猫活動は地域の人の理解が大切だから、そこんとこよろしくね",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 59,
+          "speaker": "player",
+          "source": "野良猫扱いしてたわ…"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 61,
+          "speaker": "player",
+          "source": "ためになるなぁ。しっかし、学校にいるCatherineとはイメージ付かなかったよ"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "betty:249",
+    "file": "betty.jsonl",
+    "segment": 52,
+    "line": 249,
+    "source": "まあ、そっとしとこうぜ。今が一番幸せなんだろうからさ。",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 248,
+          "speaker": "モブ太",
+          "source": "あいつら…やっぱ付き合ってのかな？"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 250,
+          "speaker": "Betty",
+          "source": "ねえ？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:87",
+    "file": "catherine.jsonl",
+    "segment": 13,
+    "line": 87,
+    "source": "うーん、まあ。 そういうのも含めて、命を預かるって事だと思うから。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 86,
+          "speaker": "Catherine",
+          "source": "ボランティアかー。人が足りないから歓迎ではあるけど。 この組織の性質上、怪我をしていたり酷い病気の状態で保護される猫もいる。 好きなだけでは勤まらないけど、そこんとこは大丈夫かな。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 88,
+          "speaker": "Catherine",
+          "source": "おお、言い切ったね。ならば大丈夫かもね。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:100",
+    "file": "catherine.jsonl",
+    "segment": 14,
+    "line": 100,
+    "source": "この仕事のために簿記の資格とるとか凄すぎるよな",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 99,
+          "speaker": "Catherine",
+          "source": "さってと、吾輩は経理の仕事を終わらせてくるよー"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 101,
+          "speaker": "Catherine",
+          "source": "やるからには全力！ それが吾輩のポリシーだからね"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "daisy:111",
+    "file": "daisy.jsonl",
+    "segment": 20,
+    "line": 111,
+    "source": "来月はお前の大好きなLiSAのコンサートもあるぞ！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 110,
+          "speaker": "player",
+          "source": "待てー！　セブの新作のチョコレート、まだ食べてないだろ！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 112,
+          "speaker": "player",
+          "source": "それに…。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:35",
+    "file": "betty.jsonl",
+    "segment": 7,
+    "line": 35,
+    "source": "同級生だから、ね。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 34,
+          "speaker": "player",
+          "source": "え、あ、はい。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 36,
+          "speaker": "player",
+          "source": "お、おう。そうだな、Betty。"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:19",
+    "file": "catherine.jsonl",
+    "segment": 2,
+    "line": 19,
+    "source": "そのシェルターって、見学いけるの？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 18,
+          "speaker": "player",
+          "source": "（普段は面白キャラのCatherineがこんなに真面目になるなんて）"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 20,
+          "speaker": "Catherine",
+          "source": "入場時にちょっとだけ寄付をしてくれれば、猫カフェ感覚でニャン様たちと遊んでOKのスペースがあるよ"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Catherine": "凱瑟琳"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:121",
+    "file": "catherine.jsonl",
+    "segment": 15,
+    "line": 121,
+    "source": "別に媚びなくて良いから。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 120,
+          "speaker": "Catherine",
+          "source": "だめ。吾輩は人類には媚びないから。ニャン様第一。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 122,
+          "speaker": "Catherine",
+          "source": "褒めてもらえるのは嬉しいんだけど。妙なこと言い出す前に、まずはうちの団体で使える人間になってよ。"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:98",
+    "file": "catherine.jsonl",
+    "segment": 14,
+    "line": 98,
+    "source": "よかったよかった。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 97,
+          "speaker": "Catherine",
+          "source": "楽しそうにやってるねー。うちの代表も「いい人が来てくれた」ってすごく喜んでるよ。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 99,
+          "speaker": "Catherine",
+          "source": "さってと、吾輩は経理の仕事を終わらせてくるよー"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "betty:170",
+    "file": "betty.jsonl",
+    "segment": 37,
+    "line": 170,
+    "source": "すげぇ！ すげぇ！ あんなに明るいんだ！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 169,
+          "speaker": "Betty",
+          "source": "見えたね！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 171,
+          "speaker": "Betty",
+          "source": "ふふふ。もっと明るいのはいくらでも見られるよ"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:33",
+    "file": "alice.jsonl",
+    "segment": 6,
+    "line": 33,
+    "source": "おう、お疲れ～",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 32,
+          "speaker": "Alice",
+          "source": "さて、じゃあ私はこのゴミ袋を裏に持っていくね"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 34,
+          "speaker": "モブ太",
+          "source": "おつ～"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "catherine:133",
+    "file": "catherine.jsonl",
+    "segment": 16,
+    "line": 133,
+    "source": "なんとかしてみる！",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 132,
+          "speaker": "Catherine",
+          "source": "どうしよう車が来ちゃったら…"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 134,
+          "speaker": "Catherine",
+          "source": "なんとかってどうやって！？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "alice:29",
+    "file": "alice.jsonl",
+    "segment": 5,
+    "line": 29,
+    "source": "まあ確かに、冷静に見るとヤバい目つきだよなあいつら…。群れるし。",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 28,
+          "speaker": "Alice",
+          "source": "うん…。なんか、怖くない？"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 30,
+          "speaker": "モブ太",
+          "source": "えー。鳩は平和の象徴だぜー"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  }
+]

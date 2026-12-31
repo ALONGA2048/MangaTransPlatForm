@@ -1,0 +1,110 @@
+{
+  "step": 32,
+  "passed": false,
+  "semantic_cases_passed": 12,
+  "names_cases_passed": 16,
+  "loss_reduction_fraction": 0.4162464459786477,
+  "loss_requirement_passed": true,
+  "all_optimizer_updates_finite": true,
+  "decision": "resume same sanity training to preregistered step64; main experiment still gated",
+  "review_method": "Codex AI bilingual semantic review, not independent human accuracy",
+  "evidence_sha256": "321a948a39b554e24884aade0e40b13839cb97c5521686b2b7b116697951c2f8",
+  "cases": [
+    {
+      "id": "synthetic-roles:001",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "借入方向仍顛倒為借出"
+    },
+    {
+      "id": "synthetic-roles:002",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:003",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "反過來的糾正仍變成反正"
+    },
+    {
+      "id": "synthetic-roles:004",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:006",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:007",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:008",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "道歉變成語意不明的謝"
+    },
+    {
+      "id": "synthetic-roles:009",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:012",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:014",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:015",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:016",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "無根據將下令者寫成他，可能指雷恩"
+    },
+    {
+      "id": "synthetic-roles:019",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:020",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:021",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    },
+    {
+      "id": "synthetic-roles:023",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "預先列出的核心人物與動作方向保留；不以字面完全一致作條件"
+    }
+  ]
+}

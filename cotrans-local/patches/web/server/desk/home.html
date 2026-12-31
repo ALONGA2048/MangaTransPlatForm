@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫譯所 · 漫畫首頁</title>
+<link rel="stylesheet" href="/desk/style.css?v=12">
+<script defer src="/desk/home-language.js?v=3"></script>
+<script defer src="/desk/workbench-language.js?v=1"></script>
+<script defer src="/desk/app.js?v=16"></script>
+<script defer src="/desk/translator.js?v=14"></script><script defer src="/desk/reviews.js?v=3"></script><style>
+#reviewDialog button{padding:8px 12px;border:1px solid #ddd;border-radius:8px;background:#fff;cursor:pointer}
+#reviewDialog button:disabled{opacity:.45;cursor:default}
+#reviewDialog select{padding:7px;border:1px solid #ddd;border-radius:6px}
+#reviewDialog a{color:#c44328;text-decoration:underline;margin-right:8px}
+#reviewVersions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#reviewComparison{margin:14px 0}
+</style></head>
+<body>
+<aside>
+<a href="#home" class="brand"><svg viewBox="0 0 44 44" width="41" height="41" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#ff593d"/><g stroke="white" stroke-linejoin="round" fill="none" stroke-width="2.5"><path d="M8 12Q15 11 22 16Q29 11 36 12V31Q29 30 22 34Q15 30 8 31Z M22 16V34"/><path d="M13 18L17 19.5M13 23L17 24.5M27 19.5L31 18" stroke-linecap="round"/></g></svg>漫譯所</a>
+<nav><a href="#home" data-icon="home" id="libraryLink">漫畫首頁</a><a href="#translate" data-icon="scan" id="toolLink">辨識翻譯</a></nav>
+<div class="asidePic"></div>
+<button id="switchLang" aria-haspopup="dialog">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 9h18M3 15h18"/></svg>
+<span id="languageName"></span><i data-icon="down"></i></button>
+</aside>
+<main>
+<section id="chapterJob" hidden>
+<div class="jobLine"><strong>推しの子 · 第 1 話</strong><span id="overall"></span><span id="jobStage"></span></div>
+<progress id="chapterProgress" value="0" max="41" aria-label="全話繁中翻譯進度"></progress>
+</section>
+<section id="home" hidden>
+<header><h1>漫畫閱讀區</h1>
+<div class="actions"><label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="搜尋漫畫名稱、作者或類型" aria-label="搜尋漫畫名稱、作者或類型"><kbd>/</kbd></label>
+<button class="action" id="accountBtn">會員登入</button>
+<button class="action" data-icon="plus" id="importBtn" hidden>匯入漫畫</button>
+<button class="action" id="uploadHistoryBtn" aria-haspopup="dialog" hidden>上傳紀錄</button></div>
+</header>
+<div id="hero" hidden>
+<div class="art" aria-hidden="true"><img id="featureCover" alt="" referrerpolicy="no-referrer"></div>
+<div class="blurb">
+<span class="eyebrow" data-icon="spark">書架最新話</span>
+<h2 id="featuredTitle"></h2>
+<p id="tagline"></p>
+<button class="primary" data-icon="book" id="readFeature">開始閱讀</button>
+</div>
+<div id="featureNav" hidden>
+<div id="dots"></div>
+<div class="arrows"><button data-icon="prev" aria-label="上一部推薦" id="prev"></button><button data-icon="next" aria-label="下一部推薦" id="next"></button></div>
+</div>
+</div>
+<div class="sectionHead"><h2 id="shelf">全部漫畫</h2>
+<div class="controls"><button data-icon="bookmark" id="saved" aria-pressed="false">我的收藏</button><label><i data-icon="filter"></i><select id="category" aria-label="漫畫類型"><option value="">全部類型</option></select><i data-icon="down"></i></label></div></div>
+<div id="books"></div>
+<p id="libraryNotice" role="status" hidden><span id="libraryMessage"></span> <button id="librarySignIn">會員登入</button><button id="libraryRetry" hidden>重新載入書架</button></p>
+<p id="empty" hidden>沒有符合條件的漫畫。<button id="resetSearch">顯示全部</button></p>
+</section>
+<section id="translate" hidden>
+<header><h1>辨識翻譯</h1></header>
+<div class="work">
+<div class="panel">
+<h2>漫畫圖片</h2>
+<label id="drop"><input type="file" accept="image/png,image/jpeg,image/webp" multiple id="source"><i data-icon="upload"></i><b>拖曳圖片到這裡，或點擊選取</b><small>JPG、PNG、WebP · 可一次選取多頁</small></label>
+<div id="queue"></div>
+<div id="process" hidden>
+<div><strong id="phase"></strong><span id="percent"></span></div>
+<progress id="meter" max="100" value="0" aria-label="辨識與翻譯進度"></progress>
+</div>
+<p id="message" role="status"></p>
+<div class="panelHead"><h2>翻譯結果</h2><button id="addResult" hidden data-icon="plus">加入書架</button></div>
+<button type="button" class="action" id="repeatBatch" hidden>換模型重用上批原圖</button>
+<dialog id="comparePages"><button type="button" id="closeCompare">關閉比較</button><div></div></dialog>
+<button type="button" id="reviewHistory">訂正紀錄與 JSONL 匯出</button>
+<div id="results">翻譯完成的圖片會顯示在這裡。</div>
+</div>
+<form class="panel" id="config">
+<div class="panelHead"><h2 data-icon="sliders">辨識設定</h2><button type="reset">還原預設</button></div>
+<div class="fields">
+<label>偵測解析度<select name="resolution"><option>1024</option><option selected>1536</option><option>2048</option><option>2560</option></select></label>
+<label>文字偵測器<select name="detector"><option value="ctd">CTD</option><option value="default">Default</option><option value="paddle">Paddle</option></select></label>
+<label>文字框擴張比例<input name="ratio" type="number" min="0.01" max="10" step="0.01" value="2.3" required></label>
+<label>文字框閾值<input name="threshold" type="number" min="0" max="1" step="0.01" value="0.7" required></label>
+<label>遮罩膨脹偏移<input name="mask" type="number" min="0" max="100" value="30" required></label>
+<label>文字方向<select name="direction"><option value="auto">自動</option><option value="vertical">直排</option><option value="horizontal">橫排</option></select><input id="horizontalDirection" value="橫排 · 自動字級" readonly hidden></label>
+<label>修補解析度<select name="size"><option>516</option><option selected>1024</option><option>2048</option><option>2560</option></select></label>
+<label>背景修補<select name="paint"><option value="lama_large">LaMa Large</option><option value="lama_mpe">LaMa MPE</option><option value="default">Default</option><option value="none">不修補</option><option value="original">保留原圖</option></select></label>
+<label>翻譯模型<select name="engine"><option value="claude">Claude Sonnet 5.6 · API</option><option value="hymt" selected>Hy-MT3 1.8B · 快速 Q8_0</option><option value="hymt7b">Hy-MT3 7B · 品質比較 Q4_K_M</option></select></label>
+<label>譯文語言<select name="language"><option value="CHT">繁體中文</option><option value="ENG">英文</option><option value="JPN">日文</option><option value="KOR">韓文</option></select></label>
+</div>
+<label id="contextField" hidden>前情與譯名（選填，僅本次工作台）<textarea id="mtContext" maxlength="360" rows="3" style="width:100%" placeholder="例：兩人是同學。ユイ＝小唯，部長說話嚴謹。"></textarea></label>
+<p class="note" id="engineNote"></p>
+<button class="primary" data-icon="scan" id="run">開始辨識與翻譯</button>
+</form></div>
+</section>
+<section id="reader" hidden>
+<div id="readerToolbar">
+<header><a href="#home" data-icon="prev">返回首頁</a><h1 id="bookName"></h1>
+<div class="readerActions"><button id="editBook" hidden>修改</button><a id="downloadBook" hidden>下載 ZIP</a><button data-icon="expand" id="zoom">放大</button></div></header>
+<label id="chapterPicker" hidden>選擇話數<select id="chapterList"></select></label>
+</div>
+<div id="paper"></div>
+<nav class="chapterNav" aria-label="切換話數" hidden><a id="previousChapter" hidden>上一話</a><a id="nextChapter" hidden>下一話</a></nav>
+<div class="readingBar"><span id="counter"></span><progress id="readMeter" value="1" max="41" aria-label="閱讀進度"></progress></div>
+</section>
+</main>
+<dialog id="uploadHistory" aria-labelledby="uploadHistoryTitle">
+<div class="panelHead"><h2 id="uploadHistoryTitle">上傳紀錄</h2><button type="button" id="closeUploadHistory" data-icon="close" aria-label="關閉"></button></div>
+<div id="uploadHistoryList"></div>
+</dialog>
+<dialog id="importer"><form id="bookForm"><div class="panelHead"><h2 id="importTitle">匯入漫畫</h2><button type="button" aria-label="關閉" id="close" data-icon="close"></button></div>
+<fieldset id="bookFields">
+<label id="seriesField">作品<select id="series"></select></label>
+<label id="numberField">話數<input type="number" id="chapterNumber" min="1" max="9999" value="1" required></label>
+<label>漫畫名稱<input id="name" maxlength="70" required placeholder="請輸入漫畫名稱"></label>
+<label>話名／版本（選填）<input id="chapterName" maxlength="50"></label>
+<label>類型<input id="genreName" maxlength="30" value="漫畫"></label>
+<label>漫畫內容語言<select id="bookLang" required></select></label>
+<label id="coverField">自訂封面（選填）<input type="file" id="coverImage" accept="image/png,image/jpeg,image/webp"></label>
+<label id="replaceOption" hidden><span><input type="checkbox" id="replacePages"> 替換整話內頁</span></label>
+<label id="choose">選擇漫畫內頁<input type="file" id="pages" multiple accept="image/png,image/jpeg,image/webp"></label>
+<fieldset id="translationChoices"><legend>一併翻譯內頁與漫畫名稱（選填）</legend><div id="targetLanguages"></div><label>翻譯模型<select id="bookEngine"><option value="claude">Claude Sonnet 5.6 · API</option><option value="hymt" selected>Hy-MT3 1.8B · 快速 Q8_0</option><option value="hymt7b">Hy-MT3 7B · 品質比較 Q4_K_M</option></select></label><label id="bookContextField" hidden>各頁共用前情與譯名<textarea id="bookContext" maxlength="360" rows="3"></textarea></label><small id="bookNote"></small></fieldset>
+</fieldset>
+<p class="note" id="info" role="status"></p>
+<button class="primary" id="saveBook">加入書架</button></form></dialog>
+<dialog id="accountDialog" aria-labelledby="accountTitle">
+<div class="panelHead"><h2 id="accountTitle">會員帳號</h2><button type="button" id="closeAccount" aria-label="關閉" data-icon="close"></button></div>
+<form id="accountForm">
+<label>帳號<input name="name" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_.\-]{3,32}" autocomplete="username"></label>
+<label>密碼<input name="password" type="password" required minlength="8" maxlength="128" autocomplete="current-password"></label>
+<div class="accountActions"><button class="primary" value="login">登入</button><button class="action" value="register">註冊會員</button></div>
+</form>
+<p class="note" id="accountStatus" role="status"></p>
+<button class="action" id="logout" hidden>登出</button>
+</dialog>
+<dialog id="languages" aria-labelledby="languageTitle">
+<h2 id="languageTitle">選擇你的漫畫語言</h2>
+<p class="note">書架只會顯示你選擇的語言版本。你可以隨時切換。</p>
+<div id="languageChoices"></div>
+</dialog>
+<dialog id="reviewDialog" style="width:min(1000px,94vw);max-height:90vh;overflow:auto">
+<div class="panelHead"><h2 id="reviewTitle">逐框翻譯訂正</h2><button type="button" id="reviewClose">關閉</button></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<button type="button" id="reviewBack">訂正紀錄</button>
+<button type="button" id="reviewSave" hidden>保存訂正</button>
+<button type="button" id="reviewRender" hidden>產生修正譯圖</button>
+<label>匯出模型<select id="reviewExportModel"><option value="all">全部模型</option><option value="hymt">1.8B</option><option value="hymt7b">7B</option><option value="claude">Claude</option></select></label>
+<a id="reviewExport" href="/api/reviews/export.jsonl?model=all" download>匯出已核對 JSONL</a>
+</div><p id="reviewStatus" role="status"></p><div id="reviewVersions"></div><div id="reviewComparison" style="display:none"></div><div id="reviewBody"></div></dialog>
+</body></html>
+
+

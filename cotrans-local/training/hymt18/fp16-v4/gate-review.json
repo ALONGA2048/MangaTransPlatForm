@@ -1,0 +1,110 @@
+{
+  "step": 64,
+  "passed": true,
+  "semantic_cases_passed": 16,
+  "names_cases_passed": 16,
+  "loss_reduction_fraction": 0.6942513507161103,
+  "all_optimizer_updates_finite": true,
+  "skipped_updates": 0,
+  "decision": "gate passed; start main from fresh base and fresh adapter, not from sanity checkpoint",
+  "review_method": "Codex AI bilingual review of preregistered core facts; small-set fit, not independent human accuracy",
+  "evidence_sha256": "272644f93d0dfb86084e44ac925c1b628ad8f3421461c933b1748837fb5ad0dd",
+  "cases": [
+    {
+      "id": "synthetic-roles:001",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "向米歐借入且否定雷恩持有"
+    },
+    {
+      "id": "synthetic-roles:002",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "已交優衣、未交凱伊"
+    },
+    {
+      "id": "synthetic-roles:003",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "反了的糾正語氣與我借出給亞紀"
+    },
+    {
+      "id": "synthetic-roles:004",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "否定、雷恩預託鑰匙與送到米歐"
+    },
+    {
+      "id": "synthetic-roles:006",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "哈魯等亞紀且尚未回去"
+    },
+    {
+      "id": "synthetic-roles:007",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "回覆米歐、未收到雷恩消息"
+    },
+    {
+      "id": "synthetic-roles:008",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "優衣道歉、凱伊未說話"
+    },
+    {
+      "id": "synthetic-roles:009",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "說話者付哈魯那份、亞紀本人自付"
+    },
+    {
+      "id": "synthetic-roles:012",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "哈魯叫的是我而非亞紀"
+    },
+    {
+      "id": "synthetic-roles:014",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "優衣拾獲、哈魯交付、凱伊收件"
+    },
+    {
+      "id": "synthetic-roles:015",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "哈魯邀請、亞紀拒絕"
+    },
+    {
+      "id": "synthetic-roles:016",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "已給雷恩看、被要求不給米歐；未指明下令者"
+    },
+    {
+      "id": "synthetic-roles:019",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "米歐送雷恩而非我送"
+    },
+    {
+      "id": "synthetic-roles:020",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "優衣生氣而非凱伊並保留反問"
+    },
+    {
+      "id": "synthetic-roles:021",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "接哈魯並讓亞紀在此等"
+    },
+    {
+      "id": "synthetic-roles:023",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "凱伊先打給優衣、優衣只回電"
+    }
+  ]
+}

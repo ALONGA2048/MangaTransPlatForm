@@ -1,0 +1,62 @@
+{
+  "dtype": "FP16 base, FP32 LoRA",
+  "quantization": null,
+  "gpu": "NVIDIA GeForce GTX 1070",
+  "probes": [
+    {
+      "source": "もう食べた？",
+      "base": "已吃過了嗎？",
+      "adapter": "已吃過了嗎？",
+      "base_seconds": 2.171137714998622,
+      "adapter_seconds": 1.2382943770026031
+    },
+    {
+      "source": "今さら逃げろって？",
+      "base": "現在才叫我跑？",
+      "adapter": "現在才叫我跑？",
+      "base_seconds": 0.7191099929987104,
+      "adapter_seconds": 1.0375322439977026
+    },
+    {
+      "source": "ナツに借りた本、返した？",
+      "base": "向夏借的書，還了嗎？",
+      "adapter": "向夏借的書，還了嗎？",
+      "base_seconds": 1.2782308030000422,
+      "adapter_seconds": 1.5743298179986596
+    },
+    {
+      "source": "別に怒ってないけど。",
+      "base": "其實沒在生氣啦。",
+      "adapter": "其實沒在生氣啦。",
+      "base_seconds": 0.9052682130022731,
+      "adapter_seconds": 1.026367021000624
+    },
+    {
+      "source": "マジで？それはさすがに無理だって。",
+      "base": "真的嗎？那實在是太勉強了啦。",
+      "adapter": "真的嗎？那實在是太勉強了啦。",
+      "base_seconds": 1.6333336669995333,
+      "adapter_seconds": 2.00793779200103
+    },
+    {
+      "source": "ちょっと待って、話が違うじゃん。",
+      "base": "等一下，講的可是不一樣啊。",
+      "adapter": "等一下，講的可是不一樣啊。",
+      "base_seconds": 0.9716875720005191,
+      "adapter_seconds": 1.6864932870012126
+    }
+  ],
+  "backward_probe": {
+    "tokens": 277,
+    "source_id": "daisy:58",
+    "loss": 0.9531792998313904,
+    "loss_finite": true,
+    "gradient_tensors": 128,
+    "finite_gradient_tensors": 128,
+    "nonzero_gradient_tensors": 128,
+    "seconds": 1.1222336790015106,
+    "peak_gpu_allocated_mib": 3854.50048828125,
+    "optimizer_steps_performed": 0,
+    "post_eos_labels_masked": true
+  }
+}

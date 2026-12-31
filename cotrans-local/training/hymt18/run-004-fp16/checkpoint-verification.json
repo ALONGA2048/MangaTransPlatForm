@@ -1,0 +1,28 @@
+{
+  "all_three_reloaded": true,
+  "checks": [
+    {
+      "step": 32,
+      "tensors_finite": 128,
+      "optimizer_actual_steps": 32,
+      "sha256": "a2e6c8bf652e766ad087a7062bf46cc73ddc237022bd1267898363daf4e2e01e",
+      "reload_predictions_matched": 30
+    },
+    {
+      "step": 64,
+      "tensors_finite": 128,
+      "optimizer_actual_steps": 64,
+      "sha256": "28bd7400a84ac75faa8afd336d2da9580992adeb940e8b6c8d9916fdd8061841",
+      "reload_predictions_matched": 30
+    },
+    {
+      "step": 128,
+      "tensors_finite": 128,
+      "optimizer_actual_steps": 128,
+      "sha256": "d363487b76faec7f7358227fa370be919c75487a1f9f2df9be8ccf6d369d9763",
+      "reload_predictions_matched": 30
+    }
+  ],
+  "baseline_predictions_matched": 30,
+  "benchmark_output_matches_all_saved_evaluations": true
+}

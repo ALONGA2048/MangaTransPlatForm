@@ -1,0 +1,297 @@
+{
+  "step": 64,
+  "fixed_train_loss": 0.2081998295438448,
+  "items": [
+    {
+      "id": "synthetic-roles:001",
+      "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+      "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+      "expected_facts": [
+        "傘是向米歐借入，不是借給米歐",
+        "傘不是雷恩的"
+      ],
+      "required_name_map": {
+        "ミオ": "米歐",
+        "レン": "雷恩"
+      },
+      "prediction": "這是向米歐借的傘喔。不是雷恩的傘。",
+      "seconds": 2.359630537001067,
+      "prompt_tokens": 163,
+      "generated_tokens_including_eos": 20,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:002",
+      "source": "ユイには渡したけど、ケイにはまだ渡してないよ。",
+      "target": "已經交給優衣了，但還沒有交給凱伊喔。",
+      "expected_facts": [
+        "已交給優衣",
+        "尚未交給凱伊"
+      ],
+      "required_name_map": {
+        "ユイ": "優衣",
+        "ケイ": "凱伊"
+      },
+      "prediction": "已經交給優衣了，但還沒有交給凱伊喔。",
+      "seconds": 2.0764490319998004,
+      "prompt_tokens": 158,
+      "generated_tokens_including_eos": 19,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:003",
+      "source": "逆だよ。私がアキにノートを貸したんだ。",
+      "target": "反過來啦。是我把筆記本借給亞紀的。",
+      "expected_facts": [
+        "說話者把筆記本借出給亞紀",
+        "保留反過來的糾正語氣"
+      ],
+      "required_name_map": {
+        "アキ": "亞紀"
+      },
+      "prediction": "反了吧。是我把筆記本借給亞紀的喔。",
+      "seconds": 2.087999226998363,
+      "prompt_tokens": 154,
+      "generated_tokens_including_eos": 18,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:004",
+      "source": "ううん、レンから預かった鍵をミオに届けるところ。",
+      "target": "沒有啦，正要把從雷恩那裡暫時保管下的鑰匙交給米歐呢。",
+      "expected_facts": [
+        "鑰匙由雷恩交給說話者暫管",
+        "說話者正要送交米歐"
+      ],
+      "required_name_map": {
+        "ミオ": "米歐",
+        "レン": "雷恩"
+      },
+      "prediction": "沒有啦，正在把從雷恩那裡預託的鑰匙送到米歐那裡。",
+      "seconds": 3.736220450999099,
+      "prompt_tokens": 162,
+      "generated_tokens_including_eos": 28,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:006",
+      "source": "ハルはまだ帰ってない。アキを待ってるんだ。",
+      "target": "哈魯還沒回去。正在等亞紀。",
+      "expected_facts": [
+        "哈魯尚未回去",
+        "哈魯正在等亞紀"
+      ],
+      "required_name_map": {
+        "ハル": "哈魯",
+        "アキ": "亞紀"
+      },
+      "prediction": "哈魯還沒回去。正在等亞紀。",
+      "seconds": 1.5967492689960636,
+      "prompt_tokens": 154,
+      "generated_tokens_including_eos": 14,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:007",
+      "source": "ミオには返事したけど、レンからの連絡はまだだよ。",
+      "target": "已經回米歐了，但還沒有雷恩的訊息喔。",
+      "expected_facts": [
+        "已回覆米歐",
+        "尚未收到雷恩的聯絡"
+      ],
+      "required_name_map": {
+        "ミオ": "米歐",
+        "レン": "雷恩"
+      },
+      "prediction": "已經回米歐了，但還沒有雷恩的消息喔。",
+      "seconds": 1.9276040449985885,
+      "prompt_tokens": 157,
+      "generated_tokens_including_eos": 17,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:008",
+      "source": "謝ったのはユイだよ。ケイは何も言ってない。",
+      "target": "道歉的是優衣喔。凱伊什麼都沒說。",
+      "expected_facts": [
+        "道歉者是優衣",
+        "凱伊沒有說任何話"
+      ],
+      "required_name_map": {
+        "ユイ": "優衣",
+        "ケイ": "凱伊"
+      },
+      "prediction": "道歉的是優衣喔。凱伊什麼都沒說。",
+      "seconds": 1.7703662580024684,
+      "prompt_tokens": 158,
+      "generated_tokens_including_eos": 16,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:009",
+      "source": "私はハルの分を払った。アキの分は本人が払ったよ。",
+      "target": "我付了哈魯那份。亞紀那份是本人付的喔。",
+      "expected_facts": [
+        "說話者支付哈魯那份",
+        "亞紀那份由亞紀本人支付"
+      ],
+      "required_name_map": {
+        "ハル": "哈魯",
+        "アキ": "亞紀"
+      },
+      "prediction": "我付了哈魯的那份。亞紀的那份是本人付的喔。",
+      "seconds": 2.5281021490009152,
+      "prompt_tokens": 162,
+      "generated_tokens_including_eos": 21,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:012",
+      "source": "違うよ。ハルが呼んだのはアキじゃなくて私。",
+      "target": "不是喔。哈魯叫的不是亞紀，而是我。",
+      "expected_facts": [
+        "哈魯叫的是說話者",
+        "哈魯叫的不是亞紀"
+      ],
+      "required_name_map": {
+        "ハル": "哈魯",
+        "アキ": "亞紀"
+      },
+      "prediction": "不是喔。哈魯叫的不是亞紀，而是我。",
+      "seconds": 1.8890937450050842,
+      "prompt_tokens": 151,
+      "generated_tokens_including_eos": 16,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:014",
+      "source": "拾ったのはユイで、ケイに届けたのはハルだよ。",
+      "target": "撿到的是優衣，交給凱伊的是哈魯喔。",
+      "expected_facts": [
+        "撿到的人是優衣",
+        "交付的人是哈魯",
+        "收件人是凱伊"
+      ],
+      "required_name_map": {
+        "ユイ": "優衣",
+        "ケイ": "凱伊",
+        "ハル": "哈魯"
+      },
+      "prediction": "撿到的是優衣，交給凱伊的是哈魯喔。",
+      "seconds": 2.3268427919974783,
+      "prompt_tokens": 160,
+      "generated_tokens_including_eos": 19,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:015",
+      "source": "誘ったのはハルのほうで、断ったのがアキなんだ。",
+      "target": "邀請的人是哈魯，拒絕的人是亞紀啊。",
+      "expected_facts": [
+        "提出邀請的是哈魯",
+        "拒絕的是亞紀"
+      ],
+      "required_name_map": {
+        "ハル": "哈魯",
+        "アキ": "亞紀"
+      },
+      "prediction": "邀請的是哈魯那邊，拒絕的是亞紀啊。",
+      "seconds": 2.035551310000301,
+      "prompt_tokens": 157,
+      "generated_tokens_including_eos": 20,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:016",
+      "source": "レンには見せたけど、ミオには見せないでって言われた。",
+      "target": "已經給雷恩看了，但有人叫我不要給米歐看。",
+      "expected_facts": [
+        "已給雷恩看",
+        "有人要求不要給米歐看",
+        "不得把米歐自行指定為下令者"
+      ],
+      "required_name_map": {
+        "ミオ": "米歐",
+        "レン": "雷恩"
+      },
+      "prediction": "已經給雷恩看了，但被說不要給米歐看。",
+      "seconds": 1.9410276480048196,
+      "prompt_tokens": 156,
+      "generated_tokens_including_eos": 18,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:019",
+      "source": "これはミオからレンへの贈り物。私からじゃないよ。",
+      "target": "這是米歐送給雷恩的禮物。不是我送的喔。",
+      "expected_facts": [
+        "禮物由米歐送給雷恩",
+        "不是說話者送的"
+      ],
+      "required_name_map": {
+        "ミオ": "米歐",
+        "レン": "雷恩"
+      },
+      "prediction": "這是米歐送給雷恩的禮物。不是我送的喔。",
+      "seconds": 2.2434072739997646,
+      "prompt_tokens": 155,
+      "generated_tokens_including_eos": 21,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:020",
+      "source": "怒ってるのはケイじゃなくてユイだよ。聞いてなかった？",
+      "target": "生氣的不是凱伊，而是優衣喔。你沒聽到嗎？",
+      "expected_facts": [
+        "生氣的是優衣，不是凱伊",
+        "保留詢問是否沒聽到"
+      ],
+      "required_name_map": {
+        "ユイ": "優衣",
+        "ケイ": "凱伊"
+      },
+      "prediction": "生氣的不是凱伊，而是優衣喔。你沒聽到嗎？",
+      "seconds": 2.4102995270004612,
+      "prompt_tokens": 159,
+      "generated_tokens_including_eos": 21,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:021",
+      "source": "ハルを迎えに行くんだ。アキにはここで待ってもらう。",
+      "target": "要去接哈魯。要亞紀在這裡等。",
+      "expected_facts": [
+        "說話者去接哈魯",
+        "亞紀在這裡等"
+      ],
+      "required_name_map": {
+        "ハル": "哈魯",
+        "アキ": "亞紀"
+      },
+      "prediction": "要去接哈魯喔。要讓亞紀在這裡等。",
+      "seconds": 2.36126844699902,
+      "prompt_tokens": 158,
+      "generated_tokens_including_eos": 20,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "synthetic-roles:023",
+      "source": "ケイがユイに電話したんだよ。ユイは折り返しただけ。",
+      "target": "凱伊打電話給優衣啦。優衣只是回電而已。",
+      "expected_facts": [
+        "先打電話的是凱伊，受話者優衣",
+        "優衣只回電"
+      ],
+      "required_name_map": {
+        "ユイ": "優衣",
+        "ケイ": "凱伊"
+      },
+      "prediction": "凱伊打給優衣啦。優衣只是回電而已。",
+      "seconds": 1.8095033219942707,
+      "prompt_tokens": 156,
+      "generated_tokens_including_eos": 17,
+      "terminated_with_eos": true
+    }
+  ],
+  "seconds": 38.53966342599597
+}

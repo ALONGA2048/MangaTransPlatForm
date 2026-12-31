@@ -1,0 +1,7 @@
+{
+  "fp16_lab.py": "0c3cbf4bfa1a63ef31e8e149c66dc48a759d919c762a4a5354554a61db4b21fd",
+  "train_fp16_v4.py": "c8fbd11f2e4b02a2fad8a83a98a861e8f998d230148f37058a2b77b4cf52d121",
+  "fp16-v4/fixed-train256.jsonl": "0fd67ae572e533f02dd748710b244af0d8d557bec2b79c7fcd66f6ee821fe46f",
+  "fp16-v4/preregistered-plan.json": "b13cb0bc542b6ddd190e2be0f864e6667c4f23e7678b4e4eb822f85195e30e87",
+  "fp16-v4/gate-review.json": "be72bf5891cb1eddc52dd0ecbf0bc2121ada7174166366cd2d00c87f9dccdf81"
+}

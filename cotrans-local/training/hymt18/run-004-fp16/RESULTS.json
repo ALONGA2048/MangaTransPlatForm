@@ -1,0 +1,183 @@
+{
+  "sanity_gate": {
+    "step": 64,
+    "passed": true,
+    "semantic_cases_passed": 16,
+    "names_cases_passed": 16,
+    "loss_reduction_fraction": 0.6942513507161103,
+    "all_optimizer_updates_finite": true,
+    "skipped_updates": 0,
+    "decision": "gate passed; start main from fresh base and fresh adapter, not from sanity checkpoint",
+    "review_method": "Codex AI bilingual review of preregistered core facts; small-set fit, not independent human accuracy",
+    "evidence_sha256": "272644f93d0dfb86084e44ac925c1b628ad8f3421461c933b1748837fb5ad0dd",
+    "cases": [
+      {
+        "id": "synthetic-roles:001",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "向米歐借入且否定雷恩持有"
+      },
+      {
+        "id": "synthetic-roles:002",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "已交優衣、未交凱伊"
+      },
+      {
+        "id": "synthetic-roles:003",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "反了的糾正語氣與我借出給亞紀"
+      },
+      {
+        "id": "synthetic-roles:004",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "否定、雷恩預託鑰匙與送到米歐"
+      },
+      {
+        "id": "synthetic-roles:006",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "哈魯等亞紀且尚未回去"
+      },
+      {
+        "id": "synthetic-roles:007",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "回覆米歐、未收到雷恩消息"
+      },
+      {
+        "id": "synthetic-roles:008",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "優衣道歉、凱伊未說話"
+      },
+      {
+        "id": "synthetic-roles:009",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "說話者付哈魯那份、亞紀本人自付"
+      },
+      {
+        "id": "synthetic-roles:012",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "哈魯叫的是我而非亞紀"
+      },
+      {
+        "id": "synthetic-roles:014",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "優衣拾獲、哈魯交付、凱伊收件"
+      },
+      {
+        "id": "synthetic-roles:015",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "哈魯邀請、亞紀拒絕"
+      },
+      {
+        "id": "synthetic-roles:016",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "已給雷恩看、被要求不給米歐；未指明下令者"
+      },
+      {
+        "id": "synthetic-roles:019",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "米歐送雷恩而非我送"
+      },
+      {
+        "id": "synthetic-roles:020",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "優衣生氣而非凱伊並保留反問"
+      },
+      {
+        "id": "synthetic-roles:021",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "接哈魯並讓亞紀在此等"
+      },
+      {
+        "id": "synthetic-roles:023",
+        "semantic_pass": true,
+        "names_pass": true,
+        "note": "凱伊先打給優衣、優衣只回電"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "step": 0,
+      "chrf": 22.74613541064681,
+      "validation_loss": 1.8551695148637093,
+      "mean_request_seconds": 1.1377358789010033,
+      "tokens_per_second_including_prefill": 9.668324787845716,
+      "generation_seconds_30_requests": 34.132076367030095,
+      "generated_tokens_including_eos": 330,
+      "training_seconds": 0
+    },
+    {
+      "step": 32,
+      "chrf": 24.10168110311707,
+      "validation_loss": 1.8139597161192131,
+      "mean_request_seconds": 1.4070634071002133,
+      "tokens_per_second_including_prefill": 7.841390286790055,
+      "generation_seconds_30_requests": 42.2119022130064,
+      "generated_tokens_including_eos": 331,
+      "training_seconds": 168.0429749029936
+    },
+    {
+      "step": 64,
+      "chrf": 23.97075486206029,
+      "validation_loss": 1.75938171552482,
+      "mean_request_seconds": 1.3696936075335544,
+      "tokens_per_second_including_prefill": 7.836302421430693,
+      "generation_seconds_30_requests": 41.09080822600663,
+      "generated_tokens_including_eos": 322,
+      "training_seconds": 323.87124468301045
+    },
+    {
+      "step": 128,
+      "chrf": 24.076772510016934,
+      "validation_loss": 1.6663649737153179,
+      "mean_request_seconds": 1.3147013286329943,
+      "tokens_per_second_including_prefill": 8.088022048619747,
+      "generation_seconds_30_requests": 39.441039858989825,
+      "generated_tokens_including_eos": 319,
+      "training_seconds": 645.3992495329949
+    }
+  ],
+  "checkpoint_verification": {
+    "all_three_reloaded": true,
+    "checks": [
+      {
+        "step": 32,
+        "tensors_finite": 128,
+        "optimizer_actual_steps": 32,
+        "sha256": "a2e6c8bf652e766ad087a7062bf46cc73ddc237022bd1267898363daf4e2e01e",
+        "reload_predictions_matched": 30
+      },
+      {
+        "step": 64,
+        "tensors_finite": 128,
+        "optimizer_actual_steps": 64,
+        "sha256": "28bd7400a84ac75faa8afd336d2da9580992adeb940e8b6c8d9916fdd8061841",
+        "reload_predictions_matched": 30
+      },
+      {
+        "step": 128,
+        "tensors_finite": 128,
+        "optimizer_actual_steps": 128,
+        "sha256": "d363487b76faec7f7358227fa370be919c75487a1f9f2df9be8ccf6d369d9763",
+        "reload_predictions_matched": 30
+      }
+    ],
+    "baseline_predictions_matched": 30,
+    "benchmark_output_matches_all_saved_evaluations": true
+  },
+  "note": "Small seen-set fit plus known regression tests; no independent human accuracy or real-manga end-to-end speed claim."
+}

@@ -1,0 +1,25 @@
+{
+  "data": "teacher-v3/train.jsonl",
+  "initialization": "fresh base, not earlier adapters",
+  "method": "QLoRA NF4 double quant; FP32 compute",
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "learning_rate": 2e-05,
+  "micro_batch": 1,
+  "gradient_accumulation": 8,
+  "epochs": 1,
+  "samples": 256,
+  "optimizer_steps": 32,
+  "max_sequence_length": 512,
+  "training_seconds": 196.54823090600075,
+  "peak_gpu_allocated_mib": 2204.66064453125,
+  "before_loss": 3.654502084269326,
+  "after_loss": 3.084973646691565,
+  "before_chrf": 24.10680079633859,
+  "after_chrf": 23.168417410169347
+}

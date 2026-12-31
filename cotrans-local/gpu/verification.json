@@ -1,0 +1,124 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "translations": [
+    {
+      "source": "今日はいい天気ですね。",
+      "translation": "今天天氣真好呢。",
+      "seconds": 0.198,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 33,
+        "prompt_ms": 74.963,
+        "prompt_per_token_ms": 2.2716060606060604,
+        "prompt_per_second": 440.2171738057442,
+        "predicted_n": 7,
+        "predicted_ms": 118.573,
+        "predicted_per_token_ms": 19.762166666666666,
+        "predicted_per_second": 50.601739013097415
+      }
+    },
+    {
+      "source": "この本を私に貸してください。",
+      "translation": "請把這本書借給我。",
+      "seconds": 0.256,
+      "timings": {
+        "cache_n": 23,
+        "prompt_n": 10,
+        "prompt_ms": 33.598,
+        "prompt_per_token_ms": 3.3598,
+        "prompt_per_second": 297.6367640931008,
+        "predicted_n": 10,
+        "predicted_ms": 218.907,
+        "predicted_per_token_ms": 24.323,
+        "predicted_per_second": 41.113349504584136
+      }
+    },
+    {
+      "source": "私は彼に本を貸しました。",
+      "translation": "我借了書給他。",
+      "seconds": 0.18,
+      "timings": {
+        "cache_n": 23,
+        "prompt_n": 12,
+        "prompt_ms": 29.477,
+        "prompt_per_token_ms": 2.4564166666666667,
+        "prompt_per_second": 407.0970587237507,
+        "predicted_n": 8,
+        "predicted_ms": 146.073,
+        "predicted_per_token_ms": 20.86757142857143,
+        "predicted_per_second": 47.92124485702354
+      }
+    }
+  ],
+  "login": 200,
+  "status": {
+    "ready": true
+  },
+  "title": {
+    "title": "明天的天空"
+  },
+  "image": {
+    "seconds": 20.67,
+    "bytes": 29057,
+    "size": [
+      900,
+      600
+    ]
+  },
+  "events": [
+    [
+      3,
+      "0"
+    ],
+    [
+      4,
+      ""
+    ],
+    [
+      1,
+      "running_pre_translation_hooks"
+    ],
+    [
+      1,
+      "detection"
+    ],
+    [
+      1,
+      "ocr"
+    ],
+    [
+      1,
+      "textline_merge"
+    ],
+    [
+      1,
+      "translating"
+    ],
+    [
+      1,
+      "after-translating"
+    ],
+    [
+      1,
+      "mask-generation"
+    ],
+    [
+      1,
+      "inpainting"
+    ],
+    [
+      1,
+      "rendering"
+    ],
+    [
+      1,
+      "rendering_folder:1798643733812-369073fc-2048-CHT-hymt"
+    ],
+    [
+      1,
+      "finished"
+    ]
+  ]
+}

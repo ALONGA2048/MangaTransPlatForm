@@ -1,0 +1,115 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'mscale', 'alpha', 'beta_fast'}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"phase": "data_audit", "supervised_tokens": 4302, "answer_text_tokens": 4046, "post_eos": 256}
+{"phase": "nf4_start"}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'mscale', 'alpha', 'beta_fast'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:01<10:10,  1.73s/it]
+Loading weights:   1%|          | 3/354 [00:02<03:18,  1.77it/s]
+Loading weights:   1%|▏         | 5/354 [00:02<01:52,  3.09it/s]
+Loading weights:   4%|▍         | 14/354 [00:02<00:30, 11.15it/s]
+Loading weights:   5%|▍         | 17/354 [00:02<00:27, 12.38it/s]
+Loading weights:   7%|▋         | 25/354 [00:02<00:16, 19.80it/s]
+Loading weights:   8%|▊         | 29/354 [00:02<00:15, 20.43it/s]
+Loading weights:  10%|█         | 36/354 [00:03<00:12, 26.05it/s]
+Loading weights:  11%|█▏        | 40/354 [00:03<00:12, 25.23it/s]
+Loading weights:  13%|█▎        | 47/354 [00:03<00:10, 30.43it/s]
+Loading weights:  14%|█▍        | 51/354 [00:03<00:10, 27.66it/s]
+Loading weights:  16%|█▋        | 58/354 [00:03<00:09, 32.16it/s]
+Loading weights:  18%|█▊        | 62/354 [00:03<00:10, 28.57it/s]
+Loading weights:  19%|█▉        | 69/354 [00:04<00:08, 32.33it/s]
+Loading weights:  21%|██        | 73/354 [00:04<00:09, 28.16it/s]
+Loading weights:  23%|██▎       | 80/354 [00:04<00:08, 31.81it/s]
+Loading weights:  24%|██▎       | 84/354 [00:04<00:09, 28.07it/s]
+Loading weights:  26%|██▌       | 91/354 [00:04<00:08, 31.19it/s]
+Loading weights:  27%|██▋       | 95/354 [00:05<00:09, 27.70it/s]
+Loading weights:  29%|██▉       | 102/354 [00:05<00:08, 31.42it/s]
+Loading weights:  30%|██▉       | 106/354 [00:05<00:09, 27.39it/s]
+Loading weights:  32%|███▏      | 113/354 [00:05<00:07, 31.60it/s]
+Loading weights:  33%|███▎      | 117/354 [00:05<00:08, 28.27it/s]
+Loading weights:  35%|███▌      | 124/354 [00:05<00:07, 32.63it/s]
+Loading weights:  36%|███▌      | 128/354 [00:06<00:07, 28.30it/s]
+Loading weights:  38%|███▊      | 135/354 [00:06<00:06, 31.80it/s]
+Loading weights:  39%|███▉      | 139/354 [00:06<00:07, 27.46it/s]
+Loading weights:  41%|████      | 146/354 [00:06<00:06, 31.27it/s]
+Loading weights:  42%|████▏     | 150/354 [00:06<00:07, 27.82it/s]
+Loading weights:  44%|████▍     | 157/354 [00:07<00:06, 31.54it/s]
+Loading weights:  45%|████▌     | 161/354 [00:07<00:07, 27.53it/s]
+Loading weights:  47%|████▋     | 168/354 [00:07<00:05, 31.15it/s]
+Loading weights:  49%|████▊     | 172/354 [00:07<00:06, 27.12it/s]
+Loading weights:  51%|█████     | 179/354 [00:07<00:05, 31.30it/s]
+Loading weights:  52%|█████▏    | 183/354 [00:08<00:06, 28.07it/s]
+Loading weights:  54%|█████▎    | 190/354 [00:08<00:05, 32.35it/s]
+Loading weights:  55%|█████▍    | 194/354 [00:08<00:05, 28.86it/s]
+Loading weights:  57%|█████▋    | 201/354 [00:08<00:04, 33.09it/s]
+Loading weights:  58%|█████▊    | 205/354 [00:08<00:05, 29.48it/s]
+Loading weights:  60%|█████▉    | 212/354 [00:08<00:04, 33.77it/s]
+Loading weights:  61%|██████    | 216/354 [00:09<00:04, 29.70it/s]
+Loading weights:  63%|██████▎   | 223/354 [00:09<00:03, 33.82it/s]
+Loading weights:  64%|██████▍   | 227/354 [00:09<00:04, 30.42it/s]
+Loading weights:  66%|██████▌   | 234/354 [00:09<00:03, 34.47it/s]
+Loading weights:  67%|██████▋   | 238/354 [00:09<00:03, 29.63it/s]
+Loading weights:  69%|██████▉   | 245/354 [00:09<00:03, 32.36it/s]
+Loading weights:  70%|███████   | 249/354 [00:10<00:03, 27.54it/s]
+Loading weights:  72%|███████▏  | 256/354 [00:10<00:03, 31.03it/s]
+Loading weights:  73%|███████▎  | 260/354 [00:10<00:03, 27.13it/s]
+Loading weights:  75%|███████▌  | 267/354 [00:10<00:02, 30.51it/s]
+Loading weights:  77%|███████▋  | 271/354 [00:10<00:03, 26.85it/s]
+Loading weights:  79%|███████▊  | 278/354 [00:11<00:02, 30.57it/s]
+Loading weights:  80%|███████▉  | 282/354 [00:11<00:02, 27.04it/s]
+Loading weights:  82%|████████▏ | 289/354 [00:11<00:02, 30.81it/s]
+Loading weights:  83%|████████▎ | 293/354 [00:11<00:02, 27.14it/s]
+Loading weights:  85%|████████▍ | 300/354 [00:11<00:01, 30.89it/s]
+Loading weights:  86%|████████▌ | 304/354 [00:12<00:01, 27.23it/s]
+Loading weights:  88%|████████▊ | 311/354 [00:12<00:01, 30.78it/s]
+Loading weights:  89%|████████▉ | 315/354 [00:12<00:01, 27.55it/s]
+Loading weights:  91%|█████████ | 322/354 [00:12<00:01, 29.82it/s]
+Loading weights:  92%|█████████▏| 326/354 [00:12<00:01, 25.28it/s]
+Loading weights:  94%|█████████▍| 333/354 [00:13<00:00, 27.56it/s]
+Loading weights:  95%|█████████▍| 336/354 [00:13<00:00, 22.73it/s]
+Loading weights:  97%|█████████▋| 342/354 [00:13<00:00, 28.60it/s]
+Loading weights:  98%|█████████▊| 346/354 [00:13<00:00, 20.51it/s]
+Loading weights: 100%|█████████▉| 353/354 [00:13<00:00, 27.66it/s]
+Loading weights: 100%|██████████| 354/354 [00:13<00:00, 25.47it/s]
+{"phase": "adapter_structure", "layers": 64, "matched_tensors": 128}
+{"phase": "functional_toggle", "source": "これはミオに借りた傘だよ。レンの傘じゃない。", "target": "這是跟米歐借的傘喔。不是雷恩的傘。", "disabled_repeat_max_abs": 0.0, "enabled_vs_disabled_max_abs_logit": 15.050682067871094, "enabled_vs_disabled_mean_abs_logit": 0.1973400115966797, "zero_B_vs_disabled_max_abs": 0.0, "restored_B_vs_enabled_max_abs": 0.0, "mean_KL_disabled_to_enabled": 0.2621692419052124, "teacher_forced_token_argmax_changed": 1, "scored_target_tokens": 21}
+{"phase": "fixed_set_loss", "group": "train", "completed": 32, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 64, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 96, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 128, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 160, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 192, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 224, "total": 256}
+{"phase": "fixed_set_loss", "group": "train", "completed": 256, "total": 256}
+{"phase": "fixed_set_loss", "group": "validation", "completed": 32, "total": 32}
+{"phase": "loss_totals", "summary": {"train": {"rows": 256, "tokens": 4302, "base_loss": 2.0942846376748485, "adapter_loss": 1.7820675170792917}, "train/contextual": {"rows": 127, "tokens": 2454, "base_loss": 1.9688055930141521, "adapter_loss": 1.7098627729248788}, "train/reviewed-v2-replay": {"rows": 85, "tokens": 938, "base_loss": 2.6501264695419686, "adapter_loss": 2.125309544077306}, "train/standalone-explicit-name": {"rows": 44, "tokens": 910, "base_loss": 1.859719733615498, "adapter_loss": 1.6229789685417007}, "validation": {"rows": 32, "tokens": 338, "base_loss": 3.654502084269326, "adapter_loss": 3.084973646691565}, "validation/old-validation": {"rows": 32, "tokens": 338, "base_loss": 3.654502084269326, "adapter_loss": 3.084973646691565}}}
+{"phase": "seen_generation", "completed": 1, "total": 8}
+{"phase": "seen_generation", "completed": 2, "total": 8}
+{"phase": "seen_generation", "completed": 3, "total": 8}
+{"phase": "seen_generation", "completed": 4, "total": 8}
+{"phase": "seen_generation", "completed": 5, "total": 8}
+{"phase": "seen_generation", "completed": 6, "total": 8}
+{"phase": "seen_generation", "completed": 7, "total": 8}
+{"phase": "seen_generation", "completed": 8, "total": 8}
+{"phase": "gradient_check", "nonzero": 128, "finite": 128, "base_grads": 0}
+{"phase": "nf4_finished", "allocated_mib": 16.2509765625}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'beta_slow', 'mscale_all_dim', 'mscale', 'alpha', 'beta_fast'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:05<33:43,  5.73s/it]
+Loading weights:  43%|████▎     | 152/354 [00:05<00:05, 36.87it/s]
+Loading weights:  68%|██████▊   | 240/354 [00:08<00:03, 36.34it/s]
+Loading weights:  82%|████████▏ | 290/354 [00:09<00:01, 35.69it/s]
+Loading weights:  91%|█████████ | 322/354 [00:10<00:00, 35.12it/s]
+Loading weights:  97%|█████████▋| 344/354 [00:11<00:00, 32.45it/s]
+Loading weights: 100%|██████████| 354/354 [00:11<00:00, 30.15it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+{"phase": "fp32_loaded", "device_map": {"model.embed_tokens": "0", "lm_head": "0", "model.layers.0": "0", "model.layers.1": "0", "model.layers.2": "0", "model.layers.3": "0", "model.layers.4": "0", "model.layers.5": "0", "model.layers.6": "0", "model.layers.7": "0", "model.layers.8": "0", "model.layers.9": "0", "model.layers.10": "0", "model.layers.11": "0", "model.layers.12": "0", "model.layers.13": "0", "model.layers.14": "0", "model.layers.15": "0", "model.layers.16": "0", "model.layers.17": "0", "model.layers.18": "0", "model.layers.19": "0", "model.layers.20": "0", "model.layers.21": "cpu", "model.layers.22": "cpu", "model.layers.23": "cpu", "model.layers.24": "cpu", "model.layers.25": "cpu", "model.layers.26": "cpu", "model.layers.27": "cpu", "model.layers.28": "cpu", "model.layers.29": "cpu", "model.layers.30": "cpu", "model.layers.31": "cpu", "model.norm": "cpu", "model.rotary_emb": "cpu"}}
+{"phase": "fp32_generation", "i": 0, "source": "もう食べた？", "prediction": "已吃過了嗎？", "seconds": 5.281018693000078}
+{"phase": "fp32_generation", "i": 1, "source": "今さら逃げろって？", "prediction": "現在才叫我跑？", "seconds": 3.802297553000244}
+{"phase": "fp32_generation", "i": 2, "source": "ナツに借りた本、返した？", "prediction": "向夏借的書，還了嗎？", "seconds": 7.217680680001649}
+{"phase": "fp32_generation", "i": 3, "source": "別に怒ってないけど。", "prediction": "其實沒在生氣啦。", "seconds": 5.275397909001185}
+{"phase": "fp32_generation", "i": 4, "source": "マジで？それはさすがに無理だって。", "prediction": "真的嗎？那實在是太勉強了啦。", "seconds": 9.376887766000436}
+{"phase": "fp32_generation", "i": 5, "source": "ちょっと待って、話が違うじゃん。", "prediction": "等一下，講的可是不一樣啊。", "seconds": 7.047430321999855}
+{"phase": "complete"}

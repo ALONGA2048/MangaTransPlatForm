@@ -1,0 +1,546 @@
+{
+  "step": 128,
+  "validation_token_weighted_loss_corrected_labels": 1.6663649737153179,
+  "test_chrf": 24.076772510016934,
+  "test": [
+    {
+      "source": "私は毎晩風呂に入る。",
+      "reference": "我每晚洗澡。",
+      "prediction": "我每晚都洗澡。",
+      "seconds": 0.8771948009962216,
+      "prompt_tokens": 55,
+      "generated_tokens_including_eos": 6,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "トムはどこ？",
+      "reference": "湯姆在哪兒？",
+      "prediction": "湯姆在哪裡？",
+      "seconds": 1.0435085100034485,
+      "prompt_tokens": 48,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "今日は疲れたので早く寝た。",
+      "reference": "我今天累，所以我睡得早。",
+      "prediction": "今天累了，所以早點睡了。",
+      "seconds": 1.36247100699984,
+      "prompt_tokens": 52,
+      "generated_tokens_including_eos": 10,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "若い人からも教わりたい、年齢は関係ない、注意されたいし、もっともっと教わりたい。",
+      "reference": "希望年輕人也來教我，與年齡無關，希望提醒我，教我更多更多的東西。",
+      "prediction": "我也想從年輕人那裡學習，年紀無關緊要，我需要被提醒，而且還想學更多。",
+      "seconds": 3.6639608219993534,
+      "prompt_tokens": 75,
+      "generated_tokens_including_eos": 33,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "電車は後五分で発車します。",
+      "reference": "電車五分鐘後要發車。",
+      "prediction": "電車後五分就開車囉。",
+      "seconds": 1.2717508940040716,
+      "prompt_tokens": 53,
+      "generated_tokens_including_eos": 12,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "休校は雪のためである。",
+      "reference": "停課是因為下雪。",
+      "prediction": "停課是因為下雪。",
+      "seconds": 0.8575265289982781,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "あなたにひとつ忠告してもいいですか。",
+      "reference": "我可以給你一點意見嗎？",
+      "prediction": "可以給你一個建議嗎？",
+      "seconds": 1.0011943729987252,
+      "prompt_tokens": 58,
+      "generated_tokens_including_eos": 10,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "茶色の動物は？",
+      "reference": "什麼動物是棕色的？",
+      "prediction": "棕色的動物是什麼？",
+      "seconds": 1.0089587239999673,
+      "prompt_tokens": 49,
+      "generated_tokens_including_eos": 9,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "世界は奇人の巣だ。",
+      "reference": "世界就是一個瘋子的囚籠。",
+      "prediction": "世界就是怪人的巢穴。",
+      "seconds": 0.9838629450023291,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "わざわざ家に来なくてもいいですよ。",
+      "reference": "不用特地來我家了。",
+      "prediction": "不用特意跑來我家也沒關係啦。",
+      "seconds": 1.3650393659991096,
+      "prompt_tokens": 59,
+      "generated_tokens_including_eos": 12,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "「あなたは仕事が気に入っていると思います」「いやそれどころか、嫌いです」",
+      "reference": "「我相信你很喜歡你的工作。」「不是的，我其實很討厭這份工作的。」",
+      "prediction": "「我覺得你喜歡工作啊」「不，恰恰相反，我討厭。」",
+      "seconds": 2.7567153199997847,
+      "prompt_tokens": 68,
+      "generated_tokens_including_eos": 23,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "きりがない。",
+      "reference": "這個永遠完不了了。",
+      "prediction": "沒完沒了。",
+      "seconds": 0.6688761429977603,
+      "prompt_tokens": 47,
+      "generated_tokens_including_eos": 6,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "青いフェラーリを想像できますか？",
+      "reference": "你能想像一輛藍色的法拉利嗎？",
+      "prediction": "你能想像藍色的法拉利嗎？",
+      "seconds": 1.1135332450066926,
+      "prompt_tokens": 55,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "トニー君は私よりも上手に英語を話す。",
+      "reference": "Tony英文說的比我好。",
+      "prediction": "湯尼比我說英文更溜。",
+      "seconds": 1.1193560590036213,
+      "prompt_tokens": 57,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本無關緊要。",
+      "prediction": "那種事根本不重要。",
+      "seconds": 0.6830945519977831,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 7,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本無所謂。",
+      "prediction": "那種事根本不重要。",
+      "seconds": 0.6696418950014049,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 7,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本不重要。",
+      "prediction": "那種事根本不重要。",
+      "seconds": 0.7342261860030703,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 7,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "私って太ってると思う？",
+      "reference": "你覺著我胖了嗎？",
+      "prediction": "你覺得我胖嗎？",
+      "seconds": 1.0499053230014397,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 10,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "夜中にメッセージしないで。",
+      "reference": "不要半夜給我發訊息。",
+      "prediction": "半夜別傳訊息。",
+      "seconds": 0.8319710330033558,
+      "prompt_tokens": 53,
+      "generated_tokens_including_eos": 7,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "馬鹿だな、おまえ！",
+      "reference": "你瘋了嗎？",
+      "prediction": "你真笨啊！",
+      "seconds": 0.7386494999955175,
+      "prompt_tokens": 51,
+      "generated_tokens_including_eos": 6,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "友だちは何人いるの？",
+      "reference": "你有多少朋友？",
+      "prediction": "有幾個朋友啊？",
+      "seconds": 0.921700711005542,
+      "prompt_tokens": 51,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "いるだけ持っていらっしゃい。",
+      "reference": "請拿您需要的份量即可。",
+      "prediction": "只要帶著就好。",
+      "seconds": 0.8482412140001543,
+      "prompt_tokens": 53,
+      "generated_tokens_including_eos": 7,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "左の道を行って下さい。",
+      "reference": "走左邊的道路。",
+      "prediction": "請走左邊的路。",
+      "seconds": 0.8171274970009108,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "タカシは普段カッコつけてるけど、彼女の前ではめろめろになるんだぜ。",
+      "reference": "高島平時雖然一副很帥氣的樣子，但是在他女友面前卻是一副神魂顛倒的樣子。",
+      "prediction": "高志平時總是裝模作樣，但在她面前卻會變得軟腳蝦。",
+      "seconds": 3.1147580390024814,
+      "prompt_tokens": 71,
+      "generated_tokens_including_eos": 28,
+      "terminated_with_eos": true
+    }
+  ],
+  "probes": [
+    {
+      "source": "もう食べた？",
+      "prediction": "已經吃過了嗎？",
+      "seconds": 1.0772010199943907,
+      "prompt_tokens": 48,
+      "generated_tokens_including_eos": 9,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "今さら逃げろって？",
+      "prediction": "現在才叫我跑？",
+      "seconds": 0.7114539710019017,
+      "prompt_tokens": 49,
+      "generated_tokens_including_eos": 6,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "ナツに借りた本、返した？",
+      "prediction": "向夏借的書還了嗎？",
+      "seconds": 1.230014304004726,
+      "prompt_tokens": 53,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "別に怒ってないけど。",
+      "prediction": "其實沒在生氣啦。",
+      "seconds": 0.9417048910036101,
+      "prompt_tokens": 50,
+      "generated_tokens_including_eos": 9,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "マジで？それはさすがに無理だって。",
+      "prediction": "真的嗎？那還真是不可能啦。",
+      "seconds": 1.5392931620008312,
+      "prompt_tokens": 57,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    },
+    {
+      "source": "ちょっと待って、話が違うじゃん。",
+      "prediction": "等一下，講的可是不一樣啊。",
+      "seconds": 1.4850156169995898,
+      "prompt_tokens": 56,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    }
+  ],
+  "context_probes": [
+    {
+      "id": "common:5",
+      "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 4,
+            "speaker": "player",
+            "source": "Daisyおはよう！"
+          }
+        ],
+        "current_speaker": "Daisy",
+        "next_dialogue": [
+          {
+            "line": 6,
+            "speaker": "player",
+            "source": "え、まじ？　教室行く前に手洗い寄ってくわ"
+          }
+        ]
+      },
+      "prediction": "學長，你的頭髮亂糟糟的耶。你明明是考生啊，請好好打理一下喔～",
+      "seconds": 3.4328708259999985,
+      "prompt_tokens": 169,
+      "generated_tokens_including_eos": 28,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:6",
+      "source": "え、まじ？　教室行く前に手洗い寄ってくわ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 5,
+            "speaker": "Daisy",
+            "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 7,
+            "speaker": "Daisy",
+            "source": "くすくす"
+          }
+        ]
+      },
+      "prediction": "欸，真的嗎？去教室之前還要去洗手啊。",
+      "seconds": 1.9434421120022307,
+      "prompt_tokens": 162,
+      "generated_tokens_including_eos": 16,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:8",
+      "source": "おはよう～。春は眠いねぇ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 7,
+            "speaker": "Daisy",
+            "source": "くすくす"
+          }
+        ],
+        "current_speaker": "Alice",
+        "next_dialogue": [
+          {
+            "line": 9,
+            "speaker": "Catherine",
+            "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+          }
+        ]
+      },
+      "prediction": "早安～。春天好睏耶。",
+      "seconds": 1.366766307000944,
+      "prompt_tokens": 162,
+      "generated_tokens_including_eos": 11,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:9",
+      "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 8,
+            "speaker": "Alice",
+            "source": "おはよう～。春は眠いねぇ"
+          }
+        ],
+        "current_speaker": "Catherine",
+        "next_dialogue": [
+          {
+            "line": 10,
+            "speaker": "player",
+            "source": "おはよう。2人は今日も一緒に来たの？"
+          }
+        ]
+      },
+      "prediction": "我因要照顧貓咪大人們，所以每天早上都會好好起床喔！",
+      "seconds": 2.489888552001503,
+      "prompt_tokens": 173,
+      "generated_tokens_including_eos": 21,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:10",
+      "source": "おはよう。2人は今日も一緒に来たの？",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 9,
+            "speaker": "Catherine",
+            "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 11,
+            "speaker": "Alice",
+            "source": "そうだよ～"
+          }
+        ]
+      },
+      "prediction": "早安。你們兩個今天也一起來了嗎？",
+      "seconds": 2.2534956829986186,
+      "prompt_tokens": 165,
+      "generated_tokens_including_eos": 16,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:15",
+      "source": "なんかさー、転校生来るらいしぜ、転校生！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 14,
+            "speaker": "モブ太",
+            "source": "おはよう！ 今年も同じクラスだなー。"
+          }
+        ],
+        "current_speaker": "モブ衛門",
+        "next_dialogue": [
+          {
+            "line": 16,
+            "speaker": "player",
+            "source": "転校生？ ガラッ"
+          }
+        ]
+      },
+      "prediction": "總之啊，轉學生要來了啦，轉學生！",
+      "seconds": 2.351672724005766,
+      "prompt_tokens": 161,
+      "generated_tokens_including_eos": 18,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:16",
+      "source": "転校生？ ガラッ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 15,
+            "speaker": "モブ衛門",
+            "source": "なんかさー、転校生来るらいしぜ、転校生！"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 17,
+            "speaker": "先生",
+            "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！"
+          }
+        ]
+      },
+      "prediction": "轉學生？砰！",
+      "seconds": 1.0100238230006653,
+      "prompt_tokens": 179,
+      "generated_tokens_including_eos": 8,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:17",
+      "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 16,
+            "speaker": "player",
+            "source": "転校生？ ガラッ"
+          }
+        ],
+        "current_speaker": "先生",
+        "next_dialogue": [
+          {
+            "line": 18,
+            "speaker": "モブ太",
+            "source": "んなわけねーじゃん　せんせー"
+          }
+        ]
+      },
+      "prediction": "哈囉，安靜點啦。你看那邊喔。我知道今年還是我當班主任很開心啦，但你給我安靜點！",
+      "seconds": 4.036014393001096,
+      "prompt_tokens": 169,
+      "generated_tokens_including_eos": 36,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:21",
+      "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 20,
+            "speaker": "先生",
+            "source": "えー、みんなお待ちかねの転校生を紹介するぞ。さあBettyさん、自己紹介して。"
+          }
+        ],
+        "current_speaker": "Betty",
+        "next_dialogue": [
+          {
+            "line": 22,
+            "speaker": "モブ衛門",
+            "source": "（ちょ、かわいくね？）"
+          }
+        ]
+      },
+      "prediction": "啊，那個…我叫貝蒂。唔唔唔，不好意思，我好緊張。",
+      "seconds": 3.19205542900454,
+      "prompt_tokens": 193,
+      "generated_tokens_including_eos": 26,
+      "terminated_with_eos": true
+    },
+    {
+      "id": "common:22",
+      "source": "（ちょ、かわいくね？）",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 21,
+            "speaker": "Betty",
+            "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。"
+          }
+        ],
+        "current_speaker": "モブ衛門",
+        "next_dialogue": [
+          {
+            "line": 23,
+            "speaker": "モブ太",
+            "source": "（てかこの学校じゃJKファッション貴重！）"
+          }
+        ]
+      },
+      "prediction": "欸，好可愛喔？",
+      "seconds": 1.1831692140040104,
+      "prompt_tokens": 177,
+      "generated_tokens_including_eos": 9,
+      "terminated_with_eos": true
+    }
+  ],
+  "speed": {
+    "primary_requests": 30,
+    "generation_seconds_including_prefill": 36.48794765302591,
+    "generated_tokens_including_eos": 319,
+    "tokens_per_second_including_prefill": 8.74261284941154,
+    "mean_request_seconds": 1.2162649217675303,
+    "context_generation_seconds": 23.259399063019373,
+    "warmup_excluded": true
+  },
+  "all_generation_terminated": true,
+  "total_eval_seconds": 64.20054750399868
+}

@@ -1,0 +1,14 @@
+{
+  "hashes_verified": true,
+  "original_holdout_files_unchanged": true,
+  "baseline_predictions_identical_to_run001": true,
+  "comparison_rows": 30,
+  "context_rows": 10,
+  "adapter_sha256": "643eb3d826d2451587ca7dd38924635cf88b8e959ccf88748c9f8506bd2ee999",
+  "adapter_bytes": 6832568,
+  "raw_generation_requests": 153,
+  "semantic_repair_requests": 71,
+  "logged_teacher_request_seconds": 306.59500000067055,
+  "new_vs_base_same": 26,
+  "new_vs_run002_same": 27
+}

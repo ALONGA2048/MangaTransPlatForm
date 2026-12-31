@@ -1,0 +1,439 @@
+{
+  "model": "1.8B-Q8_0",
+  "context": 2048,
+  "translator_sha256": "7714929c977d0066ede359bc34677c70b203f189fa0adb15d3239444c9bd8c4e",
+  "cases": [
+    {
+      "case": "食物口語",
+      "source": [
+        "もう食べた？",
+        "ううん、まだ。",
+        "じゃ、半分こしよう。"
+      ],
+      "median_seconds": 0.6613,
+      "runs": [
+        {
+          "translation": [
+            "已吃過了嗎？",
+            "沒有，還沒。",
+            "那，來分一半吧。"
+          ],
+          "seconds": 0.8303,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 2,
+                "prompt_n": 120,
+                "prompt_ms": 69.14,
+                "prompt_per_token_ms": 0.5761666666666667,
+                "prompt_per_second": 1735.6089094590684,
+                "predicted_n": 35,
+                "predicted_ms": 712.68,
+                "predicted_per_token_ms": 20.961176470588235,
+                "predicted_per_second": 47.70724588875793
+              },
+              "usage": {
+                "completion_tokens": 35,
+                "prompt_tokens": 122,
+                "total_tokens": 157,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "1f999eb0d9ab6dc87ad239d497b9e54569d1e29bf591d8cb33a6c8ad803611ad"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "已吃啦？",
+            "沒有，還沒。",
+            "那，來分一半吧。"
+          ],
+          "seconds": 0.643,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 121,
+                "prompt_n": 1,
+                "prompt_ms": 19.186,
+                "prompt_per_token_ms": 19.186,
+                "prompt_per_second": 52.12133847597206,
+                "predicted_n": 32,
+                "predicted_ms": 593.675,
+                "predicted_per_token_ms": 19.1508064516129,
+                "predicted_per_second": 52.21712216279952
+              },
+              "usage": {
+                "completion_tokens": 32,
+                "prompt_tokens": 122,
+                "total_tokens": 154,
+                "prompt_tokens_details": {
+                  "cached_tokens": 121
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "1f999eb0d9ab6dc87ad239d497b9e54569d1e29bf591d8cb33a6c8ad803611ad"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "已吃啦？",
+            "沒有，還沒。",
+            "那，來分一半吧。"
+          ],
+          "seconds": 0.6613,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 121,
+                "prompt_n": 1,
+                "prompt_ms": 20.418,
+                "prompt_per_token_ms": 20.418,
+                "prompt_per_second": 48.97639337839162,
+                "predicted_n": 32,
+                "predicted_ms": 598.673,
+                "predicted_per_token_ms": 19.312032258064516,
+                "predicted_per_second": 51.78118939721685
+              },
+              "usage": {
+                "completion_tokens": 32,
+                "prompt_tokens": 122,
+                "total_tokens": 154,
+                "prompt_tokens_details": {
+                  "cached_tokens": 121
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "1f999eb0d9ab6dc87ad239d497b9e54569d1e29bf591d8cb33a6c8ad803611ad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "反問與省略",
+      "source": [
+        "今さら逃げろって？",
+        "仲間を置いて行けるかよ！"
+      ],
+      "median_seconds": 0.6057,
+      "runs": [
+        {
+          "translation": [
+            "現在才要你跑啊？",
+            "能丟下同伴就跑得了嗎！"
+          ],
+          "seconds": 0.6679,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 2,
+                "prompt_n": 145,
+                "prompt_ms": 82.598,
+                "prompt_per_token_ms": 0.5696413793103449,
+                "prompt_per_second": 1755.4904477105983,
+                "predicted_n": 29,
+                "predicted_ms": 533.775,
+                "predicted_per_token_ms": 19.063392857142855,
+                "predicted_per_second": 52.45655941173716
+              },
+              "usage": {
+                "completion_tokens": 29,
+                "prompt_tokens": 147,
+                "total_tokens": 176,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "c768610caa65bf35ee59628b5a742208a22e99b376cdaecdd0e517836a792e8d"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "現在才要你跑啊？",
+            "能丟下同伴就跑得了嗎！"
+          ],
+          "seconds": 0.5678,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 146,
+                "prompt_n": 1,
+                "prompt_ms": 17.397,
+                "prompt_per_token_ms": 17.397,
+                "prompt_per_second": 57.48117491521527,
+                "predicted_n": 29,
+                "predicted_ms": 516.299,
+                "predicted_per_token_ms": 18.439249999999998,
+                "predicted_per_second": 54.23214067817292
+              },
+              "usage": {
+                "completion_tokens": 29,
+                "prompt_tokens": 147,
+                "total_tokens": 176,
+                "prompt_tokens_details": {
+                  "cached_tokens": 146
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "c768610caa65bf35ee59628b5a742208a22e99b376cdaecdd0e517836a792e8d"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "現在才要你跑啊？",
+            "能丟下同伴就跑得了嗎！"
+          ],
+          "seconds": 0.6057,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 146,
+                "prompt_n": 1,
+                "prompt_ms": 32.981,
+                "prompt_per_token_ms": 32.981,
+                "prompt_per_second": 30.320487553439857,
+                "predicted_n": 29,
+                "predicted_ms": 529.05,
+                "predicted_per_token_ms": 18.894642857142856,
+                "predicted_per_second": 52.925054342689734
+              },
+              "usage": {
+                "completion_tokens": 29,
+                "prompt_tokens": 147,
+                "total_tokens": 176,
+                "prompt_tokens_details": {
+                  "cached_tokens": 146
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "c768610caa65bf35ee59628b5a742208a22e99b376cdaecdd0e517836a792e8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "授受方向",
+      "source": [
+        "ナツに借りた本、返した？",
+        "あれなら昨日ナツに返したよ。"
+      ],
+      "median_seconds": 0.7245,
+      "runs": [
+        {
+          "translation": [
+            "借給夏的那本書，還了嗎？",
+            "那本就是昨天還給夏的啦。"
+          ],
+          "seconds": 0.7614,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 88,
+                "prompt_n": 29,
+                "prompt_ms": 40.054,
+                "prompt_per_token_ms": 1.3811724137931036,
+                "prompt_per_second": 724.022569531133,
+                "predicted_n": 33,
+                "predicted_ms": 650.461,
+                "predicted_per_token_ms": 20.32690625,
+                "predicted_per_second": 49.19587800037204
+              },
+              "usage": {
+                "completion_tokens": 33,
+                "prompt_tokens": 117,
+                "total_tokens": 150,
+                "prompt_tokens_details": {
+                  "cached_tokens": 88
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "58251edf21ed0ebbd820e975fbd3c939fb4cd1687bbe0046bc283d5ec32e4572"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "借給夏的那本書，還給他了嗎？",
+            "那本就是昨天還給夏的啊。"
+          ],
+          "seconds": 0.6938,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 116,
+                "prompt_n": 1,
+                "prompt_ms": 25.599,
+                "prompt_per_token_ms": 25.599,
+                "prompt_per_second": 39.064025938513225,
+                "predicted_n": 35,
+                "predicted_ms": 632.222,
+                "predicted_per_token_ms": 18.59476470588235,
+                "predicted_per_second": 53.778577778058974
+              },
+              "usage": {
+                "completion_tokens": 35,
+                "prompt_tokens": 117,
+                "total_tokens": 152,
+                "prompt_tokens_details": {
+                  "cached_tokens": 116
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "58251edf21ed0ebbd820e975fbd3c939fb4cd1687bbe0046bc283d5ec32e4572"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "借給夏的那本書，還給他了嗎？",
+            "那本就是昨天還給夏的啊。"
+          ],
+          "seconds": 0.7245,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 116,
+                "prompt_n": 1,
+                "prompt_ms": 21.26,
+                "prompt_per_token_ms": 21.26,
+                "prompt_per_second": 47.03668861712135,
+                "predicted_n": 35,
+                "predicted_ms": 668.657,
+                "predicted_per_token_ms": 19.666382352941177,
+                "predicted_per_second": 50.848192720632554
+              },
+              "usage": {
+                "completion_tokens": 35,
+                "prompt_tokens": 117,
+                "total_tokens": 152,
+                "prompt_tokens_details": {
+                  "cached_tokens": 116
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "58251edf21ed0ebbd820e975fbd3c939fb4cd1687bbe0046bc283d5ec32e4572"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "新短句",
+      "source": [
+        "マジで？それはさすがに無理だって。",
+        "別に怒ってないけど。",
+        "ちょっと待って、話が違うじゃん。"
+      ],
+      "median_seconds": 0.9102,
+      "runs": [
+        {
+          "translation": [
+            "真的嗎？那實在是太難了啦。",
+            "我其實沒有生氣啊。",
+            "等一下，事情不是這樣的吧。"
+          ],
+          "seconds": 0.9814,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 88,
+                "prompt_n": 49,
+                "prompt_ms": 44.602,
+                "prompt_per_token_ms": 0.9102448979591836,
+                "prompt_per_second": 1098.6054437020762,
+                "predicted_n": 47,
+                "predicted_ms": 902.125,
+                "predicted_per_token_ms": 19.61141304347826,
+                "predicted_per_second": 50.990716364140226
+              },
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 137,
+                "total_tokens": 184,
+                "prompt_tokens_details": {
+                  "cached_tokens": 88
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "d7bbd7d26e022184f3960e6e170570213088e97871307f3877a483d3b2bad6e2"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "真的嗎？那實在是太難了啦。",
+            "我其實沒有生氣啊。",
+            "等一下，事情不是這樣的吧。"
+          ],
+          "seconds": 0.9102,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 136,
+                "prompt_n": 1,
+                "prompt_ms": 17.823,
+                "prompt_per_token_ms": 17.823,
+                "prompt_per_second": 56.10727711384166,
+                "predicted_n": 47,
+                "predicted_ms": 856.263,
+                "predicted_per_token_ms": 18.61441304347826,
+                "predicted_per_second": 53.721812106794296
+              },
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 137,
+                "total_tokens": 184,
+                "prompt_tokens_details": {
+                  "cached_tokens": 136
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "d7bbd7d26e022184f3960e6e170570213088e97871307f3877a483d3b2bad6e2"
+            }
+          ]
+        },
+        {
+          "translation": [
+            "真的嗎？那實在是太難了啦。",
+            "我其實沒有生氣啊。",
+            "等一下，事情不是這樣的吧。"
+          ],
+          "seconds": 0.8721,
+          "requests": [
+            {
+              "timings": {
+                "cache_n": 136,
+                "prompt_n": 1,
+                "prompt_ms": 17.998,
+                "prompt_per_token_ms": 17.998,
+                "prompt_per_second": 55.561729081009,
+                "predicted_n": 47,
+                "predicted_ms": 822.459,
+                "predicted_per_token_ms": 17.879543478260867,
+                "predicted_per_second": 55.92983966374008
+              },
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 137,
+                "total_tokens": 184,
+                "prompt_tokens_details": {
+                  "cached_tokens": 136
+                }
+              },
+              "finish_reason": "stop",
+              "prompt_sha256": "d7bbd7d26e022184f3960e6e170570213088e97871307f3877a483d3b2bad6e2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

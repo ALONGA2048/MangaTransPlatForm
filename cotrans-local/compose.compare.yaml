@@ -1,0 +1,4 @@
+services:
+  hymt:
+    mem_limit: 7g
+    command: ["-m", "/models/${COMPARE_MODEL:-Hy-MT3-7B-Q4_K_M.gguf}", "--alias", "hymt", "--host", "0.0.0.0", "--port", "8080", "-c", "2048", "-np", "1", "-t", "4", "-ngl", "99", "--flash-attn", "off", "--no-warmup", "-lv", "4"]

@@ -1,0 +1,9 @@
+hymt-1  | 0.03.813.320 I common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+hymt-1  | 0.03.813.344 I common_memory_breakdown_print: |   - CUDA0 (GTX 1070)   |  8191 = 7217 + (5331 =  4899 +     256 +     176) +       -4357 |
+hymt-1  | 0.03.813.344 I common_memory_breakdown_print: |   - Host               |                  571 =   531 +       0 +      40                |
+hymt-1  | 0.35.708.414 I load_tensors: offloading output layer to GPU
+hymt-1  | 0.35.708.441 I load_tensors: offloading 31 repeating layers to GPU
+hymt-1  | 0.35.708.441 I load_tensors: offloaded 33/33 layers to GPU
+hymt-1  | 0.35.708.449 I load_tensors:        CUDA0 model buffer size =  4899.99 MiB
+hymt-1  | 0.37.221.585 I llama_kv_cache:      CUDA0 KV buffer size =   256.00 MiB
+hymt-1  | 0.37.277.324 I sched_reserve:      CUDA0 compute buffer size =   168.04 MiB

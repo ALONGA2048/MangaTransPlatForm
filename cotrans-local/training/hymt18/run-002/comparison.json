@@ -1,0 +1,303 @@
+{
+  "conditions": [
+    "base NF4, adapter disabled",
+    "run-001, unreviewed general text, lr=1e-4",
+    "run-002, AI-reviewed dialogue subset, lr=2e-5"
+  ],
+  "metrics": [
+    {
+      "validation_token_weighted_loss": 3.654502084269326,
+      "test_chrf": 24.10680079633859,
+      "test_samples": 24,
+      "validation_samples": 32,
+      "seconds": 49.41509401300027
+    },
+    {
+      "validation_token_weighted_loss": 2.1158748547706376,
+      "test_chrf": 21.142573806726368,
+      "test_samples": 24,
+      "validation_samples": 32,
+      "seconds": 53.96263359600016
+    },
+    {
+      "validation_token_weighted_loss": 2.9822261294669654,
+      "test_chrf": 23.14207231147749,
+      "test_samples": 24,
+      "validation_samples": 32,
+      "seconds": 51.52883460599878
+    }
+  ],
+  "items": [
+    {
+      "group": "test",
+      "index": 1,
+      "source": "私は毎晩風呂に入る。",
+      "base": "我每晚都會洗個澡。",
+      "run001": "我每晚都洗澡。",
+      "run002": "我每晚都會洗澡。",
+      "reference": "我每晚洗澡。"
+    },
+    {
+      "group": "test",
+      "index": 2,
+      "source": "トムはどこ？",
+      "base": "湯姆在哪裡？",
+      "run001": "托姆在哪裡？",
+      "run002": "湯姆在哪裡？",
+      "reference": "湯姆在哪兒？"
+    },
+    {
+      "group": "test",
+      "index": 3,
+      "source": "今日は疲れたので早く寝た。",
+      "base": "今天累了，所以早點睡了。",
+      "run001": "今天很累，所以早早睡了。",
+      "run002": "今天累了，所以早點睡了。",
+      "reference": "我今天累，所以我睡得早。"
+    },
+    {
+      "group": "test",
+      "index": 4,
+      "source": "若い人からも教わりたい、年齢は関係ない、注意されたいし、もっともっと教わりたい。",
+      "base": "也想向年輕的人學習，年齡無關，希望被提醒，還是想繼續學更多。",
+      "run001": "我想向年輕人學習，年齡無關緊要，希望得到提醒，還想繼續學習更多。",
+      "run002": "我也想向年輕的人學習，年齡無關緊要，希望被提醒，還是想繼續學更多。",
+      "reference": "希望年輕人也來教我，與年齡無關，希望提醒我，教我更多更多的東西。"
+    },
+    {
+      "group": "test",
+      "index": 5,
+      "source": "電車は後五分で発車します。",
+      "base": "電車後五分就開車。",
+      "run001": "電車後五分開車。",
+      "run002": "電車後五分就開車。",
+      "reference": "電車五分鐘後要發車。"
+    },
+    {
+      "group": "test",
+      "index": 6,
+      "source": "休校は雪のためである。",
+      "base": "停課是因為下雪。",
+      "run001": "因為下雪，停課了。",
+      "run002": "停課是因為下雪。",
+      "reference": "停課是因為下雪。"
+    },
+    {
+      "group": "test",
+      "index": 7,
+      "source": "あなたにひとつ忠告してもいいですか。",
+      "base": "可以給你一個忠告嗎？",
+      "run001": "我可以給你一個建議嗎？",
+      "run002": "可以給你一個忠告嗎？",
+      "reference": "我可以給你一點意見嗎？"
+    },
+    {
+      "group": "test",
+      "index": 8,
+      "source": "茶色の動物は？",
+      "base": "茶色的動物是什麼？",
+      "run001": "茶色的動物是什麼？",
+      "run002": "茶色的動物是什麼？",
+      "reference": "什麼動物是棕色的？"
+    },
+    {
+      "group": "test",
+      "index": 9,
+      "source": "世界は奇人の巣だ。",
+      "base": "世界是怪人的巢。",
+      "run001": "這個世界是怪人的巢穴。",
+      "run002": "世界是怪人的巢。",
+      "reference": "世界就是一個瘋子的囚籠。"
+    },
+    {
+      "group": "test",
+      "index": 10,
+      "source": "わざわざ家に来なくてもいいですよ。",
+      "base": "不用特意來我家也沒關係喔。",
+      "run001": "不用特意來我家。",
+      "run002": "不用特意跑回家也沒關係啦。",
+      "reference": "不用特地來我家了。"
+    },
+    {
+      "group": "test",
+      "index": 11,
+      "source": "「あなたは仕事が気に入っていると思います」「いやそれどころか、嫌いです」",
+      "base": "「你覺得工作很讚」  \n「不，恰恰相反，我討厭它」",
+      "run001": "你覺得工作很合心意。「不，恰恰相反，我討厭它。」",
+      "run002": "「你覺得工作很讚吧」「不，恰恰相反，我討厭它」",
+      "reference": "「我相信你很喜歡你的工作。」「不是的，我其實很討厭這份工作的。」"
+    },
+    {
+      "group": "test",
+      "index": 12,
+      "source": "きりがない。",
+      "base": "沒有盡頭。",
+      "run001": "沒完沒了。",
+      "run002": "沒有盡頭。",
+      "reference": "這個永遠完不了了。"
+    },
+    {
+      "group": "test",
+      "index": 13,
+      "source": "青いフェラーリを想像できますか？",
+      "base": "你能想像藍色的法拉利嗎？",
+      "run001": "你能想像到一輛藍色的法拉利嗎？",
+      "run002": "你能想像藍色的法拉利嗎？",
+      "reference": "你能想像一輛藍色的法拉利嗎？"
+    },
+    {
+      "group": "test",
+      "index": 14,
+      "source": "トニー君は私よりも上手に英語を話す。",
+      "base": "托尼比我說英文更溜。",
+      "run001": "托尼比我說英文更流暢。",
+      "run002": "托尼比我說英文更溜。",
+      "reference": "Tony英文說的比我好。"
+    },
+    {
+      "group": "test",
+      "index": 15,
+      "source": "そんなのどうでもいい。",
+      "base": "那種事根本不重要。",
+      "run001": "那種事無所謂。",
+      "run002": "那種事根本不重要。",
+      "reference": "那種事根本無關緊要。"
+    },
+    {
+      "group": "test",
+      "index": 16,
+      "source": "そんなのどうでもいい。",
+      "base": "那種事根本不重要。",
+      "run001": "那種事無所謂。",
+      "run002": "那種事根本不重要。",
+      "reference": "那種事根本無所謂。"
+    },
+    {
+      "group": "test",
+      "index": 17,
+      "source": "そんなのどうでもいい。",
+      "base": "那種事根本不重要。",
+      "run001": "那種事無所謂。",
+      "run002": "那種事根本不重要。",
+      "reference": "那種事根本不重要。"
+    },
+    {
+      "group": "test",
+      "index": 18,
+      "source": "私って太ってると思う？",
+      "base": "覺得你胖了吧？",
+      "run001": "你覺得我胖了嗎？",
+      "run002": "覺得你胖了吧？",
+      "reference": "你覺著我胖了嗎？"
+    },
+    {
+      "group": "test",
+      "index": 19,
+      "source": "夜中にメッセージしないで。",
+      "base": "半夜別傳訊息。",
+      "run001": "別在半夜發訊息。",
+      "run002": "半夜別傳訊息。",
+      "reference": "不要半夜給我發訊息。"
+    },
+    {
+      "group": "test",
+      "index": 20,
+      "source": "馬鹿だな、おまえ！",
+      "base": "你真笨蛋！",
+      "run001": "你真笨！",
+      "run002": "你真笨蛋！",
+      "reference": "你瘋了嗎？"
+    },
+    {
+      "group": "test",
+      "index": 21,
+      "source": "友だちは何人いるの？",
+      "base": "朋友有幾個啊？",
+      "run001": "朋友有幾個？",
+      "run002": "朋友有幾個啊？",
+      "reference": "你有多少朋友？"
+    },
+    {
+      "group": "test",
+      "index": 22,
+      "source": "いるだけ持っていらっしゃい。",
+      "base": "只要帶著就好啦。",
+      "run001": "帶著就好啦。",
+      "run002": "只要帶著就好啦。",
+      "reference": "請拿您需要的份量即可。"
+    },
+    {
+      "group": "test",
+      "index": 23,
+      "source": "左の道を行って下さい。",
+      "base": "請走左邊的路。",
+      "run001": "走左邊的路吧。",
+      "run002": "請走左邊的路。",
+      "reference": "走左邊的道路。"
+    },
+    {
+      "group": "test",
+      "index": 24,
+      "source": "タカシは普段カッコつけてるけど、彼女の前ではめろめろになるんだぜ。",
+      "base": "田川平時常都裝模樣，但在她面前卻會變得軟弱無力啊。",
+      "run001": "塔卡西平時縱貫著，但在她面前卻變得軟弱無力。",
+      "run002": "高志平時總是裝模樣，但在她面前卻會變得軟弱無力啊。",
+      "reference": "高島平時雖然一副很帥氣的樣子，但是在他女友面前卻是一副神魂顛倒的樣子。"
+    },
+    {
+      "group": "probes",
+      "index": 1,
+      "source": "もう食べた？",
+      "base": "已吃嗎？",
+      "run001": "你吃完了嗎？",
+      "run002": "已吃嗎？"
+    },
+    {
+      "group": "probes",
+      "index": 2,
+      "source": "今さら逃げろって？",
+      "base": "現在才叫你跑？",
+      "run001": "快跑啊？",
+      "run002": "現在才叫你跑？"
+    },
+    {
+      "group": "probes",
+      "index": 3,
+      "source": "ナツに借りた本、返した？",
+      "base": "借來的書還了嗎？",
+      "run001": "借來的書還給你啦？",
+      "run002": "借來的書還給你啦？"
+    },
+    {
+      "group": "probes",
+      "index": 4,
+      "source": "別に怒ってないけど。",
+      "base": "我其實沒生氣啦。",
+      "run001": "我沒生氣。",
+      "run002": "我其實沒生氣啦。"
+    },
+    {
+      "group": "probes",
+      "index": 5,
+      "source": "マジで？それはさすがに無理だって。",
+      "base": "真的嗎？那實在是太勉強了啦。",
+      "run001": "真的嗎？那實在是太勉強了。",
+      "run002": "真的嗎？那實在是太勉強了啦。"
+    },
+    {
+      "group": "probes",
+      "index": 6,
+      "source": "ちょっと待って、話が違うじゃん。",
+      "base": "等一下，事情不一樣吧。",
+      "run001": "等一下，事情不一樣啊。",
+      "run002": "等一下，事情不一樣吧。"
+    }
+  ],
+  "limitations": [
+    "same previously inspected regression set, not a blind new test",
+    "data and learning rate both changed; no individual causal attribution",
+    "AI review, not independent human verification",
+    "24 test rows contain only 22 distinct Japanese sources",
+    "chrF is string overlap, not semantic accuracy"
+  ]
+}

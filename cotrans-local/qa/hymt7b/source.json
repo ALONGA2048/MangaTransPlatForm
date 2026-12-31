@@ -1,0 +1,14 @@
+{
+  "repository": "tencent/Hy-MT3-7B-GGUF",
+  "revision": "4447cb3fa166b0a9b7219fe942a7fa979ac46423",
+  "file": {
+    "rfilename": "Hy-MT3-7B-Q4_K_M.gguf",
+    "blobId": "0a22cc8c2bd88a40da3588f9a263273db8fbb46a",
+    "size": 5145531232,
+    "lfs": {
+      "sha256": "e08a5098918c6615e1a84fbe714637237bfdc832e17761bdde4bb65878eb17c9",
+      "size": 5145531232,
+      "pointerSize": 135
+    }
+  }
+}

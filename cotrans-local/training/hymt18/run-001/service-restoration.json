@@ -1,0 +1,12 @@
+{
+  "hymt_health": "healthy",
+  "web_http_status": 200,
+  "translation_http_status": 200,
+  "model": "hymt18",
+  "source": "もう食べた？",
+  "translation": "已吃過了嗎？",
+  "gpu_layers_offloaded": "33/33",
+  "cuda_model_buffer_mib": 1815.26,
+  "training_container": "stopped",
+  "adapter_deployed": false
+}

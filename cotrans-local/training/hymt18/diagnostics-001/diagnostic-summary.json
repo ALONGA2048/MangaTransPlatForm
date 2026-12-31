@@ -1,0 +1,136 @@
+{
+  "nf4": {
+    "functional": {
+      "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+      "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+      "disabled_repeat_max_abs": 0.0,
+      "enabled_vs_disabled_max_abs_logit": 15.050682067871094,
+      "enabled_vs_disabled_mean_abs_logit": 0.1973400115966797,
+      "zero_B_vs_disabled_max_abs": 0.0,
+      "restored_B_vs_enabled_max_abs": 0.0,
+      "mean_KL_disabled_to_enabled": 0.2621692419052124,
+      "teacher_forced_token_argmax_changed": 1,
+      "scored_target_tokens": 21
+    },
+    "fixed_loss": {
+      "train": {
+        "rows": 256,
+        "tokens": 4302,
+        "base_loss": 2.0942846376748485,
+        "adapter_loss": 1.7820675170792917
+      },
+      "train/contextual": {
+        "rows": 127,
+        "tokens": 2454,
+        "base_loss": 1.9688055930141521,
+        "adapter_loss": 1.7098627729248788
+      },
+      "train/reviewed-v2-replay": {
+        "rows": 85,
+        "tokens": 938,
+        "base_loss": 2.6501264695419686,
+        "adapter_loss": 2.125309544077306
+      },
+      "train/standalone-explicit-name": {
+        "rows": 44,
+        "tokens": 910,
+        "base_loss": 1.859719733615498,
+        "adapter_loss": 1.6229789685417007
+      },
+      "validation": {
+        "rows": 32,
+        "tokens": 338,
+        "base_loss": 3.654502084269326,
+        "adapter_loss": 3.084973646691565
+      },
+      "validation/old-validation": {
+        "rows": 32,
+        "tokens": 338,
+        "base_loss": 3.654502084269326,
+        "adapter_loss": 3.084973646691565
+      }
+    },
+    "gradient": {
+      "loss": 1.2369335889816284,
+      "optimizer_steps_performed": 0,
+      "adapter_parameter_tensors": 128,
+      "nonzero_gradient_tensors": 128,
+      "finite_gradient_tensors": 128,
+      "base_gradient_tensors": 0
+    }
+  },
+  "full_precision": {
+    "items": [
+      {
+        "source": "もう食べた？",
+        "prediction": "已吃過了嗎？",
+        "seconds": 5.281018693000078
+      },
+      {
+        "source": "今さら逃げろって？",
+        "prediction": "現在才叫我跑？",
+        "seconds": 3.802297553000244
+      },
+      {
+        "source": "ナツに借りた本、返した？",
+        "prediction": "向夏借的書，還了嗎？",
+        "seconds": 7.217680680001649
+      },
+      {
+        "source": "別に怒ってないけど。",
+        "prediction": "其實沒在生氣啦。",
+        "seconds": 5.275397909001185
+      },
+      {
+        "source": "マジで？それはさすがに無理だって。",
+        "prediction": "真的嗎？那實在是太勉強了啦。",
+        "seconds": 9.376887766000436
+      },
+      {
+        "source": "ちょっと待って、話が違うじゃん。",
+        "prediction": "等一下，講的可是不一樣啊。",
+        "seconds": 7.047430321999855
+      }
+    ],
+    "device_map": {
+      "model.embed_tokens": "0",
+      "lm_head": "0",
+      "model.layers.0": "0",
+      "model.layers.1": "0",
+      "model.layers.2": "0",
+      "model.layers.3": "0",
+      "model.layers.4": "0",
+      "model.layers.5": "0",
+      "model.layers.6": "0",
+      "model.layers.7": "0",
+      "model.layers.8": "0",
+      "model.layers.9": "0",
+      "model.layers.10": "0",
+      "model.layers.11": "0",
+      "model.layers.12": "0",
+      "model.layers.13": "0",
+      "model.layers.14": "0",
+      "model.layers.15": "0",
+      "model.layers.16": "0",
+      "model.layers.17": "0",
+      "model.layers.18": "0",
+      "model.layers.19": "0",
+      "model.layers.20": "0",
+      "model.layers.21": "cpu",
+      "model.layers.22": "cpu",
+      "model.layers.23": "cpu",
+      "model.layers.24": "cpu",
+      "model.layers.25": "cpu",
+      "model.layers.26": "cpu",
+      "model.layers.27": "cpu",
+      "model.layers.28": "cpu",
+      "model.layers.29": "cpu",
+      "model.layers.30": "cpu",
+      "model.layers.31": "cpu",
+      "model.norm": "cpu",
+      "model.rotary_emb": "cpu"
+    }
+  },
+  "checkpoint_unmodified": true,
+  "optimizer_steps_performed": 0
+}

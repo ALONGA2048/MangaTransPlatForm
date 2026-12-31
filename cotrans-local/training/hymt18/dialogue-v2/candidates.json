@@ -1,0 +1,2604 @@
+[
+  {
+    "archive_line": 2613,
+    "ja": "これは誰の辞書ですか。",
+    "original_zh": "這本字典是誰的？",
+    "normalized_zh": "這本字典是誰的？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 2536,
+    "ja": "そのグループの人々も私たちといっしょに来た。",
+    "original_zh": "那帮人也和我们一起来了。",
+    "normalized_zh": "那幫人也和我們一起來了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2022,
+    "ja": "去年の夏私は農場でアルバイトをした。",
+    "original_zh": "去年夏天，我在一个农场打零工。",
+    "normalized_zh": "去年夏天，我在一個農場打零工。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3713,
+    "ja": "彼は事が期待通りにいかなかったので、がっかりした。",
+    "original_zh": "事情没能如他所愿让他感到失望。",
+    "normalized_zh": "事情沒能如他所願讓他感到失望。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 145,
+    "ja": "話し方がちょっと速すぎて私には分かりません。もう少しゆっくり話していただけませんか。",
+    "original_zh": "你說得太快了，我聽不懂。你可以說慢一點嗎？",
+    "normalized_zh": "你說得太快了，我聽不懂。你可以說慢一點嗎？",
+    "markers": [
+      "ちょっと",
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4555,
+    "ja": "他におすすめのホテルはありますか？",
+    "original_zh": "有其它推荐的宾馆吗？",
+    "normalized_zh": "有其它推薦的賓館嗎？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4151,
+    "ja": "誰と話してるの？",
+    "original_zh": "你在跟谁说话呢？",
+    "normalized_zh": "你在跟誰說話呢？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5623,
+    "ja": "どの駅で降りるの？",
+    "original_zh": "你在哪一站下车？",
+    "normalized_zh": "你在哪一站下車？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1637,
+    "ja": "私はそれが本当であるかどうか分らない。",
+    "original_zh": "我不知道這是不是真的。",
+    "normalized_zh": "我不知道這是不是真的。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5692,
+    "ja": "あなたはこの件を重く受け止めすぎています。",
+    "original_zh": "你對這件事太過重視了。",
+    "normalized_zh": "你對這件事太過重視了。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 4572,
+    "ja": "お茶をいただけますか？",
+    "original_zh": "可以给我一些茶水吗？",
+    "normalized_zh": "可以給我一些茶水嗎？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4516,
+    "ja": "なんでそんなに頭いいの？",
+    "original_zh": "为什么你的脑袋那么聪明呢？",
+    "normalized_zh": "為什麼你的腦袋那麼聰明呢？",
+    "markers": [
+      "なんで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3527,
+    "ja": "全員に十分な食事はありますか？",
+    "original_zh": "有足夠的食物給大家嗎？",
+    "normalized_zh": "有足夠的食物給大家嗎？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1079,
+    "ja": "日本とイギリスではどちらが大きいのですか。",
+    "original_zh": "日本和英格兰哪个大？",
+    "normalized_zh": "日本和英格蘭哪個大？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 2171,
+    "ja": "わたしはそこへ行きたかった。",
+    "original_zh": "我想去那裡。",
+    "normalized_zh": "我想去那裡。",
+    "markers": [
+      "わたし"
+    ]
+  },
+  {
+    "archive_line": 2913,
+    "ja": "あなたに見捨てられるのではないかと脅えていました。",
+    "original_zh": "我很怕你會離開我。",
+    "normalized_zh": "我很怕你會離開我。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 1616,
+    "ja": "私はパーティーで楽しい時間を過ごした。",
+    "original_zh": "我在派对上度过了一段快乐的时光。",
+    "normalized_zh": "我在派對上度過了一段快樂的時光。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2116,
+    "ja": "何しているのですか。",
+    "original_zh": "你做什麼？",
+    "normalized_zh": "你做什麼？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 5071,
+    "ja": "その歌を聞いて私は子供時代を思い出した。",
+    "original_zh": "我一聽到那首歌，就想起來我小的時候。",
+    "normalized_zh": "我一聽到那首歌，就想起來我小的時候。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4655,
+    "ja": "あなたたちはどうかしたんじゃないの。",
+    "original_zh": "你们疯了吧",
+    "normalized_zh": "你們瘋了吧",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 1987,
+    "ja": "君がそのとき彼に会わなかったなんて信じられません。",
+    "original_zh": "我不能相信你那時沒有見過他。",
+    "normalized_zh": "我不能相信你那時沒有見過他。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 1496,
+    "ja": "私は日曜日ごとに自分の部屋をきれいに片付けます。",
+    "original_zh": "每個星期天，我都會把自己的房間收拾得整整齊齊。",
+    "normalized_zh": "每個星期天，我都會把自己的房間收拾得整整齊齊。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5447,
+    "ja": "何を食べた？",
+    "original_zh": "我吃了什麼？",
+    "normalized_zh": "我吃了什麼？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1586,
+    "ja": "私は英語が好きだが、上手く話せない。",
+    "original_zh": "我喜欢英语，但是我说不好。",
+    "normalized_zh": "我喜歡英語，但是我說不好。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2961,
+    "ja": "私はとても幸福に感じた。",
+    "original_zh": "我觉得很幸福。",
+    "normalized_zh": "我覺得很幸福。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 773,
+    "ja": "彼は私に手紙を書いた。",
+    "original_zh": "他给我写了封信。",
+    "normalized_zh": "他給我寫了封信。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1997,
+    "ja": "具合悪いの？",
+    "original_zh": "你感觉不舒服吗？",
+    "normalized_zh": "你感覺不舒服嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2174,
+    "ja": "私は修学旅行にいくよりもむしろ家にいたいです。",
+    "original_zh": "与其去毕业旅行，我更想呆在家里。",
+    "normalized_zh": "與其去畢業旅行，我更想呆在家裡。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 244,
+    "ja": "僕は会った瞬間彼女が好きになった。",
+    "original_zh": "我對她一見鐘情。",
+    "normalized_zh": "我對她一見鐘情。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 2597,
+    "ja": "これ本当さ！",
+    "original_zh": "這是真的。",
+    "normalized_zh": "這是真的。",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1252,
+    "ja": "前に手紙を書かなかったことをお詫びします。",
+    "original_zh": "我對之前沒能給你寫信一事感到抱歉。",
+    "normalized_zh": "我對之前沒能給你寫信一事感到抱歉。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 3695,
+    "ja": "俺もあんまり知らんけどな。",
+    "original_zh": "我也不知道。",
+    "normalized_zh": "我也不知道。",
+    "markers": [
+      "俺"
+    ]
+  },
+  {
+    "archive_line": 3295,
+    "ja": "あなたは今日、何をしましたか?",
+    "original_zh": "您今天做了什么？",
+    "normalized_zh": "您今天做了什麼？",
+    "markers": [
+      "あなた",
+      "?"
+    ]
+  },
+  {
+    "archive_line": 5164,
+    "ja": "いつ電話すればいい？",
+    "original_zh": "我应该什么时候打电话？",
+    "normalized_zh": "我應該什麼時候打電話？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2623,
+    "ja": "これが僕ので、これが君のだ。",
+    "original_zh": "这是我的，那才是你的。",
+    "normalized_zh": "這是我的，那才是你的。",
+    "markers": [
+      "僕",
+      "君"
+    ]
+  },
+  {
+    "archive_line": 1763,
+    "ja": "私たちにとって彼の勇気は言うまでもなく、彼の知恵にも感嘆した。",
+    "original_zh": "我们很钦佩他的智慧，更别说他的勇气了。",
+    "normalized_zh": "我們很欽佩他的智慧，更別說他的勇氣了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2662,
+    "ja": "この自転車は私の弟のものだ。",
+    "original_zh": "這台自行車是我弟弟的。",
+    "normalized_zh": "這臺腳踏車是我弟弟的。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4467,
+    "ja": "何か食べたいものある？",
+    "original_zh": "有什么想吃的吗？",
+    "normalized_zh": "有什麼想吃的嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2561,
+    "ja": "すぐに彼女を好きになるだろう。",
+    "original_zh": "你很快就會開始喜歡她了。",
+    "normalized_zh": "你很快就會開始喜歡她了。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 2889,
+    "ja": "あなたはヨハネの子シモンです。",
+    "original_zh": "你是约翰的儿子西蒙。",
+    "normalized_zh": "你是約翰的兒子西蒙。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 1037,
+    "ja": "彼が行ってしまおうといようと私は平気だ。",
+    "original_zh": "他留下或者離開也不關我的事。",
+    "normalized_zh": "他留下或者離開也不關我的事。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5311,
+    "ja": "今でも奥さんのこと、愛してる？",
+    "original_zh": "你现在还爱你的妻子吗？",
+    "normalized_zh": "你現在還愛你的妻子嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2478,
+    "ja": "その選手達の平均身長はどのくらいですか。",
+    "original_zh": "选手们的平均身高是多少？",
+    "normalized_zh": "選手們的平均身高是多少？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 2916,
+    "ja": "あなたにはわからないかもしれないけど、あなたは私にとってかけがえのない存在なのよ。",
+    "original_zh": "你也許不知道，但是你在我心目中的地位是沒有人能夠替代的。",
+    "normalized_zh": "你也許不知道，但是你在我心目中的地位是沒有人能夠替代的。",
+    "markers": [
+      "あなた",
+      "あなた",
+      "私",
+      "なの"
+    ]
+  },
+  {
+    "archive_line": 1968,
+    "ja": "君の時計は形も色も私のに似ている。",
+    "original_zh": "你的表的颜色和我的很像。",
+    "normalized_zh": "你的表的顏色和我的很像。",
+    "markers": [
+      "君",
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1078,
+    "ja": "日本に来たのは初めてですか。",
+    "original_zh": "這是你第一次到日本嗎？",
+    "normalized_zh": "這是你第一次到日本嗎？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 61,
+    "ja": "なんで聞くの？",
+    "original_zh": "你問這個幹什麼?",
+    "normalized_zh": "你問這個幹什麼?",
+    "markers": [
+      "なんで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5431,
+    "ja": "私は、あなたの答えが正しいと思います。",
+    "original_zh": "我想，你的答案對。",
+    "normalized_zh": "我想，你的答案對。",
+    "markers": [
+      "私",
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 1536,
+    "ja": "私は傘をなくした。",
+    "original_zh": "我丢了我的伞。",
+    "normalized_zh": "我丟了我的傘。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1625,
+    "ja": "私はどうしても彼女を助けなければならない気がした。",
+    "original_zh": "我感觉我被强制帮助她。",
+    "normalized_zh": "我感覺我被強制幫助她。",
+    "markers": [
+      "私",
+      "どうして"
+    ]
+  },
+  {
+    "archive_line": 5091,
+    "ja": "私は農奴です。",
+    "original_zh": "我是一个农奴。",
+    "normalized_zh": "我是一個農奴。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3377,
+    "ja": "君もそうよ、息子！",
+    "original_zh": "你也是，儿子！",
+    "normalized_zh": "你也是，兒子！",
+    "markers": [
+      "君",
+      "！"
+    ]
+  },
+  {
+    "archive_line": 638,
+    "ja": "彼は娘を私に紹介した。",
+    "original_zh": "他把他的女兒介紹給我認識。",
+    "normalized_zh": "他把他的女兒介紹給我認識。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1512,
+    "ja": "私は他の人の意見には無関心である。",
+    "original_zh": "我對其他人的意見並不關心。",
+    "normalized_zh": "我對其他人的意見並不關心。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3473,
+    "ja": "彼の言葉が私に希望を与えてくれた。",
+    "original_zh": "他的話給了我希望。",
+    "normalized_zh": "他的話給了我希望。",
+    "markers": [
+      "私",
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 4666,
+    "ja": "私は彼に対しての愛は、すでに冷めてしまった。",
+    "original_zh": "我对他的爱已经淡去了。",
+    "normalized_zh": "我對他的愛已經淡去了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5642,
+    "ja": "ボールを俺にパスしろ！",
+    "original_zh": "把球傳給我！",
+    "normalized_zh": "把球傳給我！",
+    "markers": [
+      "俺",
+      "！"
+    ]
+  },
+  {
+    "archive_line": 2336,
+    "ja": "どちらの新聞社にお勤めですか。",
+    "original_zh": "您在哪间报社工作？",
+    "normalized_zh": "您在哪間報社工作？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 1989,
+    "ja": "熊が現れたことに誰も気づかなかった。",
+    "original_zh": "誰也沒注意到熊的出現。",
+    "normalized_zh": "誰也沒注意到熊的出現。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 3660,
+    "ja": "大丈夫だって！仮に飲んだとしても、そんなの私の運転には影響ないから。",
+    "original_zh": "没事！就算我喝了酒，这点程度对我开车也没影响。",
+    "normalized_zh": "沒事！就算我喝了酒，這點程度對我開車也沒影響。",
+    "markers": [
+      "だって",
+      "！",
+      "なの",
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4035,
+    "ja": "何考えてるの？",
+    "original_zh": "你在想什么呢？",
+    "normalized_zh": "你在想什麼呢？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 205,
+    "ja": "明日は僕の誕生日で、１７歳になる。",
+    "original_zh": "明天是我的生日，而我將會17歲。",
+    "normalized_zh": "明天是我的生日，而我將會17歲。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 1457,
+    "ja": "私は母ほど早く起きません。",
+    "original_zh": "我不会像妈妈那样起得那么早。",
+    "normalized_zh": "我不會像媽媽那樣起得那麼早。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4300,
+    "ja": "暑くないんですか？",
+    "original_zh": "你不热吗？",
+    "normalized_zh": "你不熱嗎？",
+    "markers": [
+      "ですか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3111,
+    "ja": "おとといきやがれ！",
+    "original_zh": "等猴年马月再来吧。",
+    "normalized_zh": "等猴年馬月再來吧。",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1976,
+    "ja": "君にはりっぱな教育を受けたという利点がある。",
+    "original_zh": "你受過良好教育，這是你的優勢。",
+    "normalized_zh": "你受過良好教育，這是你的優勢。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 2507,
+    "ja": "その考えはまだ私の心にあります。",
+    "original_zh": "这个想法仍然在我心中。",
+    "normalized_zh": "這個想法仍然在我心中。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4253,
+    "ja": "私は言語学専攻です。",
+    "original_zh": "我的主修是語言學。",
+    "normalized_zh": "我的主修是語言學。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3357,
+    "ja": "ホワイトチョコ好き？",
+    "original_zh": "你喜歡白巧克力嗎？",
+    "normalized_zh": "你喜歡白巧克力嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 636,
+    "ja": "彼は明日に今頃、彼女と夕食を食べているだろう。",
+    "original_zh": "在明天的這個時間，他將會在和她吃晚飯吧。",
+    "normalized_zh": "在明天的這個時間，他將會在和她吃晚飯吧。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 2407,
+    "ja": "たとえあなたがどこへ行こうとも、私はついていきます。",
+    "original_zh": "無論你去哪裡我都會跟著你。",
+    "normalized_zh": "無論你去哪裡我都會跟著你。",
+    "markers": [
+      "あなた",
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3463,
+    "ja": "私は死ぬことを恐れていません。",
+    "original_zh": "我不怕死。",
+    "normalized_zh": "我不怕死。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1543,
+    "ja": "私は今週ずっと忙しい。",
+    "original_zh": "我這禮拜一直很忙。",
+    "normalized_zh": "我這禮拜一直很忙。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 590,
+    "ja": "彼らはほとんど苦労しないで金を稼ぐ計画を考えた。",
+    "original_zh": "他们在考虑不劳而获的计划。",
+    "normalized_zh": "他們在考慮不勞而獲的計劃。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 1796,
+    "ja": "姉はやせているが、私は少し太っている。",
+    "original_zh": "我的姐妹很苗条，我却有点超重。",
+    "normalized_zh": "我的姐妹很苗條，我卻有點超重。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5696,
+    "ja": "私はカスタマーサービスの仕事が好きではありません。",
+    "original_zh": "我不喜歡客服業。",
+    "normalized_zh": "我不喜歡客服業。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2869,
+    "ja": "あなたは歩いて行きますか。それともバスで行きますか。",
+    "original_zh": "你要用走的還是搭公車？",
+    "normalized_zh": "你要用走的還是搭公車？",
+    "markers": [
+      "あなた",
+      "ますか",
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 4049,
+    "ja": "電子書籍は紙の本に取って代わると思いますか？",
+    "original_zh": "你认为电子书会取代纸质书吗？",
+    "normalized_zh": "你認為電子書會取代紙質書嗎？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1693,
+    "ja": "私の本はどこにありますか。",
+    "original_zh": "我的書在哪？",
+    "normalized_zh": "我的書在哪？",
+    "markers": [
+      "私",
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 1713,
+    "ja": "私の姉は毎朝シャワーを浴びます。",
+    "original_zh": "我姐姐每天都会洗澡。",
+    "normalized_zh": "我姐姐每天都會洗澡。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5255,
+    "ja": "必要なものは手に入った？",
+    "original_zh": "需要的東西到手了嗎？",
+    "normalized_zh": "需要的東西到手了嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5440,
+    "ja": "あなたはスケートをしますか？",
+    "original_zh": "你滑冰嗎？",
+    "normalized_zh": "你滑冰嗎？",
+    "markers": [
+      "あなた",
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5153,
+    "ja": "種無しのスイカって、あるんですか？",
+    "original_zh": "是否存在無籽西瓜？",
+    "normalized_zh": "是否存在無籽西瓜？",
+    "markers": [
+      "ですか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2911,
+    "ja": "あなたの計画に賛成です。",
+    "original_zh": "我贊成你的計劃。",
+    "normalized_zh": "我贊成你的計劃。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 127,
+    "ja": "私は１４歳のときに、父をくも膜下出血で亡くした。",
+    "original_zh": "我十四岁的时候，父亲死于蛛网膜下出血。",
+    "normalized_zh": "我十四歲的時候，父親死於蛛網膜下出血。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5744,
+    "ja": "私は落ち着かない。",
+    "original_zh": "我靜不下心來。",
+    "normalized_zh": "我靜不下心來。",
+    "markers": [
+      "私",
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 5792,
+    "ja": "紅茶と緑茶の違いを教えてくれますか？",
+    "original_zh": "可以告訴我紅茶和綠茶的區別嗎？",
+    "normalized_zh": "可以告訴我紅茶和綠茶的區別嗎？",
+    "markers": [
+      "くれ",
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3835,
+    "ja": "失礼ですが、英語できますが？",
+    "original_zh": "不好意思，你会说英语吗？",
+    "normalized_zh": "不好意思，你會說英語嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4730,
+    "ja": "家に電話して！",
+    "original_zh": "打电话回家！",
+    "normalized_zh": "打電話回家！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1626,
+    "ja": "私はドイツ語の代わりにフランス語を勉強した。",
+    "original_zh": "我学法语代替德语。",
+    "normalized_zh": "我學法語代替德語。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5615,
+    "ja": "馬鹿なの？",
+    "original_zh": "你傻嗎？",
+    "normalized_zh": "你傻嗎？",
+    "markers": [
+      "なの",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3271,
+    "ja": "これはいくらですか。",
+    "original_zh": "这东西多少钱？",
+    "normalized_zh": "這東西多少錢？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 3054,
+    "ja": "死にやがれ！",
+    "original_zh": "去死吧！",
+    "normalized_zh": "去死吧！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1772,
+    "ja": "私が機械を作動させましょう。",
+    "original_zh": "让我来把这个机器运作起来吧。",
+    "normalized_zh": "讓我來把這個機器運作起來吧。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1896,
+    "ja": "公共の安全のために、非常口に障害物を置かないこと。",
+    "original_zh": "為公共安全著想，請勿在緊急出口擺放雜物。",
+    "normalized_zh": "為公共安全著想，請勿在緊急出口擺放雜物。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 1660,
+    "ja": "私はきみの保護者のつもりだ。",
+    "original_zh": "我把自己当成你的监护人。",
+    "normalized_zh": "我把自己當成你的監護人。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1646,
+    "ja": "私はその後ずっと彼に会っていません。",
+    "original_zh": "我之后再也没见过他。",
+    "normalized_zh": "我之後再也沒見過他。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5124,
+    "ja": "僕は水泳が下手やねん。",
+    "original_zh": "我游泳很不在行啊。",
+    "normalized_zh": "我游泳很不在行啊。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 1750,
+    "ja": "私たちはみんな流感にかかり、先生もかかった。",
+    "original_zh": "我們全都染上了流感，連老師也不例外。",
+    "normalized_zh": "我們全都染上了流感，連老師也不例外。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4368,
+    "ja": "吼えるな！",
+    "original_zh": "别汪汪！",
+    "normalized_zh": "別汪汪！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 4482,
+    "ja": "車を停めなさい！",
+    "original_zh": "把车停下来！",
+    "normalized_zh": "把車停下來！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1460,
+    "ja": "私は父親からお金を借りた。",
+    "original_zh": "我向我父親借錢。",
+    "normalized_zh": "我向我父親借錢。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4376,
+    "ja": "これ誰のコップ？",
+    "original_zh": "这是谁的杯子？",
+    "normalized_zh": "這是誰的杯子？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2567,
+    "ja": "スキーは私の大好きなスポーツです。",
+    "original_zh": "滑雪是我最喜欢的运动。",
+    "normalized_zh": "滑雪是我最喜歡的運動。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3008,
+    "ja": "今度の4月で、私たちはここに2年住んでいることになります。",
+    "original_zh": "到明年四月我们住在这儿就满两年了。",
+    "normalized_zh": "到明年四月我們住在這兒就滿兩年了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3757,
+    "ja": "ついた後電話をくれ。",
+    "original_zh": "到了给我打电话。",
+    "normalized_zh": "到了給我打電話。",
+    "markers": [
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 5022,
+    "ja": "分かった、君の勝ちだよ。",
+    "original_zh": "行，你赢了。",
+    "normalized_zh": "行，你贏了。",
+    "markers": [
+      "君",
+      "だよ"
+    ]
+  },
+  {
+    "archive_line": 2895,
+    "ja": "あなたはこのカメラの使い方を知っていますか。",
+    "original_zh": "你懂得用這台相機嗎？",
+    "normalized_zh": "你懂得用這臺相機嗎？",
+    "markers": [
+      "あなた",
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 4357,
+    "ja": "ねえ、仲直りしよう。",
+    "original_zh": "喂，和好吧。",
+    "normalized_zh": "喂，和好吧。",
+    "markers": [
+      "ねえ"
+    ]
+  },
+  {
+    "archive_line": 4999,
+    "ja": "後でもう一度かけ直していただけますか。",
+    "original_zh": "你等一会然后再给我打电话，可以吗？",
+    "normalized_zh": "你等一會然後再給我打電話，可以嗎？",
+    "markers": [
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 768,
+    "ja": "彼は私の意見に賛成だ。",
+    "original_zh": "他同意我的意見。",
+    "normalized_zh": "他同意我的意見。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4606,
+    "ja": "ご家族はお元気ですか？",
+    "original_zh": "你家里人都还好吗？",
+    "normalized_zh": "你家裡人都還好嗎？",
+    "markers": [
+      "ですか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 194,
+    "ja": "野球は好きではないのですか。",
+    "original_zh": "你不喜欢棒球吗？",
+    "normalized_zh": "你不喜歡棒球嗎？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 2347,
+    "ja": "どうして彼は自分のほうが僕より分別が有ると思うんだろう。",
+    "original_zh": "他为什么认为他了解到的比我多？",
+    "normalized_zh": "他為什麼認為他瞭解到的比我多？",
+    "markers": [
+      "どうして",
+      "僕",
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 2213,
+    "ja": "もし君の立場にいたら、私はそんなことはしないだろう。",
+    "original_zh": "如果我处在你的位置，我就不会干这种事。",
+    "normalized_zh": "如果我處在你的位置，我就不會幹這種事。",
+    "markers": [
+      "君",
+      "私",
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 2267,
+    "ja": "ホテルは空港に近いのですか。",
+    "original_zh": "酒店离机场远不远？",
+    "normalized_zh": "酒店離機場遠不遠？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 5252,
+    "ja": "命令です！",
+    "original_zh": "這是命令！",
+    "normalized_zh": "這是命令！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1676,
+    "ja": "私は１９６８年東京で生まれた。",
+    "original_zh": "我是1968年在东京诞生的。",
+    "normalized_zh": "我是1968年在東京誕生的。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5350,
+    "ja": "標語は「未来へ！！夢に向かってさあ走ろう！！」である。",
+    "original_zh": "標語是「前往未來！前往夢境吧！」",
+    "normalized_zh": "標語是「前往未來！前往夢境吧！」",
+    "markers": [
+      "！",
+      "！",
+      "！",
+      "！"
+    ]
+  },
+  {
+    "archive_line": 4013,
+    "ja": "誰がそんなこと言ったの？",
+    "original_zh": "那种话是谁说的？",
+    "normalized_zh": "那種話是誰說的？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1520,
+    "ja": "私は数学を勉強したい。",
+    "original_zh": "我想学数学。",
+    "normalized_zh": "我想學數學。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5316,
+    "ja": "私は戦争で腕を失った。",
+    "original_zh": "我在战争中失去了手臂。",
+    "normalized_zh": "我在戰爭中失去了手臂。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1026,
+    "ja": "彼と私はいとこ同士です。",
+    "original_zh": "他和我是堂（表）兄弟关系。",
+    "normalized_zh": "他和我是堂（表）兄弟關係。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1692,
+    "ja": "私の妹は昨日神戸に行った。",
+    "original_zh": "我妹妹昨天去神戶了。",
+    "normalized_zh": "我妹妹昨天去神戶了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3012,
+    "ja": "ナイスアイデア！",
+    "original_zh": "真是个好主意！",
+    "normalized_zh": "真是個好主意！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1826,
+    "ja": "昨日は僕の誕生日だった。",
+    "original_zh": "昨天是我的生日。",
+    "normalized_zh": "昨天是我的生日。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 770,
+    "ja": "彼は私に二つ質問をした。",
+    "original_zh": "他問了我兩條問題。",
+    "normalized_zh": "他問了我兩條問題。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5059,
+    "ja": "映画にはめったに行かないんだ。",
+    "original_zh": "我很少去影院。",
+    "normalized_zh": "我很少去影院。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 4520,
+    "ja": "今日は泣かないつもりだったのに。",
+    "original_zh": "我没想到今天居然会哭的。",
+    "normalized_zh": "我沒想到今天居然會哭的。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 1723,
+    "ja": "私の兄は外国で勉強したがっている。",
+    "original_zh": "我哥哥要出國唸書。",
+    "normalized_zh": "我哥哥要出國唸書。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5331,
+    "ja": "あなたぁ〜！タオルが必要なんだけど！",
+    "original_zh": "老公～我需要毛巾！",
+    "normalized_zh": "老公～我需要毛巾！",
+    "markers": [
+      "あなた",
+      "！",
+      "！"
+    ]
+  },
+  {
+    "archive_line": 4315,
+    "ja": "熱計ってみたら？",
+    "original_zh": "量下体温看看？",
+    "normalized_zh": "量下體溫看看？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2819,
+    "ja": "あれは私が今まで読んだうちで一番面白い小説だった。",
+    "original_zh": "这是我所读过的最有趣的小说。",
+    "normalized_zh": "這是我所讀過的最有趣的小說。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5253,
+    "ja": "そろそろ帰ってくるかな？",
+    "original_zh": "差不多該回來了吧？",
+    "normalized_zh": "差不多該回來了吧？",
+    "markers": [
+      "かな",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2630,
+    "ja": "この野菜は英語で何と言いますか。",
+    "original_zh": "這種蔬菜英語叫甚麼名字？",
+    "normalized_zh": "這種蔬菜英語叫甚麼名字？",
+    "markers": [
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 2426,
+    "ja": "そんなに騒がないで。",
+    "original_zh": "別這樣的嘈吵。",
+    "normalized_zh": "別這樣的嘈吵。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 4990,
+    "ja": "僕は君だよ。",
+    "original_zh": "我是你。",
+    "normalized_zh": "我是你。",
+    "markers": [
+      "僕",
+      "君",
+      "だよ"
+    ]
+  },
+  {
+    "archive_line": 1839,
+    "ja": "最後の試験は来月にまたがるだろう。",
+    "original_zh": "最后的考试也许要推迟到下个月吧。",
+    "normalized_zh": "最後的考試也許要推遲到下個月吧。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 5639,
+    "ja": "私たち三人で一チームです。",
+    "original_zh": "我們三個一隊。",
+    "normalized_zh": "我們三個一隊。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1622,
+    "ja": "私はとても幸福です。",
+    "original_zh": "我很幸福。",
+    "normalized_zh": "我很幸福。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1669,
+    "ja": "私はあの連中からは金を借りない。",
+    "original_zh": "我是不会向那些人借钱的。",
+    "normalized_zh": "我是不會向那些人借錢的。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3736,
+    "ja": "英語を教えてくれませんか？",
+    "original_zh": "你能教我英语吗？",
+    "normalized_zh": "你能教我英語嗎？",
+    "markers": [
+      "くれ",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4505,
+    "ja": "あ、雪だ！",
+    "original_zh": "哇，下雪了！",
+    "normalized_zh": "哇，下雪了！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 873,
+    "ja": "彼は医者ですか。",
+    "original_zh": "他是醫生嗎？",
+    "normalized_zh": "他是醫生嗎？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 2902,
+    "ja": "あなたはいつも遅れる。",
+    "original_zh": "你总是迟到。",
+    "normalized_zh": "你總是遲到。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 1869,
+    "ja": "今朝犬に餌やった？",
+    "original_zh": "你今天早上喂过狗了吗？",
+    "normalized_zh": "你今天早上餵過狗了嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4920,
+    "ja": "月曜日でいい？",
+    "original_zh": "周一可以吗？",
+    "normalized_zh": "週一可以嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4340,
+    "ja": "足のあざどうしたの？",
+    "original_zh": "脚上的伤是怎么回事？",
+    "normalized_zh": "腳上的傷是怎麼回事？",
+    "markers": [
+      "どうした",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4499,
+    "ja": "なんでこんな車買ったの？",
+    "original_zh": "为什么买这样的车呢？",
+    "normalized_zh": "為什麼買這樣的車呢？",
+    "markers": [
+      "なんで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2742,
+    "ja": "がっかりしないで。",
+    "original_zh": "不要失望。",
+    "normalized_zh": "不要失望。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 4024,
+    "ja": "僕のあだ名は本名とは全く関係ありません。",
+    "original_zh": "我的外号跟我的真名没有任何关系。",
+    "normalized_zh": "我的外號跟我的真名沒有任何關係。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 4546,
+    "ja": "シュークリーム買ってきたけど食べる？",
+    "original_zh": "我去买了泡芙，你要吃吗？",
+    "normalized_zh": "我去買了泡芙，你要吃嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1418,
+    "ja": "私達は彼らと仲がよい。",
+    "original_zh": "我们和他们有着很好的联系。",
+    "normalized_zh": "我們和他們有著很好的聯絡。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2470,
+    "ja": "その知らせを聞くとすぐに、私は泣きたい気持ちになった。",
+    "original_zh": "当我刚听到消息的时候，我就想哭了。",
+    "normalized_zh": "當我剛聽到訊息的時候，我就想哭了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4833,
+    "ja": "私は屈託のない意思を持っている。",
+    "original_zh": "我有一颗无忧无虑的心。",
+    "normalized_zh": "我有一顆無憂無慮的心。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 2206,
+    "ja": "もちろん！",
+    "original_zh": "当然了。",
+    "normalized_zh": "當然了。",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 1664,
+    "ja": "私はいつも名前を思い出すのに苦労する。",
+    "original_zh": "我经常忘记别人的名字。",
+    "normalized_zh": "我經常忘記別人的名字。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5292,
+    "ja": "雨はどこ？",
+    "original_zh": "哪裡下雨？",
+    "normalized_zh": "哪裡下雨？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1439,
+    "ja": "私は旅行を楽しみにしている。",
+    "original_zh": "我很期待去旅游.",
+    "normalized_zh": "我很期待去旅遊.",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4502,
+    "ja": "なんでこんな時間に外にいるの？",
+    "original_zh": "为什么这个时间在外面呢？",
+    "normalized_zh": "為什麼這個時間在外面呢？",
+    "markers": [
+      "なんで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4064,
+    "ja": "この辺りに携帯を充電できるところってありますか？",
+    "original_zh": "这附近有没有可以给手机充电的地方？",
+    "normalized_zh": "這附近有沒有可以給手機充電的地方？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1683,
+    "ja": "私は、その試合を最初から最後まで見た。",
+    "original_zh": "那场比赛，我从头看到尾。",
+    "normalized_zh": "那場比賽，我從頭看到尾。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5234,
+    "ja": "夏はスイカに限る！",
+    "original_zh": "夏天吃西瓜最好！",
+    "normalized_zh": "夏天吃西瓜最好！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 5000,
+    "ja": "何人ですか。",
+    "original_zh": "多少人？",
+    "normalized_zh": "多少人？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 610,
+    "ja": "彼らが互いに愛し合っているのを僕は知っている。",
+    "original_zh": "我知道他们在相爱。",
+    "normalized_zh": "我知道他們在相愛。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 1939,
+    "ja": "君は少し休んだほうがよい。",
+    "original_zh": "你最好稍微休息一下。",
+    "normalized_zh": "你最好稍微休息一下。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 2663,
+    "ja": "この自転車は私のものです。",
+    "original_zh": "這輛自行車是我的。",
+    "normalized_zh": "這輛腳踏車是我的。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 155,
+    "ja": "列車は昼までに駅に着くだろう。",
+    "original_zh": "火车大概会在中午前到站。",
+    "normalized_zh": "火車大概會在中午前到站。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 1554,
+    "ja": "私は決して借金をしないことにしている。",
+    "original_zh": "我绝对不会借钱给别人。",
+    "normalized_zh": "我絕對不會借錢給別人。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4331,
+    "ja": "これ自分で描いたの？",
+    "original_zh": "这是你自己画的吗？",
+    "normalized_zh": "這是你自己畫的嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1302,
+    "ja": "人を馬鹿にしないで。",
+    "original_zh": "别把人家当傻瓜。",
+    "normalized_zh": "別把人家當傻瓜。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 3878,
+    "ja": "私が知らないと思っているのですか。",
+    "original_zh": "你认为我不知道那件事吗？",
+    "normalized_zh": "你認為我不知道那件事嗎？",
+    "markers": [
+      "私",
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 3592,
+    "ja": "これは高くないです。",
+    "original_zh": "这个不贵。",
+    "normalized_zh": "這個不貴。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 3980,
+    "ja": "私はクラシックをよく聴くが、古典派の作品はそれほど好きではない。",
+    "original_zh": "我虽然常常听听古典音乐，但是却没那么像喜欢古典音乐般那样喜欢古典派的作品。",
+    "normalized_zh": "我雖然常常聽聽古典音樂，但是卻沒那麼像喜歡古典音樂般那樣喜歡古典派的作品。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 769,
+    "ja": "彼は私の案内をしてくれた。",
+    "original_zh": "他擔任我的嚮導。",
+    "normalized_zh": "他擔任我的嚮導。",
+    "markers": [
+      "私",
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 1235,
+    "ja": "私は手紙を書かねばなりません。紙を持っていますか。",
+    "original_zh": "我需要写一封信。你有纸吗？",
+    "normalized_zh": "我需要寫一封信。你有紙嗎？",
+    "markers": [
+      "私",
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 1594,
+    "ja": "私はよく彼女とその問題を議論したものだ。",
+    "original_zh": "我经常与她讨论过这个问题。",
+    "normalized_zh": "我經常與她討論過這個問題。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1481,
+    "ja": "私は彼の言う通りにした。",
+    "original_zh": "我照他说的做了。",
+    "normalized_zh": "我照他說的做了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 265,
+    "ja": "母は私に新しい自転車を買ってくれた。",
+    "original_zh": "妈妈给我买了一辆新的自行车。",
+    "normalized_zh": "媽媽給我買了一輛新的腳踏車。",
+    "markers": [
+      "私",
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 2941,
+    "ja": "１杯の熱いスープで私は気分がくつろいだ。",
+    "original_zh": "喝了一碗热汤，心情舒畅。",
+    "normalized_zh": "喝了一碗熱湯，心情舒暢。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 875,
+    "ja": "彼はわたしより速く走ることができる。",
+    "original_zh": "他能跑得比我快。",
+    "normalized_zh": "他能跑得比我快。",
+    "markers": [
+      "わたし"
+    ]
+  },
+  {
+    "archive_line": 5465,
+    "ja": "『WHAT THE CAR?』は、レースと楽しいパズルゲームや探索を組み合わせているところが好きです。",
+    "original_zh": "我喜歡《WHAT THE CAR?》將賽車與有趣的益智遊戲和探索相結合。",
+    "normalized_zh": "我喜歡《WHAT THE CAR?》將賽車與有趣的益智遊戲和探索相結合。",
+    "markers": [
+      "?"
+    ]
+  },
+  {
+    "archive_line": 1495,
+    "ja": "私は日曜日には学校に行かない。",
+    "original_zh": "我周日不去学校。",
+    "normalized_zh": "我週日不去學校。",
+    "markers": [
+      "私",
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 5454,
+    "ja": "一緒に勉強しましょう！",
+    "original_zh": "一起學習吧！",
+    "normalized_zh": "一起學習吧！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 2893,
+    "ja": "あなたはこの問題を弁護士に相談するべきです。",
+    "original_zh": "這問題你應該去和律師討論。",
+    "normalized_zh": "這問題你應該去和律師討論。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 5523,
+    "ja": "バス賃はいくらですか？",
+    "original_zh": "公車票價多少？",
+    "normalized_zh": "公車票價多少？",
+    "markers": [
+      "ですか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5911,
+    "ja": "「今何時？早く寝よう」「けど、あなたも寝ていないよね」",
+    "original_zh": "“都几点了？早点睡吧。”“你不也没睡？”",
+    "normalized_zh": "“都幾點了？早點睡吧。”“你不也沒睡？”",
+    "markers": [
+      "？",
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 5038,
+    "ja": "ちょっと我慢して。",
+    "original_zh": "耐心點。",
+    "normalized_zh": "耐心點。",
+    "markers": [
+      "ちょっと"
+    ]
+  },
+  {
+    "archive_line": 2637,
+    "ja": "この本は私が読むには難しい。",
+    "original_zh": "这本书对我来说很难读。",
+    "normalized_zh": "這本書對我來說很難讀。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1656,
+    "ja": "私はこの好機を利用した。",
+    "original_zh": "我利用了这个好机会。",
+    "normalized_zh": "我利用了這個好機會。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4434,
+    "ja": "公園でエッチしたことある？",
+    "original_zh": "你在公园做过爱吗？",
+    "normalized_zh": "你在公園做過愛嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3328,
+    "ja": "何だって・・・いまだに運転できないのか？",
+    "original_zh": "什么。。。？你还是不会开车？",
+    "normalized_zh": "什麼。。。？你還是不會開車？",
+    "markers": [
+      "だって",
+      "のか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2132,
+    "ja": "屋根の赤いその家は、私の叔父の家です。",
+    "original_zh": "红色屋顶的房子是我叔叔的屋子。",
+    "normalized_zh": "紅色屋頂的房子是我叔叔的屋子。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5896,
+    "ja": "それがいい考えだと思う人がいるなんて？",
+    "original_zh": "怎么会有人认为那是个好主意？",
+    "normalized_zh": "怎麼會有人認為那是個好主意？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3249,
+    "ja": "彼の手紙に返事するべきだろうか？",
+    "original_zh": "我應該回信給他嗎？",
+    "normalized_zh": "我應該回信給他嗎？",
+    "markers": [
+      "だろ",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1587,
+    "ja": "私は映画が好きです。",
+    "original_zh": "我喜欢看电影。",
+    "normalized_zh": "我喜歡看電影。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1130,
+    "ja": "電話がかかってきたとき私はたまたま外出していた。",
+    "original_zh": "电话来的时候我正好在外面。",
+    "normalized_zh": "電話來的時候我正好在外面。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3036,
+    "ja": "私は今晩ピザを食べたい。",
+    "original_zh": "我今晚想吃些批萨。",
+    "normalized_zh": "我今晚想吃些批薩。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3210,
+    "ja": "キリルと申します、初めまして！",
+    "original_zh": "我叫基里尔，你好！",
+    "normalized_zh": "我叫基里爾，你好！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 4259,
+    "ja": "緑茶飲む？",
+    "original_zh": "你喝绿茶吗？",
+    "normalized_zh": "你喝綠茶嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3366,
+    "ja": "これは私の車です。",
+    "original_zh": "这是我的车。",
+    "normalized_zh": "這是我的車。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5484,
+    "ja": "リンゴが落ちた！",
+    "original_zh": "蘋果掉了！",
+    "normalized_zh": "蘋果掉了！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 2601,
+    "ja": "これを私のかわりにしていただけたらとてもありがたいのですが。",
+    "original_zh": "如果你能替我做這件事情，我將感激萬分。",
+    "normalized_zh": "如果你能替我做這件事情，我將感激萬分。",
+    "markers": [
+      "私",
+      "のか"
+    ]
+  },
+  {
+    "archive_line": 3999,
+    "ja": "心ここにあらずってやつですか、古川。",
+    "original_zh": "你这是心不在焉吧，古川。",
+    "normalized_zh": "你這是心不在焉吧，古川。",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 3201,
+    "ja": "私はこんな事を話す友達がいない。",
+    "original_zh": "我没有任何可以和他说（这事）的朋友。",
+    "normalized_zh": "我沒有任何可以和他說（這事）的朋友。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1948,
+    "ja": "君は一生懸命に努力しさえすればよい。",
+    "original_zh": "你只要努力就可以了。",
+    "normalized_zh": "你只要努力就可以了。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 3296,
+    "ja": "わたしたちはアラビア語を習っている。",
+    "original_zh": "我们学阿拉伯语。",
+    "normalized_zh": "我們學阿拉伯語。",
+    "markers": [
+      "わたし"
+    ]
+  },
+  {
+    "archive_line": 2025,
+    "ja": "救急車を呼んで！",
+    "original_zh": "叫救护车。",
+    "normalized_zh": "叫救護車。",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 3931,
+    "ja": "僕の名前は上下合わせて50画もあるので、書くのがとても面倒だ。",
+    "original_zh": "我的名字上上下下一共50多笔划，写起来真麻烦。",
+    "normalized_zh": "我的名字上上下下一共50多筆劃，寫起來真麻煩。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 2845,
+    "ja": "あの人誰？",
+    "original_zh": "那人是谁？",
+    "normalized_zh": "那人是誰？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3689,
+    "ja": "なんで土曜来れなかったの？",
+    "original_zh": "爲什麽你星期六來不了？",
+    "normalized_zh": "為什麼你星期六來不了？",
+    "markers": [
+      "なんで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5161,
+    "ja": "窓は開けた方がいい？",
+    "original_zh": "要开窗户吗？",
+    "normalized_zh": "要開窗戶嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2141,
+    "ja": "駅であなたが会った人は私の父だ。",
+    "original_zh": "在車站遇到的人是我爸爸。",
+    "normalized_zh": "在車站遇到的人是我爸爸。",
+    "markers": [
+      "あなた",
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3028,
+    "ja": "ごめんなさい。間違ってあなたの郵便物を開けてしまいました。",
+    "original_zh": "对不起，我误拆了你的信。",
+    "normalized_zh": "對不起，我誤拆了你的信。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 5130,
+    "ja": "搭乗手続きはここでできますか？",
+    "original_zh": "我可以在这里办理登机手续吗？",
+    "normalized_zh": "我可以在這裡辦理登機手續嗎？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1454,
+    "ja": "私は妹に辞書をあげた。",
+    "original_zh": "我給了我妹妹一本字典。",
+    "normalized_zh": "我給了我妹妹一本字典。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3335,
+    "ja": "私達は座らなければいけない。",
+    "original_zh": "我们必须坐下。",
+    "normalized_zh": "我們必須坐下。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5580,
+    "ja": "お母さんは何歳？",
+    "original_zh": "媽媽多大年紀？",
+    "normalized_zh": "媽媽多大年紀？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1592,
+    "ja": "私はロンドンに行きたい。",
+    "original_zh": "我想要去伦敦。",
+    "normalized_zh": "我想要去倫敦。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4323,
+    "ja": "好きな諺は何ですか？",
+    "original_zh": "你最喜欢的谚语是什么？",
+    "normalized_zh": "你最喜歡的諺語是什麼？",
+    "markers": [
+      "ですか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 5542,
+    "ja": "彼は彼を死なせるだろう。",
+    "original_zh": "他會害死他。",
+    "normalized_zh": "他會害死他。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 1737,
+    "ja": "私たちは文通していただけで、直接会ったことはないのです。",
+    "original_zh": "我们只是书信联系，没有直接见过面。",
+    "normalized_zh": "我們只是書信聯絡，沒有直接見過面。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 755,
+    "ja": "彼は私達に歴史を教えています。",
+    "original_zh": "他教我们历史。",
+    "normalized_zh": "他教我們歷史。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1926,
+    "ja": "結局、それについて初めに話してくれる人は誰も来なかったということか。さて、どうしよう。",
+    "original_zh": "结果，没人愿意先开始说这个话题。那么，现在怎么办呢？",
+    "normalized_zh": "結果，沒人願意先開始說這個話題。那麼，現在怎麼辦呢？",
+    "markers": [
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 7,
+    "ja": "それは何ですか。",
+    "original_zh": "這是什麼啊？",
+    "normalized_zh": "這是什麼啊？",
+    "markers": [
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 88,
+    "ja": "何て答えたの？",
+    "original_zh": "你回答了什么？",
+    "normalized_zh": "你回答了什麼？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1736,
+    "ja": "私たちは毎日ふろに入ります。",
+    "original_zh": "我們每天洗澡。",
+    "normalized_zh": "我們每天洗澡。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 608,
+    "ja": "彼らと一緒に行きたいのであれば、君は急がなければならない。",
+    "original_zh": "你要是想和他们一起去的话，不得不赶快去。",
+    "normalized_zh": "你要是想和他們一起去的話，不得不趕快去。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 2899,
+    "ja": "あなたはここにどのくらいの間滞在するのですか。",
+    "original_zh": "你會在這裏逗留多久？",
+    "normalized_zh": "你會在這裡逗留多久？",
+    "markers": [
+      "あなた",
+      "ですか"
+    ]
+  },
+  {
+    "archive_line": 5761,
+    "ja": "なぜ君は気になるのか？",
+    "original_zh": "為什麼妳會在意？",
+    "normalized_zh": "為什麼妳會在意？",
+    "markers": [
+      "なぜ",
+      "君",
+      "のか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1547,
+    "ja": "私は古いランプを買った。",
+    "original_zh": "我买了一盏很旧的灯。",
+    "normalized_zh": "我買了一盞很舊的燈。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5046,
+    "ja": "君と仲良くなりたいんだ。",
+    "original_zh": "我想和你交朋友。",
+    "normalized_zh": "我想和你交朋友。",
+    "markers": [
+      "君"
+    ]
+  },
+  {
+    "archive_line": 5165,
+    "ja": "どうやったら痩せれる？",
+    "original_zh": "要怎麼做才能瘦下來？",
+    "normalized_zh": "要怎麼做才能瘦下來？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4319,
+    "ja": "今週末は暇？",
+    "original_zh": "这周末有空吗？",
+    "normalized_zh": "這週末有空嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4316,
+    "ja": "手つないでもいい？",
+    "original_zh": "我可以牵着你的手吗？",
+    "normalized_zh": "我可以牽著你的手嗎？",
+    "markers": [
+      "ないで",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3813,
+    "ja": "私たちは日本語の歌を習いたいです。",
+    "original_zh": "我们想学一些日文歌曲。",
+    "normalized_zh": "我們想學一些日文歌曲。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1739,
+    "ja": "私たちは彼をリーダーに選びました。",
+    "original_zh": "我们选了他做领袖。",
+    "normalized_zh": "我們選了他做領袖。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5691,
+    "ja": "もう私のものを使わないで！",
+    "original_zh": "別再用我的東西了！",
+    "normalized_zh": "別再用我的東西了！",
+    "markers": [
+      "私",
+      "ないで",
+      "！"
+    ]
+  },
+  {
+    "archive_line": 4918,
+    "ja": "どっか行くの？",
+    "original_zh": "你打算去什么地方吗？",
+    "normalized_zh": "你打算去什麼地方嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1353,
+    "ja": "重要なのは、何冊本を読むかでなく、どんな本を読むかである。",
+    "original_zh": "最重要的不是你看了多少書，而是你看的是甚麼書。",
+    "normalized_zh": "最重要的不是你看了多少書，而是你看的是甚麼書。",
+    "markers": [
+      "なの"
+    ]
+  },
+  {
+    "archive_line": 3795,
+    "ja": "人々は、選挙を通った独裁者を引きずり下ろすことができないなら、彼に従うしかない。",
+    "original_zh": "人们不能通过选举把独裁者赶下台，只能服从他。",
+    "normalized_zh": "人們不能透過選舉把獨裁者趕下臺，只能服從他。",
+    "markers": [
+      "かな"
+    ]
+  },
+  {
+    "archive_line": 5180,
+    "ja": "書き取れ！",
+    "original_zh": "寫下來！",
+    "normalized_zh": "寫下來！",
+    "markers": [
+      "！"
+    ]
+  },
+  {
+    "archive_line": 884,
+    "ja": "彼はまもなく病気から回復するだろう。",
+    "original_zh": "他應該很快就會病好了。",
+    "normalized_zh": "他應該很快就會病好了。",
+    "markers": [
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 100,
+    "ja": "この辺りにユースホステルはありますか？",
+    "original_zh": "附近有没有一个青年旅舍？",
+    "normalized_zh": "附近有沒有一個青年旅舍？",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3232,
+    "ja": "住所を教えていただけますか。",
+    "original_zh": "能说给我听你的地址吗？",
+    "normalized_zh": "能說給我聽你的地址嗎？",
+    "markers": [
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 4983,
+    "ja": "日本語を教えてくれたら、スペイン語を教えてあげるよ。",
+    "original_zh": "你要是教我日语，我就教你西班牙语。",
+    "normalized_zh": "你要是教我日語，我就教你西班牙語。",
+    "markers": [
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 2576,
+    "ja": "ジム、部屋の中を走り回らないで。",
+    "original_zh": "吉姆，别在房间里跑来跑去。",
+    "normalized_zh": "吉姆，別在房間裡跑來跑去。",
+    "markers": [
+      "ないで"
+    ]
+  },
+  {
+    "archive_line": 1605,
+    "ja": "私はペンを買ったが、なくしてしまった。",
+    "original_zh": "我买了一支钢笔，但我把它丢了。",
+    "normalized_zh": "我買了一支鋼筆，但我把它丟了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3456,
+    "ja": "私達は箱根で一晩過ごした。",
+    "original_zh": "我们在箱根过了夜。",
+    "normalized_zh": "我們在箱根過了夜。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 248,
+    "ja": "僕の前を歩きなさい。",
+    "original_zh": "在我前面走。",
+    "normalized_zh": "在我前面走。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 2433,
+    "ja": "それは本当に僕のものなんだろうか。",
+    "original_zh": "这真的是我的吗？",
+    "normalized_zh": "這真的是我的嗎？",
+    "markers": [
+      "僕",
+      "だろ"
+    ]
+  },
+  {
+    "archive_line": 4306,
+    "ja": "このりんご食べてもいい？",
+    "original_zh": "我可以吃掉这个苹果吗？",
+    "normalized_zh": "我可以吃掉這個蘋果嗎？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 3434,
+    "ja": "誰を待っていますか？",
+    "original_zh": "你在等誰?",
+    "normalized_zh": "你在等誰?",
+    "markers": [
+      "ますか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4305,
+    "ja": "何か隠してるの？",
+    "original_zh": "你是不是瞒着我什么？",
+    "normalized_zh": "你是不是瞞著我什麼？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1367,
+    "ja": "私は酒屋でビールを一本買った。",
+    "original_zh": "我在酒铺买了一瓶啤酒。",
+    "normalized_zh": "我在酒鋪買了一瓶啤酒。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1668,
+    "ja": "私はアメリカにいったことがない。",
+    "original_zh": "我从来没去过美洲。",
+    "normalized_zh": "我從來沒去過美洲。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 3442,
+    "ja": "これは私が持っている唯一の本です。",
+    "original_zh": "这是我仅有的一本书。",
+    "normalized_zh": "這是我僅有的一本書。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5299,
+    "ja": "お腹は空いてないです。朝ごはん食べたばっかりなんで。",
+    "original_zh": "我不饿。我刚吃过早餐。",
+    "normalized_zh": "我不餓。我剛吃過早餐。",
+    "markers": [
+      "ないで",
+      "なんで"
+    ]
+  },
+  {
+    "archive_line": 249,
+    "ja": "僕のこと好き？",
+    "original_zh": "你愛我嗎？",
+    "normalized_zh": "你愛我嗎？",
+    "markers": [
+      "僕",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 63,
+    "ja": "それがどこから来たのか分からなかった。",
+    "original_zh": "我不知道它是从哪里来的。",
+    "normalized_zh": "我不知道它是從哪裡來的。",
+    "markers": [
+      "のか"
+    ]
+  },
+  {
+    "archive_line": 1488,
+    "ja": "私は彼が病気だと思った。",
+    "original_zh": "我想他是病了。",
+    "normalized_zh": "我想他是病了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4092,
+    "ja": "世界は僕を必要としていないんだ。",
+    "original_zh": "这个世界不需要我。",
+    "normalized_zh": "這個世界不需要我。",
+    "markers": [
+      "僕"
+    ]
+  },
+  {
+    "archive_line": 4349,
+    "ja": "ドイツでの生活はどう？",
+    "original_zh": "在德国过得如何？",
+    "normalized_zh": "在德國過得如何？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 2828,
+    "ja": "ある人が昨日私に会いに来た。",
+    "original_zh": "某人昨天和我會面了。",
+    "normalized_zh": "某人昨天和我會面了。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 81,
+    "ja": "きみにちょっとしたものをもってきたよ。",
+    "original_zh": "我给你带了点东西。",
+    "normalized_zh": "我給你帶了點東西。",
+    "markers": [
+      "ちょっと"
+    ]
+  },
+  {
+    "archive_line": 3375,
+    "ja": "私は彼が来るかどうかわからない。",
+    "original_zh": "我不知道他会不会来。",
+    "normalized_zh": "我不知道他會不會來。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4005,
+    "ja": "何を隠しているの？",
+    "original_zh": "我感觉你想告诉我什么事。",
+    "normalized_zh": "我感覺你想告訴我什麼事。",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1816,
+    "ja": "皿を洗うのを手伝ってくれませんか。",
+    "original_zh": "可以幫忙洗碗嗎",
+    "normalized_zh": "可以幫忙洗碗嗎",
+    "markers": [
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 1569,
+    "ja": "私は気持ちを隠せない。",
+    "original_zh": "我不能掩饰我的心情。",
+    "normalized_zh": "我不能掩飾我的心情。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5214,
+    "ja": "本物の花？",
+    "original_zh": "真花？",
+    "normalized_zh": "真花？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 102,
+    "ja": "いつ着くの？",
+    "original_zh": "我们什么时候到达？",
+    "normalized_zh": "我們什麼時候到達？",
+    "markers": [
+      "？"
+    ]
+  },
+  {
+    "archive_line": 1607,
+    "ja": "私はペンをなくしていた。",
+    "original_zh": "我弄丟了我的筆。",
+    "normalized_zh": "我弄丟了我的筆。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4063,
+    "ja": "私は雪がとても好きです。",
+    "original_zh": "我很喜歡雪。",
+    "normalized_zh": "我很喜歡雪。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 5215,
+    "ja": "それ全部でいくらになるのかな？",
+    "original_zh": "這些要多少錢呢？",
+    "normalized_zh": "這些要多少錢呢？",
+    "markers": [
+      "のか",
+      "？"
+    ]
+  },
+  {
+    "archive_line": 4836,
+    "ja": "あなたの髭を抜きたいです。",
+    "original_zh": "我想拔你的胡须。",
+    "normalized_zh": "我想拔你的鬍鬚。",
+    "markers": [
+      "あなた"
+    ]
+  },
+  {
+    "archive_line": 2377,
+    "ja": "ちょっとここへきてくれませんか。",
+    "original_zh": "请到这里来一下.",
+    "normalized_zh": "請到這裡來一下.",
+    "markers": [
+      "ちょっと",
+      "くれ"
+    ]
+  },
+  {
+    "archive_line": 2056,
+    "ja": "学校はいつ終わりますか。",
+    "original_zh": "什么时候放学？",
+    "normalized_zh": "什麼時候放學？",
+    "markers": [
+      "ますか"
+    ]
+  },
+  {
+    "archive_line": 1461,
+    "ja": "私は父の年収を知らない。",
+    "original_zh": "我不知到我爸的年收入是多少。",
+    "normalized_zh": "我不知到我爸的年收入是多少。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 1549,
+    "ja": "私は犬を飼っている。",
+    "original_zh": "我有一条狗。",
+    "normalized_zh": "我有一條狗。",
+    "markers": [
+      "私"
+    ]
+  },
+  {
+    "archive_line": 4927,
+    "ja": "私はタクシーから降りた。",
+    "original_zh": "我從出租車上下來。",
+    "normalized_zh": "我從計程車上下來。",
+    "markers": [
+      "私"
+    ]
+  }
+]

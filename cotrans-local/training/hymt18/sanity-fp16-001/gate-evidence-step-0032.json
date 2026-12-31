@@ -1,0 +1,284 @@
+{
+  "step": 32,
+  "baseline_loss": 0.6809509380711274,
+  "checkpoint_loss": 0.3975075302131944,
+  "loss_reduction_fraction": 0.4162464459786477,
+  "all_names_cases": 16,
+  "all_generation_terminated": true,
+  "items": [
+    {
+      "id": "synthetic-roles:001",
+      "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+      "required_facts": [
+        "傘是向米歐借入，不是借給米歐",
+        "傘不是雷恩的"
+      ],
+      "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+      "before": "這是借給米歐的傘喔。不是雷恩的傘。",
+      "after": "這是借給米歐的傘喔。不是雷恩的傘。",
+      "required_names": [
+        "米歐",
+        "雷恩"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:002",
+      "source": "ユイには渡したけど、ケイにはまだ渡してないよ。",
+      "required_facts": [
+        "已交給優衣",
+        "尚未交給凱伊"
+      ],
+      "target": "已經交給優衣了，但還沒有交給凱伊喔。",
+      "before": "我確實已經把信封交給優衣了，但還沒交給凱伊呢。",
+      "after": "已交給優衣了，但還沒交給凱伊喔。",
+      "required_names": [
+        "優衣",
+        "凱伊"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:003",
+      "source": "逆だよ。私がアキにノートを貸したんだ。",
+      "required_facts": [
+        "說話者把筆記本借出給亞紀",
+        "保留反過來的糾正語氣"
+      ],
+      "target": "反過來啦。是我把筆記本借給亞紀的。",
+      "before": "反正是我借給亞紀的筆記本啊。",
+      "after": "反正是這樣啦。是我把筆記本借給亞紀的喔。",
+      "required_names": [
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:004",
+      "source": "ううん、レンから預かった鍵をミオに届けるところ。",
+      "required_facts": [
+        "鑰匙由雷恩交給說話者暫管",
+        "說話者正要送交米歐"
+      ],
+      "target": "沒有啦，正要把從雷恩那裡暫時保管下的鑰匙交給米歐呢。",
+      "before": "嗯，我正要把從雷恩那裡拿來的鑰匙交給米歐呢。",
+      "after": "嗯，正在把從雷恩那裡預託的鑰匙送給米歐。",
+      "required_names": [
+        "米歐",
+        "雷恩"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:006",
+      "source": "ハルはまだ帰ってない。アキを待ってるんだ。",
+      "required_facts": [
+        "哈魯尚未回去",
+        "哈魯正在等亞紀"
+      ],
+      "target": "哈魯還沒回去。正在等亞紀。",
+      "before": "哈魯還沒回去。我在等亞紀呢。",
+      "after": "哈魯還沒回去。他在等亞紀呢。",
+      "required_names": [
+        "哈魯",
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:007",
+      "source": "ミオには返事したけど、レンからの連絡はまだだよ。",
+      "required_facts": [
+        "已回覆米歐",
+        "尚未收到雷恩的聯絡"
+      ],
+      "target": "已經回米歐了，但還沒有雷恩的訊息喔。",
+      "before": "我回信給米歐了，但雷恩還沒回來喔。",
+      "after": "我已經回覆米歐了，但還沒有雷恩的消息。",
+      "required_names": [
+        "米歐",
+        "雷恩"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:008",
+      "source": "謝ったのはユイだよ。ケイは何も言ってない。",
+      "required_facts": [
+        "道歉者是優衣",
+        "凱伊沒有說任何話"
+      ],
+      "target": "道歉的是優衣喔。凱伊什麼都沒說。",
+      "before": "優衣才是道歉的人啊。凱伊什麼都沒說。",
+      "after": "謝的人是優衣喔。凱伊什麼都沒說。",
+      "required_names": [
+        "優衣",
+        "凱伊"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:009",
+      "source": "私はハルの分を払った。アキの分は本人が払ったよ。",
+      "required_facts": [
+        "說話者支付哈魯那份",
+        "亞紀那份由亞紀本人支付"
+      ],
+      "target": "我付了哈魯那份。亞紀那份是本人付的喔。",
+      "before": "我付了哈魯的那份錢。亞紀的那份錢是他自己付的喔。",
+      "after": "我付了哈魯的那份錢。亞紀的那份是她本人付的喔。",
+      "required_names": [
+        "哈魯",
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:012",
+      "source": "違うよ。ハルが呼んだのはアキじゃなくて私。",
+      "required_facts": [
+        "哈魯叫的是說話者",
+        "哈魯叫的不是亞紀"
+      ],
+      "target": "不是喔。哈魯叫的不是亞紀，而是我。",
+      "before": "不是啦。是哈魯叫的，不是亞紀喔。",
+      "after": "不是喔。哈魯叫的不是亞紀，而是我。",
+      "required_names": [
+        "哈魯",
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:014",
+      "source": "拾ったのはユイで、ケイに届けたのはハルだよ。",
+      "required_facts": [
+        "撿到的人是優衣",
+        "交付的人是哈魯",
+        "收件人是凱伊"
+      ],
+      "target": "撿到的是優衣，交給凱伊的是哈魯喔。",
+      "before": "是優衣撿到的，哈魯把東西送給凱伊啦。",
+      "after": "撿到的是優衣，送到凱伊那裡的可是哈魯喔。",
+      "required_names": [
+        "優衣",
+        "凱伊",
+        "哈魯"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:015",
+      "source": "誘ったのはハルのほうで、断ったのがアキなんだ。",
+      "required_facts": [
+        "提出邀請的是哈魯",
+        "拒絕的是亞紀"
+      ],
+      "target": "邀請的人是哈魯，拒絕的人是亞紀啊。",
+      "before": "亞紀說：原來是哈魯邀的，結果被亞紀拒絕了啊。",
+      "after": "邀請的是哈魯，拒絕的是亞紀。",
+      "required_names": [
+        "哈魯",
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:016",
+      "source": "レンには見せたけど、ミオには見せないでって言われた。",
+      "required_facts": [
+        "已給雷恩看",
+        "有人要求不要給米歐看",
+        "不得把米歐自行指定為下令者"
+      ],
+      "target": "已經給雷恩看了，但有人叫我不要給米歐看。",
+      "before": "我倒是給雷恩看了，可是他跟我说不要給米歐看。",
+      "after": "我倒是給雷恩看了，但被他說不要給米歐看。",
+      "required_names": [
+        "米歐",
+        "雷恩"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:019",
+      "source": "これはミオからレンへの贈り物。私からじゃないよ。",
+      "required_facts": [
+        "禮物由米歐送給雷恩",
+        "不是說話者送的"
+      ],
+      "target": "這是米歐送給雷恩的禮物。不是我送的喔。",
+      "before": "這是米歐送給雷恩的禮物。不是我送的喔。",
+      "after": "這是米歐送給雷恩的禮物。不是我送的喔。",
+      "required_names": [
+        "米歐",
+        "雷恩"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:020",
+      "source": "怒ってるのはケイじゃなくてユイだよ。聞いてなかった？",
+      "required_facts": [
+        "生氣的是優衣，不是凱伊",
+        "保留詢問是否沒聽到"
+      ],
+      "target": "生氣的不是凱伊，而是優衣喔。你沒聽到嗎？",
+      "before": "凱伊不是生氣啦，優衣才是。你沒在聽嗎？",
+      "after": "生氣的不是凱伊，而是優衣喔。你沒聽到嗎？",
+      "required_names": [
+        "優衣",
+        "凱伊"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:021",
+      "source": "ハルを迎えに行くんだ。アキにはここで待ってもらう。",
+      "required_facts": [
+        "說話者去接哈魯",
+        "亞紀在這裡等"
+      ],
+      "target": "要去接哈魯。要亞紀在這裡等。",
+      "before": "我要去接哈魯。讓亞紀在這裡等我。",
+      "after": "要去接哈魯啦。讓亞紀在這裡等我。",
+      "required_names": [
+        "哈魯",
+        "亞紀"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    },
+    {
+      "id": "synthetic-roles:023",
+      "source": "ケイがユイに電話したんだよ。ユイは折り返しただけ。",
+      "required_facts": [
+        "先打電話的是凱伊，受話者優衣",
+        "優衣只回電"
+      ],
+      "target": "凱伊打電話給優衣啦。優衣只是回電而已。",
+      "before": "凱打給優衣的電話啦。優衣只是回過來而已。",
+      "after": "凱伊打給優衣啦。優衣只是回過來而已。",
+      "required_names": [
+        "優衣",
+        "凱伊"
+      ],
+      "all_required_names_present": true,
+      "terminated": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source_candidates": 280,
+  "accepted": 256,
+  "rejected": 24,
+  "revised_targets": 219,
+  "exact_preserved_targets": 37,
+  "direct_question_or_command_count": 102,
+  "max_tokens": 102,
+  "same_original_train_source_overlap": 51,
+  "heldout_exact_source_target_overlap": 0,
+  "test_reuse": "same previously inspected regression set; not a new blind test",
+  "files_sha256": {
+    "dialogue-v2/train.jsonl": "5627da9d666b79b34f1700a4039b0ef2becb71fd11b9dd1aa11f4b80f20a9aa4",
+    "dialogue-v2/audit.jsonl": "3244d93daa2e7b0b9fe1e692a097ff21f314fa281745fb482feb8511a51ba74b",
+    "data/test.jsonl": "78a4989f536900fdbbb472f1a25d135cabcd07c3da2a40f0b5fe754b6df27c7a",
+    "data/validation.jsonl": "1093a5a5262096f4e1ebdb578f7be9fccd79ce0c09587ce19e6a9e1c7b00264e"
+  }
+}

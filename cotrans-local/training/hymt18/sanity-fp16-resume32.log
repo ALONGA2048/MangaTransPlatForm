@@ -1,0 +1,37 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'mscale_all_dim', 'beta_slow', 'mscale', 'beta_fast'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'mscale_all_dim', 'beta_slow', 'mscale', 'beta_fast'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:07<43:24,  7.38s/it]
+Loading weights:  44%|████▍     | 157/354 [00:07<00:06, 29.69it/s]
+Loading weights:  68%|██████▊   | 239/354 [00:11<00:04, 24.29it/s]
+Loading weights:  80%|████████  | 284/354 [00:13<00:02, 26.11it/s]
+Loading weights:  88%|████████▊ | 313/354 [00:13<00:01, 26.75it/s]
+Loading weights:  94%|█████████▍| 333/354 [00:14<00:00, 27.57it/s]
+Loading weights:  98%|█████████▊| 347/354 [00:14<00:00, 28.74it/s]
+Loading weights: 100%|██████████| 354/354 [00:14<00:00, 23.67it/s]
+{"phase": "loaded", "seconds": 19.361305802005518, "base_dtype": "torch.float16", "adapter_dtype": "torch.float32", "trainable_parameters": 1703936, "quantization": null, "wall_time": 1798684867.528168}
+{"phase": "train", "step": 17, "micro_batches": 136, "mean_loss": 0.5877269301563501, "grad_norm": 1.4034559726715088, "seconds": 6.92297095899994, "training_seconds": 92.50507726699288, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39404296875, "wall_time": 1798684874.7907856}
+{"phase": "train", "step": 18, "micro_batches": 144, "mean_loss": 0.4393224511295557, "grad_norm": 1.3784700632095337, "seconds": 5.009630281005229, "training_seconds": 97.51470754799811, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39404296875, "wall_time": 1798684879.8036058}
+{"phase": "train", "step": 19, "micro_batches": 152, "mean_loss": 0.47267601266503334, "grad_norm": 1.3412929773330688, "seconds": 5.978513813999598, "training_seconds": 103.49322136199771, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39404296875, "wall_time": 1798684885.7853634}
+{"phase": "train", "step": 20, "micro_batches": 160, "mean_loss": 0.5171529287472367, "grad_norm": 1.3551284074783325, "seconds": 5.239904080000997, "training_seconds": 108.73312544199871, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684891.0290413}
+{"phase": "train", "step": 21, "micro_batches": 168, "mean_loss": 0.4564615711569786, "grad_norm": 1.4937177896499634, "seconds": 5.337429054001404, "training_seconds": 114.07055449600011, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684896.3697877}
+{"phase": "train", "step": 22, "micro_batches": 176, "mean_loss": 0.497803283855319, "grad_norm": 1.1945159435272217, "seconds": 5.065459199002362, "training_seconds": 119.13601369500248, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684901.436231}
+{"phase": "train", "step": 23, "micro_batches": 184, "mean_loss": 0.5162971671670675, "grad_norm": 1.3207396268844604, "seconds": 4.948073423998721, "training_seconds": 124.0840871190012, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684906.38757}
+{"phase": "train", "step": 24, "micro_batches": 192, "mean_loss": 0.4023623466491699, "grad_norm": 1.1798566579818726, "seconds": 4.810620796997682, "training_seconds": 128.89470791599888, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684911.201621}
+{"phase": "train", "step": 25, "micro_batches": 200, "mean_loss": 0.5238363333046436, "grad_norm": 1.3711789846420288, "seconds": 4.8704742019981495, "training_seconds": 133.76518211799703, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684916.0752957}
+{"phase": "train", "step": 26, "micro_batches": 208, "mean_loss": 0.3622930832207203, "grad_norm": 1.1541820764541626, "seconds": 5.455808551996597, "training_seconds": 139.22099066999363, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684921.534038}
+{"phase": "train", "step": 27, "micro_batches": 216, "mean_loss": 0.41714508831501007, "grad_norm": 1.1827037334442139, "seconds": 5.087130441999761, "training_seconds": 144.3081211119934, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684926.6242242}
+{"phase": "train", "step": 28, "micro_batches": 224, "mean_loss": 0.436886141076684, "grad_norm": 1.218881607055664, "seconds": 4.741390506998869, "training_seconds": 149.04951161899226, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684931.3677404}
+{"phase": "train", "step": 29, "micro_batches": 232, "mean_loss": 0.47423358261585236, "grad_norm": 1.1995660066604614, "seconds": 4.901975858992955, "training_seconds": 153.9514874779852, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684936.2727706}
+{"phase": "train", "step": 30, "micro_batches": 240, "mean_loss": 0.3501275898888707, "grad_norm": 1.1258511543273926, "seconds": 4.780689726001583, "training_seconds": 158.7321772039868, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684941.056844}
+{"phase": "train", "step": 31, "micro_batches": 248, "mean_loss": 0.53584064822644, "grad_norm": 1.3783551454544067, "seconds": 5.04500784099946, "training_seconds": 163.77718504498625, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684946.105123}
+{"phase": "train", "step": 32, "micro_batches": 256, "mean_loss": 0.25948284566402435, "grad_norm": 0.9304348230361938, "seconds": 5.7426220449997345, "training_seconds": 169.519807089986, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.39453125, "wall_time": 1798684951.8511229}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'alpha', 'mscale_all_dim', 'beta_slow', 'mscale', 'beta_fast'}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"phase": "sanity_eval", "step": 32, "completed": 4, "total": 16, "wall_time": 1798684967.002653}
+{"phase": "sanity_eval", "step": 32, "completed": 8, "total": 16, "wall_time": 1798684976.0876186}
+{"phase": "sanity_eval", "step": 32, "completed": 12, "total": 16, "wall_time": 1798684985.858889}
+{"phase": "sanity_eval", "step": 32, "completed": 16, "total": 16, "wall_time": 1798684995.8627262}
+{"phase": "evaluated", "step": 32, "loss": 0.3975075302131944, "chrf": null, "seconds": 43.48224099700019, "wall_time": 1798684995.8711684}
+{"phase": "complete", "step": 32, "training_seconds": 169.519807089986, "skipped_updates": 0, "wall_time": 1798684995.8752213}

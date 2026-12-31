@@ -1,0 +1,23 @@
+{
+  "method": "QLoRA NF4 double quant; FP32 compute",
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "learning_rate": 0.0001,
+  "micro_batch": 1,
+  "gradient_accumulation": 8,
+  "epochs": 1,
+  "samples": 256,
+  "optimizer_steps": 32,
+  "max_sequence_length": 192,
+  "training_seconds": 198.6436445390009,
+  "peak_gpu_allocated_mib": 2049.48388671875,
+  "before_loss": 3.654502084269326,
+  "after_loss": 2.1158748547706376,
+  "before_chrf": 24.10680079633859,
+  "after_chrf": 21.142573806726368
+}

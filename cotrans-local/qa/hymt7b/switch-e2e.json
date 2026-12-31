@@ -1,0 +1,54 @@
+[
+  {
+    "model": "1.8b",
+    "seconds_including_load": 44.28,
+    "bytes": 29057,
+    "loaded": [
+      "hymt18"
+    ],
+    "title": {
+      "title": "明天的天空"
+    },
+    "events": [
+      "0",
+      "",
+      "running_pre_translation_hooks",
+      "detection",
+      "ocr",
+      "textline_merge",
+      "translating",
+      "after-translating",
+      "mask-generation",
+      "inpainting",
+      "rendering",
+      "rendering_folder:1798645738094-369073fc-2048-CHT-hymt",
+      "finished"
+    ]
+  },
+  {
+    "model": "7b",
+    "seconds_including_load": 56.87,
+    "bytes": 29400,
+    "loaded": [
+      "hymt7"
+    ],
+    "title": {
+      "title": "明日的天空"
+    },
+    "events": [
+      "0",
+      "",
+      "running_pre_translation_hooks",
+      "detection",
+      "ocr",
+      "textline_merge",
+      "translating",
+      "after-translating",
+      "mask-generation",
+      "inpainting",
+      "rendering",
+      "rendering_folder:1798645782544-369073fc-2048-CHT-hymt",
+      "finished"
+    ]
+  }
+]

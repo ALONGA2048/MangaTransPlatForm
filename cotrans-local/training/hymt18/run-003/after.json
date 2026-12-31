@@ -1,0 +1,379 @@
+{
+  "validation_token_weighted_loss": 3.084973646691565,
+  "test_chrf": 23.168417410169347,
+  "test_samples": 24,
+  "validation_samples": 32,
+  "test": [
+    {
+      "source": "私は毎晩風呂に入る。",
+      "reference": "我每晚洗澡。",
+      "prediction": "我每晚都會洗個澡。"
+    },
+    {
+      "source": "トムはどこ？",
+      "reference": "湯姆在哪兒？",
+      "prediction": "湯姆在哪裡？"
+    },
+    {
+      "source": "今日は疲れたので早く寝た。",
+      "reference": "我今天累，所以我睡得早。",
+      "prediction": "今天累了，所以早點睡了。"
+    },
+    {
+      "source": "若い人からも教わりたい、年齢は関係ない、注意されたいし、もっともっと教わりたい。",
+      "reference": "希望年輕人也來教我，與年齡無關，希望提醒我，教我更多更多的東西。",
+      "prediction": "我也想向年輕的人學習，年齡無關緊要，希望被提醒，還是想繼續學更多。"
+    },
+    {
+      "source": "電車は後五分で発車します。",
+      "reference": "電車五分鐘後要發車。",
+      "prediction": "電車後五分就開車。"
+    },
+    {
+      "source": "休校は雪のためである。",
+      "reference": "停課是因為下雪。",
+      "prediction": "停課是因為下雪。"
+    },
+    {
+      "source": "あなたにひとつ忠告してもいいですか。",
+      "reference": "我可以給你一點意見嗎？",
+      "prediction": "可以給你一個忠告嗎？"
+    },
+    {
+      "source": "茶色の動物は？",
+      "reference": "什麼動物是棕色的？",
+      "prediction": "茶色的動物是什麼？"
+    },
+    {
+      "source": "世界は奇人の巣だ。",
+      "reference": "世界就是一個瘋子的囚籠。",
+      "prediction": "世界是怪人的巢。"
+    },
+    {
+      "source": "わざわざ家に来なくてもいいですよ。",
+      "reference": "不用特地來我家了。",
+      "prediction": "不用特意來我家也沒關係喔。"
+    },
+    {
+      "source": "「あなたは仕事が気に入っていると思います」「いやそれどころか、嫌いです」",
+      "reference": "「我相信你很喜歡你的工作。」「不是的，我其實很討厭這份工作的。」",
+      "prediction": "「你覺得工作很讚吧」「不，恰恰相反，我討厭它」"
+    },
+    {
+      "source": "きりがない。",
+      "reference": "這個永遠完不了了。",
+      "prediction": "沒有盡頭。"
+    },
+    {
+      "source": "青いフェラーリを想像できますか？",
+      "reference": "你能想像一輛藍色的法拉利嗎？",
+      "prediction": "你能想像藍色的法拉利嗎？"
+    },
+    {
+      "source": "トニー君は私よりも上手に英語を話す。",
+      "reference": "Tony英文說的比我好。",
+      "prediction": "托尼比我說英文更溜。"
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本無關緊要。",
+      "prediction": "那種事根本不重要。"
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本無所謂。",
+      "prediction": "那種事根本不重要。"
+    },
+    {
+      "source": "そんなのどうでもいい。",
+      "reference": "那種事根本不重要。",
+      "prediction": "那種事根本不重要。"
+    },
+    {
+      "source": "私って太ってると思う？",
+      "reference": "你覺著我胖了嗎？",
+      "prediction": "覺得你胖了吧？"
+    },
+    {
+      "source": "夜中にメッセージしないで。",
+      "reference": "不要半夜給我發訊息。",
+      "prediction": "半夜別傳訊息。"
+    },
+    {
+      "source": "馬鹿だな、おまえ！",
+      "reference": "你瘋了嗎？",
+      "prediction": "你真笨蛋！"
+    },
+    {
+      "source": "友だちは何人いるの？",
+      "reference": "你有多少朋友？",
+      "prediction": "朋友有幾個啊？"
+    },
+    {
+      "source": "いるだけ持っていらっしゃい。",
+      "reference": "請拿您需要的份量即可。",
+      "prediction": "只要帶著就好啦。"
+    },
+    {
+      "source": "左の道を行って下さい。",
+      "reference": "走左邊的道路。",
+      "prediction": "請走左邊的路。"
+    },
+    {
+      "source": "タカシは普段カッコつけてるけど、彼女の前ではめろめろになるんだぜ。",
+      "reference": "高島平時雖然一副很帥氣的樣子，但是在他女友面前卻是一副神魂顛倒的樣子。",
+      "prediction": "田川平時常裝模樣強勢，但在她面前卻會變得軟弱無力啊。"
+    }
+  ],
+  "probes": [
+    {
+      "source": "もう食べた？",
+      "prediction": "已吃嗎？"
+    },
+    {
+      "source": "今さら逃げろって？",
+      "prediction": "現在才叫你跑？"
+    },
+    {
+      "source": "ナツに借りた本、返した？",
+      "prediction": "借來的書還給你啦？"
+    },
+    {
+      "source": "別に怒ってないけど。",
+      "prediction": "我其實沒生氣啦。"
+    },
+    {
+      "source": "マジで？それはさすがに無理だって。",
+      "prediction": "真的嗎？那實在是太勉強了啦。"
+    },
+    {
+      "source": "ちょっと待って、話が違うじゃん。",
+      "prediction": "等一下，事情不一樣吧。"
+    }
+  ],
+  "seconds": 47.718741664000845,
+  "context_seconds": 25.54570030299874,
+  "context_probes": [
+    {
+      "id": "common:5",
+      "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 4,
+            "speaker": "player",
+            "source": "Daisyおはよう！"
+          }
+        ],
+        "current_speaker": "Daisy",
+        "next_dialogue": [
+          {
+            "line": 6,
+            "speaker": "player",
+            "source": "え、まじ？　教室行く前に手洗い寄ってくわ"
+          }
+        ]
+      },
+      "prediction": "學長，你還有睡相呢。你可是考生啊，好好照顧自己喔～"
+    },
+    {
+      "id": "common:6",
+      "source": "え、まじ？　教室行く前に手洗い寄ってくわ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 5,
+            "speaker": "Daisy",
+            "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 7,
+            "speaker": "Daisy",
+            "source": "くすくす"
+          }
+        ]
+      },
+      "prediction": "欸，真的假的？去教室之前好好洗手啊。你明明是考生嘛，可得稳稳当当地做啊～"
+    },
+    {
+      "id": "common:8",
+      "source": "おはよう～。春は眠いねぇ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 7,
+            "speaker": "Daisy",
+            "source": "くすくす"
+          }
+        ],
+        "current_speaker": "Alice",
+        "next_dialogue": [
+          {
+            "line": 9,
+            "speaker": "Catherine",
+            "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+          }
+        ]
+      },
+      "prediction": "早安～。春天好困哦！"
+    },
+    {
+      "id": "common:9",
+      "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 8,
+            "speaker": "Alice",
+            "source": "おはよう～。春は眠いねぇ"
+          }
+        ],
+        "current_speaker": "Catherine",
+        "next_dialogue": [
+          {
+            "line": 10,
+            "speaker": "player",
+            "source": "おはよう。2人は今日も一緒に来たの？"
+          }
+        ]
+      },
+      "prediction": "我因有喵大人們的照顧，所以每天早上都乖乖起床啦！"
+    },
+    {
+      "id": "common:10",
+      "source": "おはよう。2人は今日も一緒に来たの？",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 9,
+            "speaker": "Catherine",
+            "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 11,
+            "speaker": "Alice",
+            "source": "そうだよ～"
+          }
+        ]
+      },
+      "prediction": "早安啊。兩個人今天也一起來了嗎？"
+    },
+    {
+      "id": "common:15",
+      "source": "なんかさー、転校生来るらいしぜ、転校生！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 14,
+            "speaker": "モブ太",
+            "source": "おはよう！ 今年も同じクラスだなー。"
+          }
+        ],
+        "current_speaker": "モブ衛門",
+        "next_dialogue": [
+          {
+            "line": 16,
+            "speaker": "player",
+            "source": "転校生？ ガラッ"
+          }
+        ]
+      },
+      "prediction": "哎呦喂，轉學生要來啦，轉學生！"
+    },
+    {
+      "id": "common:16",
+      "source": "転校生？ ガラッ",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 15,
+            "speaker": "モブ衛門",
+            "source": "なんかさー、転校生来るらいしぜ、転校生！"
+          }
+        ],
+        "current_speaker": "player",
+        "next_dialogue": [
+          {
+            "line": 17,
+            "speaker": "先生",
+            "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！"
+          }
+        ]
+      },
+      "prediction": "轉學生？砰！"
+    },
+    {
+      "id": "common:17",
+      "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 16,
+            "speaker": "player",
+            "source": "転校生？ ガラッ"
+          }
+        ],
+        "current_speaker": "先生",
+        "next_dialogue": [
+          {
+            "line": 18,
+            "speaker": "モブ太",
+            "source": "んなわけねーじゃん　せんせー"
+          }
+        ]
+      },
+      "prediction": "哈囉，安靜點啦。你看那裡喔。我知道今年又是我當班主任很開心，但給我安靜點！"
+    },
+    {
+      "id": "common:21",
+      "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 20,
+            "speaker": "先生",
+            "source": "えー、みんなお待ちかねの転校生を紹介するぞ。さあBettyさん、自己紹介して。"
+          }
+        ],
+        "current_speaker": "Betty",
+        "next_dialogue": [
+          {
+            "line": 22,
+            "speaker": "モブ衛門",
+            "source": "（ちょ、かわいくね？）"
+          }
+        ]
+      },
+      "prediction": "啊，那個……我叫貝蒂。唔、不好意思，我好緊張呢。"
+    },
+    {
+      "id": "common:22",
+      "source": "（ちょ、かわいくね？）",
+      "context": {
+        "previous_dialogue": [
+          {
+            "line": 21,
+            "speaker": "Betty",
+            "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。"
+          }
+        ],
+        "current_speaker": "モブ衛門",
+        "next_dialogue": [
+          {
+            "line": 23,
+            "speaker": "モブ太",
+            "source": "（てかこの学校じゃJKファッション貴重！）"
+          }
+        ]
+      },
+      "prediction": "欸，好可愛喔？"
+    }
+  ],
+  "total_seconds": 73.26566496300075
+}

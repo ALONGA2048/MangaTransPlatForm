@@ -1,0 +1,12 @@
+hymt-1  | 0.00.346.022 I cmn  common_param:   - CUDA0   : NVIDIA GeForce GTX 1070 (8191 MiB, 7217 MiB free)
+hymt-1  | 0.02.764.256 I common_memory_breakdown_print: |   - CUDA0 (GTX 1070)   |  8191 = 7217 + (2229 =  1815 +     256 +     158) +       -1254 |
+hymt-1  | 0.04.787.119 I llama_prepare_model_devices: using device CUDA0 (NVIDIA GeForce GTX 1070) (0000:02:00.0) - 7217 MiB free
+hymt-1  | 0.15.925.105 I load_tensors: offloading output layer to GPU
+hymt-1  | 0.15.925.138 I load_tensors: offloading 31 repeating layers to GPU
+hymt-1  | 0.15.925.138 I load_tensors: offloaded 33/33 layers to GPU
+hymt-1  | 0.15.925.147 I load_tensors:   CPU_Mapped model buffer size =   250.72 MiB
+hymt-1  | 0.15.925.148 I load_tensors:        CUDA0 model buffer size =  1815.26 MiB
+hymt-1  | 0.16.594.205 I llama_context:  CUDA_Host  output buffer size =     0.46 MiB
+hymt-1  | 0.16.605.288 I llama_kv_cache:      CUDA0 KV buffer size =   256.00 MiB
+hymt-1  | 0.16.636.366 I sched_reserve:      CUDA0 compute buffer size =   154.02 MiB
+hymt-1  | 0.16.636.416 I sched_reserve:  CUDA_Host compute buffer size =    30.01 MiB

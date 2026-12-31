@@ -1,0 +1,280 @@
+[
+  {
+    "id": "common:5",
+    "file": "common.jsonl",
+    "segment": 1,
+    "line": 5,
+    "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。",
+    "speaker": "Daisy",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 4,
+          "speaker": "player",
+          "source": "Daisyおはよう！"
+        }
+      ],
+      "current_speaker": "Daisy",
+      "next_dialogue": [
+        {
+          "line": 6,
+          "speaker": "player",
+          "source": "え、まじ？　教室行く前に手洗い寄ってくわ"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Daisy": "黛西"
+    },
+    "explicit_names": []
+  },
+  {
+    "id": "common:6",
+    "file": "common.jsonl",
+    "segment": 1,
+    "line": 6,
+    "source": "え、まじ？　教室行く前に手洗い寄ってくわ",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 5,
+          "speaker": "Daisy",
+          "source": "先輩、寝癖ありますよ。受験生なんだからしっかりしてくださいね～。"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 7,
+          "speaker": "Daisy",
+          "source": "くすくす"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:8",
+    "file": "common.jsonl",
+    "segment": 1,
+    "line": 8,
+    "source": "おはよう～。春は眠いねぇ",
+    "speaker": "Alice",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 7,
+          "speaker": "Daisy",
+          "source": "くすくす"
+        }
+      ],
+      "current_speaker": "Alice",
+      "next_dialogue": [
+        {
+          "line": 9,
+          "speaker": "Catherine",
+          "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:9",
+    "file": "common.jsonl",
+    "segment": 1,
+    "line": 9,
+    "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！",
+    "speaker": "Catherine",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 8,
+          "speaker": "Alice",
+          "source": "おはよう～。春は眠いねぇ"
+        }
+      ],
+      "current_speaker": "Catherine",
+      "next_dialogue": [
+        {
+          "line": 10,
+          "speaker": "player",
+          "source": "おはよう。2人は今日も一緒に来たの？"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:10",
+    "file": "common.jsonl",
+    "segment": 1,
+    "line": 10,
+    "source": "おはよう。2人は今日も一緒に来たの？",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 9,
+          "speaker": "Catherine",
+          "source": "吾輩はニャン様たちのお世話があるから毎朝ちゃんと起きてるけどね！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 11,
+          "speaker": "Alice",
+          "source": "そうだよ～"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:15",
+    "file": "common.jsonl",
+    "segment": 2,
+    "line": 15,
+    "source": "なんかさー、転校生来るらいしぜ、転校生！",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 14,
+          "speaker": "モブ太",
+          "source": "おはよう！ 今年も同じクラスだなー。"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 16,
+          "speaker": "player",
+          "source": "転校生？ ガラッ"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:16",
+    "file": "common.jsonl",
+    "segment": 2,
+    "line": 16,
+    "source": "転校生？ ガラッ",
+    "speaker": "player",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 15,
+          "speaker": "モブ衛門",
+          "source": "なんかさー、転校生来るらいしぜ、転校生！"
+        }
+      ],
+      "current_speaker": "player",
+      "next_dialogue": [
+        {
+          "line": 17,
+          "speaker": "先生",
+          "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:17",
+    "file": "common.jsonl",
+    "segment": 2,
+    "line": 17,
+    "source": "はーい静にー。ほらそこー。今年も俺が担任なのが嬉しいのはわかるが静かにしろっ！",
+    "speaker": "先生",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 16,
+          "speaker": "player",
+          "source": "転校生？ ガラッ"
+        }
+      ],
+      "current_speaker": "先生",
+      "next_dialogue": [
+        {
+          "line": 18,
+          "speaker": "モブ太",
+          "source": "んなわけねーじゃん　せんせー"
+        }
+      ]
+    },
+    "name_glossary": {},
+    "explicit_names": []
+  },
+  {
+    "id": "common:21",
+    "file": "common.jsonl",
+    "segment": 3,
+    "line": 21,
+    "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。",
+    "speaker": "Betty",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 20,
+          "speaker": "先生",
+          "source": "えー、みんなお待ちかねの転校生を紹介するぞ。さあBettyさん、自己紹介して。"
+        }
+      ],
+      "current_speaker": "Betty",
+      "next_dialogue": [
+        {
+          "line": 22,
+          "speaker": "モブ衛門",
+          "source": "（ちょ、かわいくね？）"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": [
+      "Betty"
+    ]
+  },
+  {
+    "id": "common:22",
+    "file": "common.jsonl",
+    "segment": 3,
+    "line": 22,
+    "source": "（ちょ、かわいくね？）",
+    "speaker": "モブ衛門",
+    "context": {
+      "previous_dialogue": [
+        {
+          "line": 21,
+          "speaker": "Betty",
+          "source": "あ、あの…。Bettyといいます。すすす、すいません、緊張しちゃって。"
+        }
+      ],
+      "current_speaker": "モブ衛門",
+      "next_dialogue": [
+        {
+          "line": 23,
+          "speaker": "モブ太",
+          "source": "（てかこの学校じゃJKファッション貴重！）"
+        }
+      ]
+    },
+    "name_glossary": {
+      "Betty": "貝蒂"
+    },
+    "explicit_names": []
+  }
+]

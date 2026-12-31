@@ -1,0 +1,12 @@
+{
+  "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+  "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+  "disabled_repeat_max_abs": 0.0,
+  "enabled_vs_disabled_max_abs_logit": 15.050682067871094,
+  "enabled_vs_disabled_mean_abs_logit": 0.1973400115966797,
+  "zero_B_vs_disabled_max_abs": 0.0,
+  "restored_B_vs_enabled_max_abs": 0.0,
+  "mean_KL_disabled_to_enabled": 0.2621692419052124,
+  "teacher_forced_token_argmax_changed": 1,
+  "scored_target_tokens": 21
+}

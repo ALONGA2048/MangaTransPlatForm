@@ -1,0 +1,30 @@
+{
+  "teacher_candidates": 152,
+  "corpus_candidates": 128,
+  "synthetic_candidates": 24,
+  "accepted_unique_teacher_sentences": 127,
+  "rejected_teacher_sentences": 25,
+  "accepted_corpus_sentences": 105,
+  "accepted_synthetic_sentences": 22,
+  "contextual_training_rows": 127,
+  "standalone_explicit_name_rows": 44,
+  "v2_replay_rows": 85,
+  "total_training_rows": 256,
+  "distinct_training_sources": 212,
+  "supplemental_context_eval": 10,
+  "max_full_tokens": 277,
+  "median_full_tokens": 124.5,
+  "original_heldout_exact_collisions": 0,
+  "selected_teacher_revision_counts": {
+    "0": 105,
+    "1": 4,
+    "2": 18
+  },
+  "files_sha256": {
+    "teacher-v3/train.jsonl": "5b4b0c38866561a8efff1223c59cf0226c3ce1d59a4996b4d541fa0fbb93512c",
+    "teacher-v3/quality-audit.jsonl": "5e487fd589e5e4398791b80a471201a0a2783326bd47ddc368f4a1a07fb61691",
+    "teacher-v3/context-eval.jsonl": "ab6b5c1559382b1d1a9c87f7e25d8d9f5c9172edaa420ee5ce5d94628bf04f17",
+    "data/test.jsonl": "78a4989f536900fdbbb472f1a25d135cabcd07c3da2a40f0b5fe754b6df27c7a",
+    "data/validation.jsonl": "1093a5a5262096f4e1ebdb578f7be9fccd79ce0c09587ce19e6a9e1c7b00264e"
+  }
+}

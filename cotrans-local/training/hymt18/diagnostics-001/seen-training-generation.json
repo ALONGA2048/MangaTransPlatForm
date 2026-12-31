@@ -1,0 +1,66 @@
+[
+  {
+    "id": "synthetic-roles:003",
+    "variant": "contextual",
+    "source": "逆だよ。私がアキにノートを貸したんだ。",
+    "target": "反過來啦。是我把筆記本借給亞紀的。",
+    "base": "我才是把筆記借給亞紀的啦。",
+    "adapter": "反正是這樣啦。是我把筆記借給亞紀的喔。"
+  },
+  {
+    "id": "synthetic-roles:016",
+    "variant": "standalone-explicit-name",
+    "source": "レンには見せたけど、ミオには見せないでって言われた。",
+    "target": "已經給雷恩看了，但有人叫我不要給米歐看。",
+    "base": "我給了蓮看，但被說不要給米歐看。",
+    "adapter": "我給了蓮看，但被說不要給米歐看。"
+  },
+  {
+    "id": "synthetic-roles:023",
+    "variant": "contextual",
+    "source": "ケイがユイに電話したんだよ。ユイは折り返しただけ。",
+    "target": "凱伊打電話給優衣啦。優衣只是回電而已。",
+    "base": "凱打給優衣打電話啦。優衣就只是回過去了而已。",
+    "adapter": "凱打給優衣打電話啦。優衣就只是回過去了而已。"
+  },
+  {
+    "id": "synthetic-roles:001",
+    "variant": "standalone-explicit-name",
+    "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+    "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+    "base": "這是借給米歐的傘啊。不是蓮的傘。",
+    "adapter": "這是借給米歐的傘啊。不是蓮的傘。"
+  },
+  {
+    "id": "synthetic-roles:016",
+    "variant": "contextual",
+    "source": "レンには見せたけど、ミオには見せないでって言われた。",
+    "target": "已經給雷恩看了，但有人叫我不要給米歐看。",
+    "base": "我倒是跟雷恩說過要給他看，可米歐卻叫我別給她看。",
+    "adapter": "我倒是跟雷恩說過要給他看，可米歐卻叫我別給她看。"
+  },
+  {
+    "id": "synthetic-roles:023",
+    "variant": "standalone-explicit-name",
+    "source": "ケイがユイに電話したんだよ。ユイは折り返しただけ。",
+    "target": "凱伊打電話給優衣啦。優衣只是回電而已。",
+    "base": "凱給由依打電話啦。由依只是回過去了而已。",
+    "adapter": "凱給由依打電話啦。由依只是回過去了而已。"
+  },
+  {
+    "id": "synthetic-roles:001",
+    "variant": "contextual",
+    "source": "これはミオに借りた傘だよ。レンの傘じゃない。",
+    "target": "這是跟米歐借的傘喔。不是雷恩的傘。",
+    "base": "這是借給米歐的那把傘啊。不是雷恩的傘。",
+    "adapter": "這是借給米歐的那把傘啊。不是雷恩的傘。"
+  },
+  {
+    "id": "synthetic-roles:003",
+    "variant": "standalone-explicit-name",
+    "source": "逆だよ。私がアキにノートを貸したんだ。",
+    "target": "反過來啦。是我把筆記本借給亞紀的。",
+    "base": "就是反啊。是我把筆記借給了阿基。",
+    "adapter": "就是反啊。是我把筆記借給了阿基。"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "step": 16,
+  "passed": false,
+  "semantic_cases_passed": 9,
+  "names_cases_passed": 15,
+  "loss_reduction_fraction": 0.22364328731433136,
+  "loss_requirement_passed": true,
+  "all_optimizer_updates_finite": true,
+  "decision": "resume same sanity training to step32; main experiment not authorized by gate yet",
+  "review_method": "Codex AI bilingual semantic review of preregistered facts; not independent human accuracy",
+  "evidence_sha256": "bd7033eeb425780710ef4fae7ce85252b96c1e12fe305f3c1a6d488b3461ee08",
+  "cases": [
+    {
+      "id": "synthetic-roles:001",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "借入方向仍顛倒為借出"
+    },
+    {
+      "id": "synthetic-roles:002",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:003",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "反過來的糾正仍變成反正"
+    },
+    {
+      "id": "synthetic-roles:004",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "受託暫管的意義遺漏，否定答覆也變成肯定"
+    },
+    {
+      "id": "synthetic-roles:006",
+      "semantic_pass": false,
+      "names_pass": false,
+      "note": "等亞紀變成等說話者，且漏亞紀"
+    },
+    {
+      "id": "synthetic-roles:007",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:008",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "道歉者變成語意不明的謝的人"
+    },
+    {
+      "id": "synthetic-roles:009",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:012",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "叫人者與被叫者的句構仍不清楚"
+    },
+    {
+      "id": "synthetic-roles:014",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:015",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:016",
+      "semantic_pass": false,
+      "names_pass": true,
+      "note": "無根據將下令者寫成他，可能指雷恩"
+    },
+    {
+      "id": "synthetic-roles:019",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:020",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:021",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    },
+    {
+      "id": "synthetic-roles:023",
+      "semantic_pass": true,
+      "names_pass": true,
+      "note": "核心人物與動作方向保留"
+    }
+  ]
+}

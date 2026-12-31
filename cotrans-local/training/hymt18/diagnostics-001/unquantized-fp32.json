@@ -1,0 +1,74 @@
+{
+  "dtype": "FP32",
+  "quantization": null,
+  "device_map": {
+    "model.embed_tokens": "0",
+    "lm_head": "0",
+    "model.layers.0": "0",
+    "model.layers.1": "0",
+    "model.layers.2": "0",
+    "model.layers.3": "0",
+    "model.layers.4": "0",
+    "model.layers.5": "0",
+    "model.layers.6": "0",
+    "model.layers.7": "0",
+    "model.layers.8": "0",
+    "model.layers.9": "0",
+    "model.layers.10": "0",
+    "model.layers.11": "0",
+    "model.layers.12": "0",
+    "model.layers.13": "0",
+    "model.layers.14": "0",
+    "model.layers.15": "0",
+    "model.layers.16": "0",
+    "model.layers.17": "0",
+    "model.layers.18": "0",
+    "model.layers.19": "0",
+    "model.layers.20": "0",
+    "model.layers.21": "cpu",
+    "model.layers.22": "cpu",
+    "model.layers.23": "cpu",
+    "model.layers.24": "cpu",
+    "model.layers.25": "cpu",
+    "model.layers.26": "cpu",
+    "model.layers.27": "cpu",
+    "model.layers.28": "cpu",
+    "model.layers.29": "cpu",
+    "model.layers.30": "cpu",
+    "model.layers.31": "cpu",
+    "model.norm": "cpu",
+    "model.rotary_emb": "cpu"
+  },
+  "items": [
+    {
+      "source": "もう食べた？",
+      "prediction": "已吃過了嗎？",
+      "seconds": 5.281018693000078
+    },
+    {
+      "source": "今さら逃げろって？",
+      "prediction": "現在才叫我跑？",
+      "seconds": 3.802297553000244
+    },
+    {
+      "source": "ナツに借りた本、返した？",
+      "prediction": "向夏借的書，還了嗎？",
+      "seconds": 7.217680680001649
+    },
+    {
+      "source": "別に怒ってないけど。",
+      "prediction": "其實沒在生氣啦。",
+      "seconds": 5.275397909001185
+    },
+    {
+      "source": "マジで？それはさすがに無理だって。",
+      "prediction": "真的嗎？那實在是太勉強了啦。",
+      "seconds": 9.376887766000436
+    },
+    {
+      "source": "ちょっと待って、話が違うじゃん。",
+      "prediction": "等一下，講的可是不一樣啊。",
+      "seconds": 7.047430321999855
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "step": 16,
+  "training_seconds": 85.58210630799294,
+  "adapter_sha256": "c231e3700b4575d3a3511e993c3c3b4a5856cced53fce31f4162bed5157ed0af",
+  "optimizer_state_saved": true,
+  "constant_lr": 2e-05
+}

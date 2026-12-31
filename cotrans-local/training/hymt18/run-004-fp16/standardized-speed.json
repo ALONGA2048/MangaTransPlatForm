@@ -1,0 +1,893 @@
+{
+  "method": "single fresh process; all adapters loaded once; condition order 0,64,32,128; identical 3 representative warmups per condition; one measured 30-request sweep each; no optimizer and no persistent prompt cache",
+  "benchmarks": [
+    {
+      "step": 0,
+      "requests": 30,
+      "all_reload_predictions_match": true,
+      "generation_seconds": 34.132076367030095,
+      "mean_request_seconds": 1.1377358789010033,
+      "generated_tokens_including_eos": 330,
+      "tokens_per_second_including_prefill": 9.668324787845716,
+      "warmup_requests_excluded": 3,
+      "items": [
+        {
+          "prediction": "我每晚都洗澡。",
+          "seconds": 0.6931193799973698,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯姆在哪裡？",
+          "seconds": 0.8401946130034048,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "今天累了，所以早點睡了。",
+          "seconds": 0.9282004889973905,
+          "prompt_tokens": 52,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "也想從年輕人那裡學習，年齡無關緊要，想被提醒，還是想學更多。",
+          "seconds": 3.937565246000304,
+          "prompt_tokens": 75,
+          "generated_tokens_including_eos": 31,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "電車後五分就開車囉。",
+          "seconds": 1.2452637280002818,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "停課是因為雪。",
+          "seconds": 0.5754380080034025,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "可以給你一個建議嗎？",
+          "seconds": 0.7588949109995156,
+          "prompt_tokens": 58,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "茶色的動物是什麼？",
+          "seconds": 1.037258682998072,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "世界是怪人的巢穴。",
+          "seconds": 0.7868183870014036,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "不用特意來我家也沒關係喔。",
+          "seconds": 1.1289248600005521,
+          "prompt_tokens": 59,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "「我覺得你喜歡工作」「不，恰恰相反，我討厭它」",
+          "seconds": 2.388397441005509,
+          "prompt_tokens": 68,
+          "generated_tokens_including_eos": 24,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "沒有盡頭。",
+          "seconds": 0.7582042569993064,
+          "prompt_tokens": 47,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你能想像藍色的法拉利嗎？",
+          "seconds": 1.0025187479986926,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "托尼君比我說英文更溜。",
+          "seconds": 0.9668100889975904,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.0069130080009927,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.0118447549975826,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.0653833570031566,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你覺得我胖嗎？",
+          "seconds": 0.8623034540069057,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "半夜別傳訊息。",
+          "seconds": 0.8339862909997464,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "笨死了啊，你！",
+          "seconds": 0.6305509619996883,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "有幾個朋友啊？",
+          "seconds": 0.8092215860015131,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "只要帶著就好。",
+          "seconds": 0.6895826640029554,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "請走左邊的路。",
+          "seconds": 0.8795172099999036,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "高志平時總是裝模作樣，但在她面前卻會變得軟腳跟啊。",
+          "seconds": 2.898766087004333,
+          "prompt_tokens": 71,
+          "generated_tokens_including_eos": 28,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "已吃過了嗎？",
+          "seconds": 0.873745188000612,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "現在才叫我跑？",
+          "seconds": 0.717330605002644,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "向夏借的書，還了嗎？",
+          "seconds": 1.204647370002931,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "其實沒在生氣啦。",
+          "seconds": 0.7910825709986966,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "真的嗎？那實在是太勉強了啦。",
+          "seconds": 1.4943042500017327,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 15,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "等一下，講的可是不一樣啊。",
+          "seconds": 1.3152881690039067,
+          "prompt_tokens": 56,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        }
+      ]
+    },
+    {
+      "step": 64,
+      "requests": 30,
+      "all_reload_predictions_match": true,
+      "generation_seconds": 41.09080822600663,
+      "mean_request_seconds": 1.3696936075335544,
+      "generated_tokens_including_eos": 322,
+      "tokens_per_second_including_prefill": 7.836302421430693,
+      "warmup_requests_excluded": 3,
+      "items": [
+        {
+          "prediction": "我每晚都洗澡。",
+          "seconds": 0.7847125830012374,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯姆在哪裡？",
+          "seconds": 0.9451743079989683,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "今天累了，所以早點睡了。",
+          "seconds": 1.2295007479988271,
+          "prompt_tokens": 52,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "也想從年輕人那裡學習，年齡無關緊要，想被提醒，還是想學更多。",
+          "seconds": 3.7151638790019206,
+          "prompt_tokens": 75,
+          "generated_tokens_including_eos": 31,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "電車後五分就開車囉。",
+          "seconds": 1.3997162039959221,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "停課是因為下雪。",
+          "seconds": 1.8021180459982133,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "可以給你一個建議嗎？",
+          "seconds": 1.3332508530002087,
+          "prompt_tokens": 58,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "茶色的動物是什麼？",
+          "seconds": 1.0896330659961677,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "世界是怪人的巢穴。",
+          "seconds": 0.963209639005072,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "不用特意來我家也沒關係喔。",
+          "seconds": 1.2790502400021069,
+          "prompt_tokens": 59,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "「我覺得你喜歡工作呢」「不，恰恰相反，我討厭它。」",
+          "seconds": 3.028210084994498,
+          "prompt_tokens": 68,
+          "generated_tokens_including_eos": 24,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "沒完沒了。",
+          "seconds": 0.7860911020034109,
+          "prompt_tokens": 47,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你能想像藍色的法拉利嗎？",
+          "seconds": 1.3555273990059504,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯尼君說英文比我還好。",
+          "seconds": 1.4835457740045968,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 1.0474917570027173,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 0.9084765570005402,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 1.1214214860010543,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你覺得我胖嗎？",
+          "seconds": 1.5257571719994303,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "半夜別傳訊息。",
+          "seconds": 0.8852977429996827,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "笨死了啊，你！",
+          "seconds": 0.9137135600030888,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "有幾個朋友啊？",
+          "seconds": 0.8449491950013908,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "只要帶著就好。",
+          "seconds": 0.8795609699955094,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "請走左邊的路。",
+          "seconds": 0.8902494700014358,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "高志平時總是裝模作樣，但在她面前卻會變得軟腳跟啊。",
+          "seconds": 3.460885505999613,
+          "prompt_tokens": 71,
+          "generated_tokens_including_eos": 28,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "已吃過了嗎？",
+          "seconds": 1.1958996290049981,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "現在才叫我跑？",
+          "seconds": 0.6761083109959145,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "向夏借的書，還了嗎？",
+          "seconds": 1.401766069997393,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "其實沒在生氣啦。",
+          "seconds": 1.147953695995966,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "真的嗎？那實在是太勉強了啦。",
+          "seconds": 1.7461357280044467,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 15,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "等一下，講的可是不一樣啊。",
+          "seconds": 1.250237449996348,
+          "prompt_tokens": 56,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "requests": 30,
+      "all_reload_predictions_match": true,
+      "generation_seconds": 42.2119022130064,
+      "mean_request_seconds": 1.4070634071002133,
+      "generated_tokens_including_eos": 331,
+      "tokens_per_second_including_prefill": 7.841390286790055,
+      "warmup_requests_excluded": 3,
+      "items": [
+        {
+          "prediction": "我每晚都洗澡。",
+          "seconds": 0.6022630850056885,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯姆在哪裡？",
+          "seconds": 0.8956983989992295,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "今天累了，所以早點睡了。",
+          "seconds": 1.2849343619964202,
+          "prompt_tokens": 52,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "也想從年輕人那裡學習，年齡無關緊要，想被提醒，還是想學更多。",
+          "seconds": 3.839702072000364,
+          "prompt_tokens": 75,
+          "generated_tokens_including_eos": 31,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "電車後五分就開車囉。",
+          "seconds": 1.7668141960020876,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "停課是因為下雪。",
+          "seconds": 0.97007975300221,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "可以給你一個建議嗎？",
+          "seconds": 1.4583076950002578,
+          "prompt_tokens": 58,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "茶色的動物是什麼？",
+          "seconds": 1.0906522320001386,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "世界是怪人的巢穴。",
+          "seconds": 1.1073401270041359,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "不用特意來我家也沒關係喔。",
+          "seconds": 1.330954778000887,
+          "prompt_tokens": 59,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "「我覺得你喜歡工作」「不，恰恰相反，我討厭它」",
+          "seconds": 2.783345880001434,
+          "prompt_tokens": 68,
+          "generated_tokens_including_eos": 24,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "沒完沒了。",
+          "seconds": 0.7449302050008555,
+          "prompt_tokens": 47,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你能想像藍色的法拉利嗎？",
+          "seconds": 1.3919641540051089,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "托尼君比我說英文更溜。",
+          "seconds": 1.5187361130010686,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.3269783950017882,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.1671297270004288,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本無所謂。",
+          "seconds": 1.4070512899997993,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你覺得我胖嗎？",
+          "seconds": 1.4023982469952898,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "半夜別傳訊息。",
+          "seconds": 0.9095967440007371,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "笨死了啊，你！",
+          "seconds": 0.8204177829975379,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "有幾個朋友啊？",
+          "seconds": 1.1177170619994286,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "只要帶著就好。",
+          "seconds": 0.7812486469993019,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "請走左邊的路。",
+          "seconds": 1.1055009459960274,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "高志平時總是裝模作樣，但在她面前卻會變得軟腳跟啊。",
+          "seconds": 3.5494676289963536,
+          "prompt_tokens": 71,
+          "generated_tokens_including_eos": 28,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "已吃過了嗎？",
+          "seconds": 1.1049425960009103,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "現在才叫我跑？",
+          "seconds": 0.6070555519982008,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "向夏借的書，還了嗎？",
+          "seconds": 1.6789494029944763,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "其實沒在生氣啦。",
+          "seconds": 1.1215336739987833,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "真的嗎？那實在是太勉強了啦。",
+          "seconds": 1.9030518620056682,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 15,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "等一下，講的可是不一樣啊。",
+          "seconds": 1.4231396050017793,
+          "prompt_tokens": 56,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        }
+      ]
+    },
+    {
+      "step": 128,
+      "requests": 30,
+      "all_reload_predictions_match": true,
+      "generation_seconds": 39.441039858989825,
+      "mean_request_seconds": 1.3147013286329943,
+      "generated_tokens_including_eos": 319,
+      "tokens_per_second_including_prefill": 8.088022048619747,
+      "warmup_requests_excluded": 3,
+      "items": [
+        {
+          "prediction": "我每晚都洗澡。",
+          "seconds": 0.7428063440020196,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯姆在哪裡？",
+          "seconds": 1.0717564119986491,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "今天累了，所以早點睡了。",
+          "seconds": 1.2351916100014932,
+          "prompt_tokens": 52,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "我也想從年輕人那裡學習，年紀無關緊要，我需要被提醒，而且還想學更多。",
+          "seconds": 3.9809662339976057,
+          "prompt_tokens": 75,
+          "generated_tokens_including_eos": 33,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "電車後五分就開車囉。",
+          "seconds": 1.5546221760014305,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "停課是因為下雪。",
+          "seconds": 1.1195847839990165,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "可以給你一個建議嗎？",
+          "seconds": 1.3101919230030035,
+          "prompt_tokens": 58,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "棕色的動物是什麼？",
+          "seconds": 0.9836010649960372,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "世界就是怪人的巢穴。",
+          "seconds": 0.8989006699994206,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "不用特意跑來我家也沒關係啦。",
+          "seconds": 1.515820848995645,
+          "prompt_tokens": 59,
+          "generated_tokens_including_eos": 12,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "「我覺得你喜歡工作啊」「不，恰恰相反，我討厭。」",
+          "seconds": 3.06181325000216,
+          "prompt_tokens": 68,
+          "generated_tokens_including_eos": 23,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "沒完沒了。",
+          "seconds": 0.7710121280033491,
+          "prompt_tokens": 47,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你能想像藍色的法拉利嗎？",
+          "seconds": 1.2566537090024212,
+          "prompt_tokens": 55,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "湯尼比我說英文更溜。",
+          "seconds": 1.2409575069978018,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 0.9077036929957103,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 0.7190872530045453,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "那種事根本不重要。",
+          "seconds": 1.02619416500238,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你覺得我胖嗎？",
+          "seconds": 1.358995643997332,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 10,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "半夜別傳訊息。",
+          "seconds": 0.8801485459989635,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "你真笨啊！",
+          "seconds": 0.7034789370009094,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "有幾個朋友啊？",
+          "seconds": 0.9923241020005662,
+          "prompt_tokens": 51,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "只要帶著就好。",
+          "seconds": 0.7999440060011693,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 7,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "請走左邊的路。",
+          "seconds": 0.9618886759999441,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 8,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "高志平時總是裝模作樣，但在她面前卻會變得軟腳蝦。",
+          "seconds": 3.287121196000953,
+          "prompt_tokens": 71,
+          "generated_tokens_including_eos": 28,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "已經吃過了嗎？",
+          "seconds": 1.1052115539932856,
+          "prompt_tokens": 48,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "現在才叫我跑？",
+          "seconds": 0.7150217929956852,
+          "prompt_tokens": 49,
+          "generated_tokens_including_eos": 6,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "向夏借的書還了嗎？",
+          "seconds": 1.3989743019992602,
+          "prompt_tokens": 53,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "其實沒在生氣啦。",
+          "seconds": 1.106852015000186,
+          "prompt_tokens": 50,
+          "generated_tokens_including_eos": 9,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "真的嗎？那還真是不可能啦。",
+          "seconds": 1.4711196089992882,
+          "prompt_tokens": 57,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        },
+        {
+          "prediction": "等一下，講的可是不一樣啊。",
+          "seconds": 1.263095706999593,
+          "prompt_tokens": 56,
+          "generated_tokens_including_eos": 11,
+          "terminated_with_eos": true
+        }
+      ]
+    }
+  ]
+}

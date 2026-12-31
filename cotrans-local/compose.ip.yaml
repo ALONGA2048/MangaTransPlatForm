@@ -1,0 +1,76 @@
+name: manga-local
+services:
+  hymt:
+    image: manga-hymt:cuda12.6-sm61
+    build: ./gpu
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      start_period: 90s
+      interval: 15s
+      timeout: 5s
+      retries: 4
+    gpus: all
+    restart: unless-stopped
+    environment:
+      GGML_CUDA_DISABLE_GRAPHS: "1"
+    mem_limit: 7g
+    command: ["--models-preset", "/app/models.ini", "--models-max", "1", "--host", "0.0.0.0", "--port", "8080", "-lv", "4"]
+    volumes:
+      - ./models:/models:ro
+      - ./gpu/models.ini:/app/models.ini:ro
+  worker:
+    image: zyddnys/manga-image-translator@sha256:7e7a3af88a9280e6e11f80384a100018567996de727e77ecb681bf8ab9263d8d
+    restart: unless-stopped
+    init: true
+    mem_limit: 7g
+    shm_size: 1g
+    working_dir: /app
+    environment:
+      ENABLE_HYMT: "1"
+      HF_HUB_CACHE: /app/models/translators/nllb
+      OMP_NUM_THREADS: "4"
+    entrypoint: ["python", "server/main.py"]
+    command: ["--start-instance", "--host=0.0.0.0", "--port=5003"]
+    volumes:
+      - ./runtime/worker-token:/run/secrets/cotrans-worker-token:ro
+      - ./.env:/run/secrets/cotrans.env:ro
+      - model-cache:/app/models
+      - results:/app/result
+      - library:/app/review-library:ro
+      - ./patches/worker/server/review_render.py:/app/server/review_render.py:ro
+      - ./restored/cotrans-update/app/fonts/NotoSansTC-VF.ttf:/app/fonts/NotoSansTC-VF.ttf:ro
+      - ./patches/worker/manga_translator/config.py:/app/manga_translator/config.py:ro
+      - ./restored/cotrans-update/app/manga_translator/ocr/model_manga_ocr.py:/app/manga_translator/ocr/model_manga_ocr.py:ro
+      - ./restored/cotrans-update/app/manga_translator/rendering/comic_layout.py:/app/manga_translator/rendering/comic_layout.py:ro
+      - ./patches/worker/manga_translator/rendering/__init__.py:/app/manga_translator/rendering/__init__.py:ro
+      - ./restored/cotrans-update/app/manga_translator/translators/claude_local.py:/app/manga_translator/translators/claude_local.py:ro
+      - ./patches/worker/manga_translator/translators/hymt_local.py:/app/manga_translator/translators/hymt_local.py:ro
+      - ./restored/cotrans-update/app/manga_translator/translators/__init__.py:/app/manga_translator/translators/__init__.py:ro
+      - ./patches/worker/server/main.py:/app/server/main.py:ro
+      - ./restored/cotrans-update/app/server/sent_data_internal.py:/app/server/sent_data_internal.py:ro
+  web:
+    build: ./restored/workbench
+    restart: unless-stopped
+    ports: ["0.0.0.0:5003:8080"]
+    environment:
+      ENABLE_HYMT: "1"
+      PUBLIC_ORIGIN: http://210.240.160.152:5003
+      PUBLIC_LIBRARY: "1"
+      DEMO_LOGIN_PREFILL: "1"
+      COTRANS_WORKER_URL: http://worker:5003
+      ALLOW_SIGNUP: "0"
+    volumes:
+      - ./runtime/worker-token:/run/secrets/cotrans-worker-token:ro
+      - library:/app/library-data
+      - results:/app/worker-results:ro
+      - ./patches/web/server/reviews.py:/app/server/reviews.py:ro
+      - ./patches/web/server/desk/reviews.js:/app/server/desk/reviews.js:ro
+      - ./patches/web/server/web.py:/app/server/web.py:ro
+      - ./patches/web/server/library.py:/app/server/library.py:ro
+      - ./patches/web/server/desk/translator.js:/app/server/desk/translator.js:ro
+      - ./patches/web/server/desk/app.js:/app/server/desk/app.js:ro
+      - ./patches/web/server/desk/home.html:/app/server/desk/home.html:ro
+volumes:
+  model-cache:
+  results:
+  library:

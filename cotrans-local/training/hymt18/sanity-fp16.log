@@ -1,0 +1,45 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'mscale_all_dim', 'beta_slow', 'alpha', 'beta_fast', 'mscale'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'mscale_all_dim', 'beta_slow', 'alpha', 'beta_fast', 'mscale'}
+
+Loading weights:   0%|          | 0/354 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/354 [00:06<36:23,  6.18s/it]
+Loading weights:  46%|████▋     | 164/354 [00:06<00:05, 36.55it/s]
+Loading weights:  64%|██████▍   | 228/354 [00:08<00:03, 35.90it/s]
+Loading weights:  75%|███████▍  | 265/354 [00:09<00:02, 36.73it/s]
+Loading weights:  82%|████████▏ | 289/354 [00:10<00:01, 34.21it/s]
+Loading weights:  86%|████████▌ | 305/354 [00:10<00:01, 35.72it/s]
+Loading weights:  90%|████████▉ | 318/354 [00:10<00:00, 36.31it/s]
+Loading weights:  93%|█████████▎| 328/354 [00:11<00:00, 35.58it/s]
+Loading weights:  95%|█████████▍| 336/354 [00:11<00:00, 33.85it/s]
+Loading weights:  97%|█████████▋| 344/354 [00:11<00:00, 33.15it/s]
+Loading weights: 100%|██████████| 354/354 [00:11<00:00, 30.51it/s]
+{"phase": "loaded", "seconds": 15.990372530999593, "base_dtype": "torch.float16", "adapter_dtype": "torch.float32", "trainable_parameters": 1703936, "quantization": null, "wall_time": 1798684592.0627785}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"phase": "sanity_eval", "step": 0, "completed": 4, "total": 16, "wall_time": 1798684609.7570634}
+{"phase": "sanity_eval", "step": 0, "completed": 8, "total": 16, "wall_time": 1798684620.6417613}
+{"phase": "sanity_eval", "step": 0, "completed": 12, "total": 16, "wall_time": 1798684632.2721617}
+{"phase": "sanity_eval", "step": 0, "completed": 16, "total": 16, "wall_time": 1798684643.65378}
+{"phase": "evaluated", "step": 0, "loss": 0.6809509380711274, "chrf": null, "seconds": 51.502739203999226, "wall_time": 1798684643.666719}
+{"phase": "train", "step": 1, "micro_batches": 8, "mean_loss": 0.6830125227570534, "grad_norm": 1.5457303524017334, "seconds": 5.815872424995177, "training_seconds": 5.815872424995177, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3720.70654296875, "wall_time": 1798684649.487824}
+{"phase": "train", "step": 2, "micro_batches": 16, "mean_loss": 0.6557401232421398, "grad_norm": 1.7338236570358276, "seconds": 5.949894967001455, "training_seconds": 11.765767391996633, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3736.60009765625, "wall_time": 1798684655.441189}
+{"phase": "train", "step": 3, "micro_batches": 24, "mean_loss": 0.71677091345191, "grad_norm": 1.527702808380127, "seconds": 5.572325941000599, "training_seconds": 17.338093332997232, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684661.020097}
+{"phase": "train", "step": 4, "micro_batches": 32, "mean_loss": 0.5902981851249933, "grad_norm": 1.927563190460205, "seconds": 5.754332627999247, "training_seconds": 23.09242596099648, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684666.777998}
+{"phase": "train", "step": 5, "micro_batches": 40, "mean_loss": 0.7447211071848869, "grad_norm": 1.9444334506988525, "seconds": 5.498751516999619, "training_seconds": 28.591177477996098, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684672.2803197}
+{"phase": "train", "step": 6, "micro_batches": 48, "mean_loss": 0.5226164003834128, "grad_norm": 1.2921136617660522, "seconds": 5.086418468999909, "training_seconds": 33.67759594699601, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684677.3733566}
+{"phase": "train", "step": 7, "micro_batches": 56, "mean_loss": 0.727839857339859, "grad_norm": 1.677323579788208, "seconds": 5.647719423999661, "training_seconds": 39.32531537099567, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684683.0243337}
+{"phase": "train", "step": 8, "micro_batches": 64, "mean_loss": 0.49670033156871796, "grad_norm": 1.3929778337478638, "seconds": 5.14783919799811, "training_seconds": 44.47315456899378, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684688.1744044}
+{"phase": "train", "step": 9, "micro_batches": 72, "mean_loss": 0.5118277911096811, "grad_norm": 1.5937727689743042, "seconds": 5.28708001600171, "training_seconds": 49.76023458499549, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684693.4646363}
+{"phase": "train", "step": 10, "micro_batches": 80, "mean_loss": 0.6725701726973057, "grad_norm": 1.53867506980896, "seconds": 5.363372430001618, "training_seconds": 55.123607014997106, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684698.8319654}
+{"phase": "train", "step": 11, "micro_batches": 88, "mean_loss": 0.6045873425900936, "grad_norm": 1.9172728061676025, "seconds": 5.286531208999804, "training_seconds": 60.41013822399691, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684704.1219182}
+{"phase": "train", "step": 12, "micro_batches": 96, "mean_loss": 0.5401486521586776, "grad_norm": 1.3155580759048462, "seconds": 4.9293281419959385, "training_seconds": 65.33946636599285, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684709.0544665}
+{"phase": "train", "step": 13, "micro_batches": 104, "mean_loss": 0.5327637456357479, "grad_norm": 1.2380218505859375, "seconds": 5.476715537995915, "training_seconds": 70.81618190398876, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684714.5342925}
+{"phase": "train", "step": 14, "micro_batches": 112, "mean_loss": 0.569304077886045, "grad_norm": 1.702630877494812, "seconds": 4.787912245999905, "training_seconds": 75.60409414998867, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684719.3234234}
+{"phase": "train", "step": 15, "micro_batches": 120, "mean_loss": 0.5773973558098078, "grad_norm": 1.4353914260864258, "seconds": 5.207564979005838, "training_seconds": 80.8116591289945, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684724.5347283}
+{"phase": "train", "step": 16, "micro_batches": 128, "mean_loss": 0.4863514006137848, "grad_norm": 1.420263648033142, "seconds": 4.770447178998438, "training_seconds": 85.58210630799294, "scale": 256.0, "skipped_updates": 0, "peak_gpu_allocated_mib": 3748.33203125, "wall_time": 1798684729.3079545}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='dynamic': {'mscale_all_dim', 'beta_slow', 'alpha', 'beta_fast', 'mscale'}
+{"phase": "sanity_eval", "step": 16, "completed": 4, "total": 16, "wall_time": 1798684744.4110644}
+{"phase": "sanity_eval", "step": 16, "completed": 8, "total": 16, "wall_time": 1798684754.007732}
+{"phase": "sanity_eval", "step": 16, "completed": 12, "total": 16, "wall_time": 1798684762.9002886}
+{"phase": "sanity_eval", "step": 16, "completed": 16, "total": 16, "wall_time": 1798684772.8900344}
+{"phase": "evaluated", "step": 16, "loss": 0.5286608317811228, "chrf": null, "seconds": 43.128266915002314, "wall_time": 1798684772.8985686}
+{"phase": "complete", "step": 16, "training_seconds": 85.58210630799294, "skipped_updates": 0, "wall_time": 1798684772.9021769}

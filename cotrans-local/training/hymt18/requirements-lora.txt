@@ -1,0 +1,7 @@
+# Install into the pinned worker image; preserve its existing CUDA-enabled torch.
+transformers==5.19.0
+peft==0.22.0
+bitsandbytes==0.50.2
+accelerate==1.15.0
+opencc-python-reimplemented==0.1.7
+sacrebleu==2.6.0

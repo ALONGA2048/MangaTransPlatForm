@@ -1,0 +1,70 @@
+{
+  "conditions": "original unquantized FP16 base, corrected answer+EOS loss, fixed data and hyperparameters",
+  "metrics": [
+    {
+      "step": 0,
+      "validation_loss": 1.8551695148637093,
+      "chrf": 22.74613541064681,
+      "primary_requests": 30,
+      "generation_seconds_including_prefill": 36.471379549017,
+      "generated_tokens_including_eos": 330,
+      "tokens_per_second_including_prefill": 9.048190775358108,
+      "mean_request_seconds": 1.2157126516339,
+      "context_generation_seconds": 19.734962389993598,
+      "warmup_excluded": true
+    },
+    {
+      "step": 32,
+      "validation_loss": 1.8139597161192131,
+      "chrf": 24.10168110311707,
+      "primary_requests": 30,
+      "generation_seconds_including_prefill": 43.36606900498009,
+      "generated_tokens_including_eos": 331,
+      "tokens_per_second_including_prefill": 7.632695505834031,
+      "mean_request_seconds": 1.4455356334993363,
+      "context_generation_seconds": 25.989003125003364,
+      "warmup_excluded": true,
+      "training_seconds": 168.0429749029936,
+      "adapter_sha256": "a2e6c8bf652e766ad087a7062bf46cc73ddc237022bd1267898363daf4e2e01e"
+    },
+    {
+      "step": 64,
+      "validation_loss": 1.75938171552482,
+      "chrf": 23.97075486206029,
+      "primary_requests": 30,
+      "generation_seconds_including_prefill": 41.530866263012285,
+      "generated_tokens_including_eos": 322,
+      "tokens_per_second_including_prefill": 7.75326953116737,
+      "mean_request_seconds": 1.3843622087670762,
+      "context_generation_seconds": 25.449930735005182,
+      "warmup_excluded": true,
+      "training_seconds": 323.87124468301045,
+      "adapter_sha256": "28bd7400a84ac75faa8afd336d2da9580992adeb940e8b6c8d9916fdd8061841"
+    },
+    {
+      "step": 128,
+      "validation_loss": 1.6663649737153179,
+      "chrf": 24.076772510016934,
+      "primary_requests": 30,
+      "generation_seconds_including_prefill": 36.48794765302591,
+      "generated_tokens_including_eos": 319,
+      "tokens_per_second_including_prefill": 8.74261284941154,
+      "mean_request_seconds": 1.2162649217675303,
+      "context_generation_seconds": 23.259399063019373,
+      "warmup_excluded": true,
+      "training_seconds": 645.3992495329949,
+      "adapter_sha256": "d363487b76faec7f7358227fa370be919c75487a1f9f2df9be8ccf6d369d9763"
+    }
+  ],
+  "primary_test_rows": 24,
+  "distinct_test_sources": 22,
+  "fixed_probes": 6,
+  "context_probes": 10,
+  "limitations": [
+    "known regression set, not blind",
+    "chrF is character overlap, not semantic accuracy",
+    "AI semantic review, no independent human evaluation",
+    "HF single-request generation speed, includes prefill; no OCR/rendering",
+    "baseline adapter disabled; trained checkpoints unmerged adapters"
+  ]
+}

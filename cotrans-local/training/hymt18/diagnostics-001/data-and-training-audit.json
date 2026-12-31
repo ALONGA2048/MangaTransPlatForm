@@ -1,0 +1,2886 @@
+{
+  "all_tokenized_prefixes_match": true,
+  "all_prompt_tokens_masked": true,
+  "assistant_tokens_present": true,
+  "total_rows": 256,
+  "supervised_tokens": 4302,
+  "answer_text_tokens": 3790,
+  "full_tokens": 33538,
+  "after_eos_tokens": 256,
+  "after_eos_token_ids": [
+    120026
+  ],
+  "after_eos_token_text": [
+    "<｜hy_place▁holder▁no▁8｜>"
+  ],
+  "eos_token": "<｜hy_place▁holder▁no▁2｜>",
+  "eos_id": 120020,
+  "variant_stats": {
+    "contextual": {
+      "rows": 127,
+      "supervised_tokens": 2454,
+      "answer_text_tokens": 2200
+    },
+    "reviewed-v2-replay": {
+      "rows": 85,
+      "supervised_tokens": 938,
+      "answer_text_tokens": 768
+    },
+    "standalone-explicit-name": {
+      "rows": 44,
+      "supervised_tokens": 910,
+      "answer_text_tokens": 822
+    }
+  },
+  "training_traces": {
+    "run-001": {
+      "optimizer_steps": 32,
+      "micro_batches": 256,
+      "grad_norm_min": 2.5486702919006348,
+      "grad_norm_max": 6.400116920471191,
+      "clip_threshold_exceeded": 32,
+      "last_mean_loss": 1.4855999499559402,
+      "first_mean_loss": 3.0040154978632927,
+      "note": "different batches; not a fixed-set learning curve"
+    },
+    "run-002": {
+      "optimizer_steps": 32,
+      "micro_batches": 256,
+      "grad_norm_min": 2.83866548538208,
+      "grad_norm_max": 7.342968940734863,
+      "clip_threshold_exceeded": 32,
+      "last_mean_loss": 2.3419449478387833,
+      "first_mean_loss": 2.7358066141605377,
+      "note": "different batches; not a fixed-set learning curve"
+    },
+    "run-003": {
+      "optimizer_steps": 32,
+      "micro_batches": 256,
+      "grad_norm_min": 2.2909204959869385,
+      "grad_norm_max": 5.3846893310546875,
+      "clip_threshold_exceeded": 32,
+      "last_mean_loss": 1.8500854521989822,
+      "first_mean_loss": 2.0063660591840744,
+      "note": "different batches; not a fixed-set learning curve"
+    }
+  },
+  "all_rows": [
+    {
+      "id": "alice:74",
+      "variant": "contextual",
+      "full_tokens": 243,
+      "supervised_tokens": 43,
+      "answer_text_tokens": 41,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:79",
+      "variant": "contextual",
+      "full_tokens": 186,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 185,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:221",
+      "variant": "contextual",
+      "full_tokens": 221,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 245,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 76,
+      "supervised_tokens": 14,
+      "answer_text_tokens": 12,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 204,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 66,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:15",
+      "variant": "contextual",
+      "full_tokens": 274,
+      "supervised_tokens": 36,
+      "answer_text_tokens": 34,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 246,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 71,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:129",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 72,
+      "supervised_tokens": 16,
+      "answer_text_tokens": 14,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:224",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 119,
+      "supervised_tokens": 35,
+      "answer_text_tokens": 33,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 114,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 75,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:45",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 193,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 69,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:002",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 80,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:18",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 87,
+      "supervised_tokens": 23,
+      "answer_text_tokens": 21,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:006",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 74,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 25,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 257,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 78,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 254,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 66,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:009",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 84,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:133",
+      "variant": "contextual",
+      "full_tokens": 154,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:004",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 90,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:36",
+      "variant": "contextual",
+      "full_tokens": 173,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 43,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 94,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 10,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 60,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:89",
+      "variant": "contextual",
+      "full_tokens": 220,
+      "supervised_tokens": 31,
+      "answer_text_tokens": 29,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:36",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 66,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 174,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:116",
+      "variant": "contextual",
+      "full_tokens": 216,
+      "supervised_tokens": 31,
+      "answer_text_tokens": 29,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:98",
+      "variant": "contextual",
+      "full_tokens": 184,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:226",
+      "variant": "contextual",
+      "full_tokens": 215,
+      "supervised_tokens": 32,
+      "answer_text_tokens": 30,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:017",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 81,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:42",
+      "variant": "contextual",
+      "full_tokens": 150,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:18",
+      "variant": "contextual",
+      "full_tokens": 246,
+      "supervised_tokens": 23,
+      "answer_text_tokens": 21,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:63",
+      "variant": "contextual",
+      "full_tokens": 170,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:87",
+      "variant": "contextual",
+      "full_tokens": 189,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:115",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 68,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 48,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 60,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:14",
+      "variant": "contextual",
+      "full_tokens": 243,
+      "supervised_tokens": 29,
+      "answer_text_tokens": 27,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:003",
+      "variant": "contextual",
+      "full_tokens": 174,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:119",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 65,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 237,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:46",
+      "variant": "contextual",
+      "full_tokens": 184,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:58",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 118,
+      "supervised_tokens": 40,
+      "answer_text_tokens": 38,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:018",
+      "variant": "contextual",
+      "full_tokens": 178,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:130",
+      "variant": "contextual",
+      "full_tokens": 210,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 28,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 70,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:020",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 83,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 61,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 72,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:154",
+      "variant": "contextual",
+      "full_tokens": 205,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 120,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 58,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 30,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 71,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:225",
+      "variant": "contextual",
+      "full_tokens": 246,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:015",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 79,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 131,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 58,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:015",
+      "variant": "contextual",
+      "full_tokens": 175,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:024",
+      "variant": "contextual",
+      "full_tokens": 182,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 195,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:016",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 82,
+      "supervised_tokens": 19,
+      "answer_text_tokens": 17,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 127,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:018",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 84,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:017",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:174",
+      "variant": "contextual",
+      "full_tokens": 159,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:139",
+      "variant": "contextual",
+      "full_tokens": 239,
+      "supervised_tokens": 27,
+      "answer_text_tokens": 25,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:121",
+      "variant": "contextual",
+      "full_tokens": 199,
+      "supervised_tokens": 14,
+      "answer_text_tokens": 12,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 219,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 65,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:15",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 109,
+      "supervised_tokens": 36,
+      "answer_text_tokens": 34,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:75",
+      "variant": "contextual",
+      "full_tokens": 215,
+      "supervised_tokens": 30,
+      "answer_text_tokens": 28,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:009",
+      "variant": "contextual",
+      "full_tokens": 182,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:007",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 84,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:023",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:110",
+      "variant": "contextual",
+      "full_tokens": 221,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 191,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 73,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:115",
+      "variant": "contextual",
+      "full_tokens": 152,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:108",
+      "variant": "contextual",
+      "full_tokens": 225,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:57",
+      "variant": "contextual",
+      "full_tokens": 258,
+      "supervised_tokens": 45,
+      "answer_text_tokens": 43,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:141",
+      "variant": "contextual",
+      "full_tokens": 163,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:38",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 74,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:224",
+      "variant": "contextual",
+      "full_tokens": 230,
+      "supervised_tokens": 35,
+      "answer_text_tokens": 33,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:53",
+      "variant": "contextual",
+      "full_tokens": 199,
+      "supervised_tokens": 23,
+      "answer_text_tokens": 21,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:5",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 67,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:010",
+      "variant": "contextual",
+      "full_tokens": 166,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:230",
+      "variant": "contextual",
+      "full_tokens": 171,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:249",
+      "variant": "contextual",
+      "full_tokens": 181,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:99",
+      "variant": "contextual",
+      "full_tokens": 178,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:155",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 62,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:118",
+      "variant": "contextual",
+      "full_tokens": 162,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:31",
+      "variant": "contextual",
+      "full_tokens": 185,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:022",
+      "variant": "contextual",
+      "full_tokens": 183,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:54",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 80,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 252,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 57,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:012",
+      "variant": "contextual",
+      "full_tokens": 168,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:124",
+      "variant": "contextual",
+      "full_tokens": 163,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:104",
+      "variant": "contextual",
+      "full_tokens": 245,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:56",
+      "variant": "contextual",
+      "full_tokens": 207,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:120",
+      "variant": "contextual",
+      "full_tokens": 167,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 145,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 106,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 104,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 84,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:87",
+      "variant": "contextual",
+      "full_tokens": 230,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:16",
+      "variant": "contextual",
+      "full_tokens": 222,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:022",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 85,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 119,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:145",
+      "variant": "contextual",
+      "full_tokens": 150,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:129",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 16,
+      "answer_text_tokens": 14,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:28",
+      "variant": "contextual",
+      "full_tokens": 184,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 242,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 67,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 33,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:47",
+      "variant": "contextual",
+      "full_tokens": 177,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 203,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 70,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 201,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 59,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:13",
+      "variant": "contextual",
+      "full_tokens": 249,
+      "supervised_tokens": 37,
+      "answer_text_tokens": 35,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:001",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 84,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:008",
+      "variant": "contextual",
+      "full_tokens": 175,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:73",
+      "variant": "contextual",
+      "full_tokens": 242,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:56",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 74,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:148",
+      "variant": "contextual",
+      "full_tokens": 181,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:33",
+      "variant": "contextual",
+      "full_tokens": 151,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:021",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 81,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:89",
+      "variant": "contextual",
+      "full_tokens": 216,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 100,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 56,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:12",
+      "variant": "contextual",
+      "full_tokens": 239,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:76",
+      "variant": "contextual",
+      "full_tokens": 217,
+      "supervised_tokens": 31,
+      "answer_text_tokens": 29,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:37",
+      "variant": "contextual",
+      "full_tokens": 173,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:119",
+      "variant": "contextual",
+      "full_tokens": 186,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:016",
+      "variant": "contextual",
+      "full_tokens": 175,
+      "supervised_tokens": 19,
+      "answer_text_tokens": 17,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 141,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 60,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 172,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 57,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:7",
+      "variant": "contextual",
+      "full_tokens": 180,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:023",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 83,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 93,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 65,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 236,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 65,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:8",
+      "variant": "contextual",
+      "full_tokens": 167,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 248,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 65,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:86",
+      "variant": "contextual",
+      "full_tokens": 160,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 130,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 69,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:021",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:143",
+      "variant": "contextual",
+      "full_tokens": 190,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:89",
+      "variant": "contextual",
+      "full_tokens": 189,
+      "supervised_tokens": 25,
+      "answer_text_tokens": 23,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:38",
+      "variant": "contextual",
+      "full_tokens": 201,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 71,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 59,
+      "supervised_tokens": 6,
+      "answer_text_tokens": 4,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:019",
+      "variant": "contextual",
+      "full_tokens": 177,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 212,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 68,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:140",
+      "variant": "contextual",
+      "full_tokens": 166,
+      "supervised_tokens": 16,
+      "answer_text_tokens": 14,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:124",
+      "variant": "contextual",
+      "full_tokens": 158,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:170",
+      "variant": "contextual",
+      "full_tokens": 171,
+      "supervised_tokens": 16,
+      "answer_text_tokens": 14,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:100",
+      "variant": "contextual",
+      "full_tokens": 196,
+      "supervised_tokens": 19,
+      "answer_text_tokens": 17,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:008",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 77,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 111,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:20",
+      "variant": "contextual",
+      "full_tokens": 205,
+      "supervised_tokens": 32,
+      "answer_text_tokens": 30,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:12",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 86,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 157,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 54,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 29,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 53,
+      "supervised_tokens": 6,
+      "answer_text_tokens": 4,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:58",
+      "variant": "contextual",
+      "full_tokens": 277,
+      "supervised_tokens": 40,
+      "answer_text_tokens": 38,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:111",
+      "variant": "contextual",
+      "full_tokens": 181,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 251,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 66,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:014",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 80,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:001",
+      "variant": "contextual",
+      "full_tokens": 184,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 49,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 78,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:245",
+      "variant": "contextual",
+      "full_tokens": 193,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 180,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:5",
+      "variant": "contextual",
+      "full_tokens": 161,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 134,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 163,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 54,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 115,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 67,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:13",
+      "variant": "contextual",
+      "full_tokens": 231,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:011",
+      "variant": "contextual",
+      "full_tokens": 161,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:128",
+      "variant": "contextual",
+      "full_tokens": 188,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:020",
+      "variant": "contextual",
+      "full_tokens": 181,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:80",
+      "variant": "contextual",
+      "full_tokens": 187,
+      "supervised_tokens": 23,
+      "answer_text_tokens": 21,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 81,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 12,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 65,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:35",
+      "variant": "contextual",
+      "full_tokens": 155,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 179,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 79,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 198,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 66,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 9,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 72,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:74",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 130,
+      "supervised_tokens": 43,
+      "answer_text_tokens": 41,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 32,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:38",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 83,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 142,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 55,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:243",
+      "variant": "contextual",
+      "full_tokens": 229,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:87",
+      "variant": "contextual",
+      "full_tokens": 263,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:160",
+      "variant": "contextual",
+      "full_tokens": 201,
+      "supervised_tokens": 25,
+      "answer_text_tokens": 23,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 108,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 60,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 122,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:38",
+      "variant": "contextual",
+      "full_tokens": 176,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:2",
+      "variant": "contextual",
+      "full_tokens": 194,
+      "supervised_tokens": 19,
+      "answer_text_tokens": 17,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:19",
+      "variant": "contextual",
+      "full_tokens": 207,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 159,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 64,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:113",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 102,
+      "supervised_tokens": 32,
+      "answer_text_tokens": 30,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:011",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 74,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 176,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 71,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 223,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 102,
+      "supervised_tokens": 30,
+      "answer_text_tokens": 28,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 155,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 52,
+      "supervised_tokens": 5,
+      "answer_text_tokens": 3,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 162,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 58,
+      "supervised_tokens": 7,
+      "answer_text_tokens": 5,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:97",
+      "variant": "contextual",
+      "full_tokens": 147,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:62",
+      "variant": "contextual",
+      "full_tokens": 168,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:111",
+      "variant": "contextual",
+      "full_tokens": 215,
+      "supervised_tokens": 38,
+      "answer_text_tokens": 36,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:019",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 84,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 164,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 68,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:113",
+      "variant": "contextual",
+      "full_tokens": 190,
+      "supervised_tokens": 32,
+      "answer_text_tokens": 30,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:44",
+      "variant": "contextual",
+      "full_tokens": 210,
+      "supervised_tokens": 24,
+      "answer_text_tokens": 22,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 78,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:127",
+      "variant": "contextual",
+      "full_tokens": 170,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:010",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 83,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:2",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 80,
+      "supervised_tokens": 19,
+      "answer_text_tokens": 17,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:153",
+      "variant": "contextual",
+      "full_tokens": 208,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 177,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:59",
+      "variant": "contextual",
+      "full_tokens": 234,
+      "supervised_tokens": 29,
+      "answer_text_tokens": 27,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:55",
+      "variant": "contextual",
+      "full_tokens": 161,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:69",
+      "variant": "contextual",
+      "full_tokens": 170,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:123",
+      "variant": "contextual",
+      "full_tokens": 183,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 27,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 76,
+      "supervised_tokens": 16,
+      "answer_text_tokens": 14,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 126,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 1,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 71,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:54",
+      "variant": "contextual",
+      "full_tokens": 193,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 200,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 55,
+      "supervised_tokens": 6,
+      "answer_text_tokens": 4,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:29",
+      "variant": "contextual",
+      "full_tokens": 205,
+      "supervised_tokens": 35,
+      "answer_text_tokens": 33,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 55,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 72,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:139",
+      "variant": "contextual",
+      "full_tokens": 166,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 151,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 71,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 178,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 76,
+      "supervised_tokens": 18,
+      "answer_text_tokens": 16,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:155",
+      "variant": "contextual",
+      "full_tokens": 160,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:006",
+      "variant": "contextual",
+      "full_tokens": 169,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:144",
+      "variant": "contextual",
+      "full_tokens": 169,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:004",
+      "variant": "contextual",
+      "full_tokens": 190,
+      "supervised_tokens": 28,
+      "answer_text_tokens": 26,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:40",
+      "variant": "contextual",
+      "full_tokens": 183,
+      "supervised_tokens": 24,
+      "answer_text_tokens": 22,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 228,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 72,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:93",
+      "variant": "contextual",
+      "full_tokens": 192,
+      "supervised_tokens": 22,
+      "answer_text_tokens": 20,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:014",
+      "variant": "contextual",
+      "full_tokens": 180,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:002",
+      "variant": "contextual",
+      "full_tokens": 178,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:003",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 79,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:138",
+      "variant": "contextual",
+      "full_tokens": 169,
+      "supervised_tokens": 14,
+      "answer_text_tokens": 12,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 37,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:44",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 91,
+      "supervised_tokens": 25,
+      "answer_text_tokens": 23,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:144",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 59,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:108",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 82,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 235,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 62,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 220,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 61,
+      "supervised_tokens": 8,
+      "answer_text_tokens": 6,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:239",
+      "variant": "contextual",
+      "full_tokens": 169,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:175",
+      "variant": "contextual",
+      "full_tokens": 167,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:012",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 77,
+      "supervised_tokens": 17,
+      "answer_text_tokens": 15,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "alice:139",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 58,
+      "supervised_tokens": 10,
+      "answer_text_tokens": 8,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 265,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 64,
+      "supervised_tokens": 9,
+      "answer_text_tokens": 7,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 132,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 74,
+      "supervised_tokens": 12,
+      "answer_text_tokens": 10,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "daisy:103",
+      "variant": "contextual",
+      "full_tokens": 189,
+      "supervised_tokens": 14,
+      "answer_text_tokens": 12,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 11,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 63,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:126",
+      "variant": "contextual",
+      "full_tokens": 158,
+      "supervised_tokens": 11,
+      "answer_text_tokens": 9,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "betty:44",
+      "variant": "contextual",
+      "full_tokens": 205,
+      "supervised_tokens": 25,
+      "answer_text_tokens": 23,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:024",
+      "variant": "standalone-explicit-name",
+      "full_tokens": 80,
+      "supervised_tokens": 21,
+      "answer_text_tokens": 19,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 125,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 58,
+      "supervised_tokens": 6,
+      "answer_text_tokens": 4,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 52,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 66,
+      "supervised_tokens": 13,
+      "answer_text_tokens": 11,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 113,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 79,
+      "supervised_tokens": 15,
+      "answer_text_tokens": 13,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": 150,
+      "variant": "reviewed-v2-replay",
+      "full_tokens": 72,
+      "supervised_tokens": 14,
+      "answer_text_tokens": 12,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "catherine:122",
+      "variant": "contextual",
+      "full_tokens": 212,
+      "supervised_tokens": 43,
+      "answer_text_tokens": 41,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    },
+    {
+      "id": "synthetic-roles:007",
+      "variant": "contextual",
+      "full_tokens": 177,
+      "supervised_tokens": 20,
+      "answer_text_tokens": 18,
+      "tokens_after_first_eos": 1,
+      "post_eos_token_ids": [
+        120026
+      ]
+    }
+  ],
+  "answer_count_definition": "tokens strictly before the first assistant EOS; excludes EOS and post-EOS template terminator"
+}
